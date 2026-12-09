@@ -249,6 +249,14 @@ main {
   z-index: 50;
 }
 
+/* The overlay carries the `hidden` attribute until a show is tapped, and
+   closeDetail() re-applies it. Author CSS beats the browser's built-in
+   `[hidden] { display: none }` rule, so without this the overlay would
+   show on every page load — empty — and could never be dismissed. */
+.modal-overlay[hidden] {
+  display: none;
+}
+
 .modal {
   position: relative;
   background: var(--card);
