@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Charlotte Live Music</title>
+<meta name="description" content="Live music at Charlotte venues and breweries, pulled from the venues' own pages.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+<script>
+  /* Deploy-time config. Set refreshEndpoint to null on plain static hosting
+     with no serverless functions; the app then relies on the scheduled
+     refresh and the Refresh button only reports listing freshness. */
+  window.CLM_CONFIG = {
+    refreshEndpoint: "/api/refresh",
+    staleHours: 3
+  };
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div>
+      <h1>Charlotte Live Music</h1>
+      <p class="tagline">Live music at Charlotte venues &amp; breweries — pulled from the venues&rsquo; own pages.</p>
+    </div>
+    <div class="header-actions">
+      <button id="refreshBtn" class="btn" type="button">Refresh</button>
+    </div>
+  </div>
+  <p id="statusLine" class="status" aria-live="polite">Loading listings&hellip;</p>
+</header>
+
+<nav class="views" aria-label="Views">
+  <button class="view-tab is-active" data-view="tonight" type="button">Tonight</button>
+  <button class="view-tab" data-view="tomorrow" type="button">Tomorrow</button>
+  <button class="view-tab" data-view="weekend" type="button">This weekend</button>
+  <button class="view-tab" data-view="all" type="button">All dates</button>
+  <button class="view-tab" data-view="venues" type="button">Venues</button>
+</nav>
+
+<div class="controls">
+  <input id="searchInput" type="search" placeholder="Search acts or venues&hellip;" aria-label="Search acts or venues" autocomplete="off">
+  <div class="filters" role="group" aria-label="Filters">
+    <button class="filter-chip is-active" data-filter="all" type="button">All</button>
+    <button class="filter-chip" data-filter="brewery" type="button">Breweries</button>
+    <button class="filter-chip" data-filter="venue" type="button">Venues</button>
+    <button class="filter-chip" data-filter="free" type="button">Free only</button>
+  </div>
+</div>
+
+<main>
+  <section id="showsSection" aria-label="Shows">
+    <div id="showsList"></div>
+  </section>
+  <section id="venuesSection" aria-label="Venues" hidden>
+    <p class="section-note">Every venue and brewery we check, with a link to its own events page. Venues with no dated shows right now stay listed, with a note saying why.</p>
+    <div id="venuesList" class="venues-grid"></div>
+  </section>
+  <p id="emptyState" class="empty" hidden>No shows match. Try a different search or filter.</p>
+</main>
+
+<footer class="site-footer">
+  <p>Listings come from each venue&rsquo;s own events page and are re-checked daily. Times, prices and genres are shown exactly as the venue lists them — where a venue doesn&rsquo;t publish one, the listing says so rather than guessing.</p>
+</footer>
+
+<div id="modalOverlay" class="modal-overlay" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button id="modalClose" class="modal-close" type="button" aria-label="Close">&times;</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

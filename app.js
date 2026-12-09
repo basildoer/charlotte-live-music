@@ -1,0 +1,453 @@
+/* Charlotte Live Music — static build.
+ *
+ * Behavior mirrors the live app:
+ * - Opens instantly from cached/bundled listings.
+ * - When listings are older than `staleHours`, starts a background re-check
+ *   via the configured refresh endpoint and swaps fresh listings in when
+ *   they arrive. A failed background check is silent: cached listings stay.
+ * - The daily scheduled refresh is the backstop; the Refresh button triggers
+ *   an on-demand check when an endpoint is configured.
+ * - Genre is shown only when the venue states it. Descriptions come only
+ *   from a sourced description on the show record; otherwise the detail card
+ *   says honestly that no description was found.
+ */
+(function () {
+  "use strict";
+
+  var CONFIG = window.CLM_CONFIG || {};
+  var REFRESH_ENDPOINT = CONFIG.refreshEndpoint || null;
+  var STALE_MS = (CONFIG.staleHours || 3) * 60 * 60 * 1000;
+  var CACHE_KEY = "clm-cache-v1";
+  var POLL_MS = 15000;
+  var POLL_MAX = 20;
+
+  var state = {
+    shows: [],
+    venues: [],
+    venueByName: {},
+    meta: null,
+    view: "tonight",
+    filter: "all",
+    query: "",
+    checking: false,
+    pollTimer: null,
+    pollToken: 0
+  };
+
+  var $ = function (id) { return document.getElementById(id); };
+  var showsEl = $("showsList");
+  var venuesEl = $("venuesList");
+  var emptyEl = $("emptyState");
+  var statusEl = $("statusLine");
+
+  /* ---------- dates ---------- */
+
+  function parseDate(s) {
+    var p = s.split("-");
+    return new Date(parseInt(p[0], 10), parseInt(p[1], 10) - 1, parseInt(p[2], 10));
+  }
+
+  function isoDate(d) {
+    function pad(n) { return (n < 10 ? "0" : "") + n; }
+    return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+  }
+
+  function addDays(d, n) {
+    var c = new Date(d.getTime());
+    c.setDate(c.getDate() + n);
+    return c;
+  }
+
+  // "Today" for the views. Tests can pin it with window.CLM_TODAY = "YYYY-MM-DD".
+  function today() {
+    if (window.CLM_TODAY) return parseDate(window.CLM_TODAY);
+    var n = new Date();
+    return new Date(n.getFullYear(), n.getMonth(), n.getDate());
+  }
+
+  function weekendDates(t) {
+    var day = t.getDay(); // 0 Sun .. 6 Sat
+    if (day === 0) return [isoDate(t)];
+    if (day === 6) return [isoDate(t), isoDate(addDays(t, 1))];
+    var sat = addDays(t, (6 - day + 7) % 7);
+    return [isoDate(sat), isoDate(addDays(sat, 1))];
+  }
+
+  function fmtDateHeading(iso) {
+    var d = parseDate(iso);
+    return d.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" });
+  }
+
+  function fmtDateLong(iso) {
+    var d = parseDate(iso);
+    return d.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+  }
+
+  function timeMinutes(t) {
+    if (!t) return 24 * 60 + 1; // unknown times sort last
+    var m = t.match(/(\d+):(\d+)\s*([AP]M)/i);
+    if (!m) return 24 * 60;
+    var h = parseInt(m[1], 10) % 12;
+    if (/pm/i.test(m[3])) h += 12;
+    return h * 60 + parseInt(m[2], 10);
+  }
+
+  /* ---------- data ---------- */
+
+  function isFree(show) {
+    // Free means the listing says so, or the venue lists all its shows free.
+    // The Evening Muse publishes every show free (see its venue note).
+    if (show.price && /free/i.test(show.price)) return true;
+    return show.venue === "The Evening Muse";
+  }
+
+  function venueKind(name) {
+    var v = state.venueByName[name];
+    return v ? v.kind : null;
+  }
+
+  function applyData(data) {
+    state.shows = data.shows || [];
+    state.venues = data.venues || [];
+    state.meta = data.meta || null;
+    state.venueByName = {};
+    state.venues.forEach(function (v) { state.venueByName[v.name] = v; });
+    state.shows.sort(function (a, b) {
+      if (a.date !== b.date) return a.date < b.date ? -1 : 1;
+      return timeMinutes(a.time) - timeMinutes(b.time);
+    });
+  }
+
+  function fetchJSON(url) {
+    return fetch(url, { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status + " for " + url);
+      return r.json();
+    });
+  }
+
+  function loadData() {
+    // 1) Paint instantly from the local cache when we have one.
+    try {
+      var cached = JSON.parse(localStorage.getItem(CACHE_KEY) || "null");
+      if (cached && cached.shows && cached.venues) {
+        applyData(cached);
+        render();
+        updateStatus();
+      }
+    } catch (e) { /* cache is best-effort */ }
+
+    // 2) Then fetch the bundled data files and re-render if they differ.
+    return Promise.all([
+      fetchJSON("data/shows.json"),
+      fetchJSON("data/venues.json"),
+      fetchJSON("data/meta.json").catch(function () { return null; })
+    ]).then(function (parts) {
+      var data = { shows: parts[0], venues: parts[1], meta: parts[2] };
+      applyData(data);
+      try {
+        localStorage.setItem(CACHE_KEY, JSON.stringify({
+          shows: data.shows, venues: data.venues, meta: data.meta,
+          savedAt: new Date().toISOString()
+        }));
+      } catch (e) { /* storage may be unavailable */ }
+      render();
+      updateStatus();
+      return data;
+    }).catch(function (err) {
+      if (!state.shows.length) {
+        showsEl.innerHTML = "";
+        emptyEl.hidden = false;
+        emptyEl.textContent = "Couldn't load listings. Check your connection and try again.";
+        statusEl.textContent = "Listings unavailable.";
+      }
+      throw err;
+    });
+  }
+
+  /* ---------- filtering & rendering ---------- */
+
+  function visibleShows() {
+    var t = today();
+    var tIso = isoDate(t);
+    var dates = null;
+    if (state.view === "tonight") dates = [tIso];
+    else if (state.view === "tomorrow") dates = [isoDate(addDays(t, 1))];
+    else if (state.view === "weekend") dates = weekendDates(t);
+    // "all": every upcoming date (date >= today)
+
+    var q = state.query.trim().toLowerCase();
+    return state.shows.filter(function (s) {
+      if (s.date < tIso) return false;
+      if (dates && dates.indexOf(s.date) === -1) return false;
+      if (state.filter === "brewery" && venueKind(s.venue) !== "brewery") return false;
+      if (state.filter === "venue" && venueKind(s.venue) !== "venue") return false;
+      if (state.filter === "free" && !isFree(s)) return false;
+      if (q && s.act.toLowerCase().indexOf(q) === -1 &&
+          s.venue.toLowerCase().indexOf(q) === -1) return false;
+      return true;
+    });
+  }
+
+  function esc(s) {
+    return String(s == null ? "" : s)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+
+  function showRowHTML(s, idx) {
+    var genre = s.genre ? '<span class="genre-chip">' + esc(s.genre) + "</span>" : "";
+    var meta = esc(s.venue) + '<span class="sep">·</span>' +
+      (s.time ? esc(s.time) : "Time not listed") +
+      '<span class="sep">·</span>' + (s.price ? esc(s.price) : "Price not listed");
+    return '<div class="show-row">' +
+      '<button class="act-btn" type="button" data-show-idx="' + idx + '">' + esc(s.act) + "</button>" +
+      genre +
+      '<p class="show-meta">' + meta + "</p>" +
+      "</div>";
+  }
+
+  function renderShows() {
+    var list = visibleShows();
+    var html = "";
+    var currentDate = null;
+    list.forEach(function (s) {
+      if (s.date !== currentDate) {
+        currentDate = s.date;
+        html += '<h2 class="date-heading">' + esc(fmtDateHeading(s.date)) + "</h2>";
+      }
+      html += showRowHTML(s, state.shows.indexOf(s));
+    });
+    showsEl.innerHTML = html;
+    emptyEl.hidden = list.length > 0;
+    if (!list.length) emptyEl.textContent = "No shows match. Try a different search or filter.";
+  }
+
+  function visibleVenues() {
+    var q = state.query.trim().toLowerCase();
+    return state.venues.filter(function (v) {
+      if (state.filter === "brewery" && v.kind !== "brewery") return false;
+      if (state.filter === "venue" && v.kind !== "venue") return false;
+      if (q && v.name.toLowerCase().indexOf(q) === -1 &&
+          (v.address || "").toLowerCase().indexOf(q) === -1) return false;
+      return true;
+    });
+  }
+
+  function renderVenues() {
+    var list = visibleVenues();
+    var html = list.map(function (v) {
+      var badge = v.kind === "brewery" ? "Brewery" : "Venue";
+      var link = v.events_url
+        ? '<p class="venue-links"><a href="' + esc(v.events_url) + '" target="_blank" rel="noopener">Venue events page</a></p>'
+        : '<p class="venue-links">No events page on file.</p>';
+      return '<article class="venue-card">' +
+        "<h3>" + esc(v.name) + '<span class="kind-badge">' + badge + "</span></h3>" +
+        '<p class="venue-addr">' + esc(v.address || "") + "</p>" +
+        '<p class="venue-note">' + esc(v.note || "") + "</p>" +
+        "<p class=\"venue-note\"><strong>" + (v.showCount || 0) + "</strong> show" +
+        ((v.showCount || 0) === 1 ? "" : "s") + " listed</p>" +
+        link +
+        "</article>";
+    }).join("");
+    venuesEl.innerHTML = html;
+    emptyEl.hidden = list.length > 0;
+    if (!list.length) emptyEl.textContent = "No venues match. Try a different search or filter.";
+  }
+
+  function render() {
+    var venuesView = state.view === "venues";
+    $("showsSection").hidden = venuesView;
+    $("venuesSection").hidden = !venuesView;
+    if (venuesView) renderVenues(); else renderShows();
+  }
+
+  /* ---------- status line ---------- */
+
+  function fmtChecked(ts) {
+    try {
+      return new Intl.DateTimeFormat("en-US", {
+        timeZone: "America/New_York",
+        month: "short", day: "numeric", year: "numeric",
+        hour: "numeric", minute: "2-digit"
+      }).format(new Date(ts));
+    } catch (e) {
+      return new Date(ts).toLocaleString();
+    }
+  }
+
+  function updateStatus(note) {
+    if (note) { statusEl.textContent = note; return; }
+    if (state.meta && state.meta.lastRefreshedAt) {
+      statusEl.textContent = "Listings last checked " + fmtChecked(state.meta.lastRefreshedAt) + " ET";
+    } else {
+      statusEl.textContent = "Listings checked daily from the venues' own pages.";
+    }
+  }
+
+  /* ---------- detail card ---------- */
+
+  function openDetail(show) {
+    var v = state.venueByName[show.venue] || {};
+    var body = "<h2 id=\"modalTitle\">" + esc(show.act) + "</h2>";
+    body += '<p class="detail-when">' + esc(fmtDateLong(show.date)) +
+      (show.time ? " · " + esc(show.time) : " · Time not listed") + "</p>";
+    body += "<p><strong>" + esc(show.venue) + "</strong>" +
+      (v.address ? "<br>" + esc(v.address) : "") + "</p>";
+    if (show.genre) body += "<p>Genre: <strong>" + esc(show.genre) + "</strong></p>";
+    body += "<p>Price: <strong>" + (show.price ? esc(show.price) : "Not listed") + "</strong></p>";
+    if (show.description) {
+      body += '<p class="detail-desc">' + esc(show.description) + "</p>";
+      if (show.descriptionSourceUrl) {
+        body += '<p class="detail-source">Description source: <a href="' + esc(show.descriptionSourceUrl) +
+          '" target="_blank" rel="noopener">' + esc(show.descriptionSourceUrl) + "</a></p>";
+      }
+    } else {
+      body += '<p class="detail-desc missing">No description found for this act yet — the listing didn\u2019t include one, and no reliable bio turned up. Check the venue\u2019s page for details.</p>';
+    }
+    body += '<p class="detail-links">';
+    if (show.url) body += '<a href="' + esc(show.url) + '" target="_blank" rel="noopener">Tickets / details</a>';
+    if (v.events_url) body += '<a href="' + esc(v.events_url) + '" target="_blank" rel="noopener">Venue events page</a>';
+    body += "</p>";
+    $("modalBody").innerHTML = body;
+    $("modalOverlay").hidden = false;
+    $("modalClose").focus();
+  }
+
+  function closeDetail() {
+    $("modalOverlay").hidden = true;
+    $("modalBody").innerHTML = "";
+  }
+
+  /* ---------- background refresh ---------- */
+
+  function isStale() {
+    if (!state.meta || !state.meta.lastRefreshedAt) return true;
+    return Date.now() - Date.parse(state.meta.lastRefreshedAt) > STALE_MS;
+  }
+
+  // Polls data/meta.json for a newer lastRefreshedAt. The poll token lets a
+  // fast-failing trigger cancel polling early; a slow trigger keeps polling
+  // while the refresh runs server-side.
+  function pollForFresh(baselineTs, triesLeft, token) {
+    if (token !== state.pollToken || triesLeft <= 0) {
+      if (token === state.pollToken) {
+        state.checking = false;
+        $("refreshBtn").disabled = false;
+        updateStatus();
+      }
+      return;
+    }
+    state.pollTimer = setTimeout(function () {
+      fetchJSON("data/meta.json?t=" + Date.now()).then(function (meta) {
+        if (token !== state.pollToken) return;
+        if (meta && meta.lastRefreshedAt && meta.lastRefreshedAt !== baselineTs) {
+          state.checking = false;
+          $("refreshBtn").disabled = false;
+          loadData().then(function () {
+            updateStatus("Fresh listings just came in.");
+          });
+        } else {
+          pollForFresh(baselineTs, triesLeft - 1, token);
+        }
+      }).catch(function () {
+        // Silent: a failed background check leaves cached listings in place.
+        if (token !== state.pollToken) return;
+        state.checking = false;
+        $("refreshBtn").disabled = false;
+        updateStatus();
+      });
+    }, POLL_MS);
+  }
+
+  function cancelPoll() {
+    state.pollToken++;
+    if (state.pollTimer) { clearTimeout(state.pollTimer); state.pollTimer = null; }
+    state.checking = false;
+    $("refreshBtn").disabled = false;
+    updateStatus();
+  }
+
+  function triggerRefresh(manual) {
+    if (state.checking) return;
+    if (!REFRESH_ENDPOINT) {
+      // Plain static hosting: no endpoint to call. Just re-read the data
+      // files and report freshness.
+      loadData().then(function () {
+        updateStatus((state.meta && state.meta.lastRefreshedAt)
+          ? "Listings last checked " + fmtChecked(state.meta.lastRefreshedAt) + " ET. Automatic checks run daily."
+          : "Listings checked daily from the venues' own pages.");
+      });
+      return;
+    }
+    state.checking = true;
+    $("refreshBtn").disabled = true;
+    updateStatus("Checking for fresher listings…");
+    var baseline = state.meta && state.meta.lastRefreshedAt;
+    var token = ++state.pollToken;
+    // Fire the trigger without awaiting it: the refresh may take a while
+    // server-side. If the endpoint answers with an error right away, stop
+    // polling; otherwise poll for the fresh timestamp.
+    fetch(REFRESH_ENDPOINT + "?trigger=" + (manual ? "manual" : "auto"), { method: "GET" })
+      .then(function (r) { if (!r.ok) cancelPoll(); })
+      .catch(function () { cancelPoll(); });
+    pollForFresh(baseline, POLL_MAX, token);
+  }
+
+  function maybeBackgroundRefresh() {
+    if (isStale()) triggerRefresh(false);
+  }
+
+  /* ---------- wiring ---------- */
+
+  document.querySelectorAll(".view-tab").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.querySelectorAll(".view-tab").forEach(function (b) { b.classList.remove("is-active"); });
+      btn.classList.add("is-active");
+      state.view = btn.getAttribute("data-view");
+      render();
+    });
+  });
+
+  document.querySelectorAll(".filter-chip").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      document.querySelectorAll(".filter-chip").forEach(function (b) { b.classList.remove("is-active"); });
+      btn.classList.add("is-active");
+      state.filter = btn.getAttribute("data-filter");
+      render();
+    });
+  });
+
+  $("searchInput").addEventListener("input", function (e) {
+    state.query = e.target.value;
+    render();
+  });
+
+  showsEl.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest(".act-btn") : null;
+    if (!btn) return;
+    var show = state.shows[parseInt(btn.getAttribute("data-show-idx"), 10)];
+    if (show) openDetail(show);
+  });
+
+  $("modalClose").addEventListener("click", closeDetail);
+  $("modalOverlay").addEventListener("click", function (e) {
+    if (e.target === $("modalOverlay")) closeDetail();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !$("modalOverlay").hidden) closeDetail();
+  });
+
+  $("refreshBtn").addEventListener("click", function () { triggerRefresh(true); });
+
+  // Boot: paint instantly, then check staleness in the background.
+  loadData().then(maybeBackgroundRefresh).catch(function () { /* loadData already reported */ });
+
+  // Test hooks (also used by the render verification).
+  window.CLM_APP = {
+    state: state,
+    render: render,
+    openDetail: openDetail,
+    visibleShows: visibleShows,
+    visibleVenues: visibleVenues
+  };
+})();

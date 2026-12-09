@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#211d19"/>
+  <g fill="#f5efe6">
+    <path d="M320 96v229.3a96 96 0 1 1-48-82.7V160l-96 24v170.7a96 96 0 1 1-48-82.7V152l192-48z"/>
+  </g>
+  <text x="256" y="452" font-family="Georgia, serif" font-size="44" fill="#f5efe6" text-anchor="middle">CLT LIVE</text>
+</svg>

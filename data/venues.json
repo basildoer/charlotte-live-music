@@ -1,0 +1,266 @@
+[
+  {
+    "name": "Amor Artis Brewing",
+    "address": "204 Main St, Fort Mill, SC 29715",
+    "kind": "brewery",
+    "events_url": "https://amorartisbrewing.com/fort-mill-amor-artis-brewing-events/list/?tribe-bar-date=2026-11-14",
+    "note": "Own events page read Dec 9. Last live music was Sol Session Nov 14; Dec 2026-Feb 2027 listings are only Yoga Untapped and Mug Club, so no dated shows in the window.",
+    "showCount": 0
+  },
+  {
+    "name": "Amos' Southend",
+    "address": "1423 S Tryon St, Charlotte, NC 28203",
+    "kind": "venue",
+    "events_url": "http://amossouthend.com/",
+    "note": "Own site read Dec 9 with full Dec-Jan listings. Landslide, Witchpit, The Warped Band, KINGS X, Feeling 22 and Excitable are listed on the site without dates, so they are not included; Feb 5 Dead Letter Office date is from Bandsintown. Dec 30 Whiskey Glasses Nashville (Bandsintown only) omitted because the venue's own December list does not include it.",
+    "showCount": 16
+  },
+  {
+    "name": "Birdsong Brewing",
+    "address": "1016 N Davidson St, Charlotte, NC 28206",
+    "kind": "brewery",
+    "events_url": "https://birdsongbrewing.com/events",
+    "note": "Own events page (birdsongbrewing.com/events). Dec 12 15th Anniversary show (3 acts) plus monthly first-Wednesday Bluegrass Jam (Jan 7, Feb 4). Dec 2 jam was before the window.",
+    "showCount": 5
+  },
+  {
+    "name": "Bojangles Coliseum",
+    "address": "2700 E Independence Blvd, Charlotte, NC 28205",
+    "kind": "venue",
+    "events_url": "https://www.ticketmaster.com/bojangles-coliseum-tickets-charlotte/venue/368653?camefrom=cfc_bojangles_website_boxoffice",
+    "note": "Schedule from the venue's Ticketmaster page. Checkers games and Real American Freestyle excluded; only The Arrival and Widespread Panic are live music in the window.",
+    "showCount": 2
+  },
+  {
+    "name": "Booth Playhouse",
+    "address": "130 N Tryon St, Charlotte, NC",
+    "kind": "venue",
+    "events_url": "https://www.blumenthalarts.org/offers/",
+    "note": "Blumenthal Arts venue; events taken from blumenthalarts.org listings. The Three Spirits and Elf the Musical (theater) excluded.",
+    "showCount": 2
+  },
+  {
+    "name": "Divine Barrel Brewing",
+    "address": "3701 N Davidson St, Charlotte, NC 28205",
+    "kind": "brewery",
+    "events_url": "https://divinebarrel.com/upcoming-events/category/concert/page/4/?tribe-bar-date=2026-02-27",
+    "note": "Own concert-category events page read Dec 9; only one concert in the window (Dec 20 Sunday Jazz). Address per the venue's own site is 3701 N Davidson St (the task listed 1621 N Davidson St).",
+    "showCount": 1
+  },
+  {
+    "name": "Eighty Eights",
+    "address": "4237 Raleigh St Ste 3, Charlotte, NC 28213",
+    "kind": "venue",
+    "events_url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
+    "note": "No own events page found; listings via venue Instagram/Facebook and Eventbrite. Standing weekly pattern: Wed Bop Theory Jazz Jam 8-11 PM ($10), Thu Dueling Pianos 8-11 PM, Sun Any Given Sunday 7-10 PM, Fri/Sat sets 7 & 9:30 PM with acts announced week by week (no Fri/Sat acts known in window). Dec 24 Dueling Pianos replaced by Jazz & Cocktails per venue listing; Dec 22 has both Velvet Verses and Winter Jazz Wonderland listed.",
+    "showCount": 29
+  },
+  {
+    "name": "Free Range Brewing",
+    "address": "2320 N Davidson St, Charlotte, NC",
+    "kind": "brewery",
+    "events_url": "https://freerangebrewing.com/events",
+    "note": "Own events page lists only through Dec 16, 2026; only one live-music show in that span (Dec 13). Later Live Music Sundays unconfirmed.",
+    "showCount": 1
+  },
+  {
+    "name": "Knight Theater",
+    "address": "430 S Tryon St, Charlotte, NC 28202",
+    "kind": "venue",
+    "events_url": "https://www.blumenthalarts.org/offers/",
+    "note": "Blumenthal Arts venue; events taken from blumenthalarts.org listings. Multi-performance runs (Cirque de Noel Dec 11-13, Holiday Pops Dec 18-20, Heart of The Blues Jan 22-23) have no per-show times published, so time is null except the Dec 19 11 AM family show and Jan 23 11 AM Blues on Parade. The Hip Hop Nutcracker (dance), Nutcracker ballet and comedy shows excluded.",
+    "showCount": 13
+  },
+  {
+    "name": "Lore Brewing",
+    "address": "1218 Rosemont Dr, Indian Land, SC 29707",
+    "kind": "brewery",
+    "events_url": null,
+    "note": "No own events page found; listings via Bandsintown and artist posts. Standing Live Music Saturdays at 6 PM (acts announced week by week; Dec 12/19/26, Jan 2/9/16/23/30, Feb 6 included as unnamed series entries). Joe Middleton date conflicts: artist's own December schedule says Dec 18, Bandsintown says Dec 17; Dec 18 used.",
+    "showCount": 11
+  },
+  {
+    "name": "Middle C Jazz",
+    "address": "300 S Brevard St, Charlotte, NC 28202",
+    "kind": "venue",
+    "events_url": "https://middlecjazz.com/events/",
+    "note": "Venue events page is a ticket FAQ with no dated calendar (calendar link did not resolve), so dates/times are from AXS/Bandsintown/Gametime listings corroborated across sources; venue homepage confirms the Bria Skonberg, Kim & Kayla Waters and Mindi Abair bookings. No venue-listed prices found, so prices are null. Dec 31 NYE act is Voltage Brothers per Uptown Charlotte guide.",
+    "showCount": 29
+  },
+  {
+    "name": "Neighborhood Theatre",
+    "address": "511 E 36th St, Charlotte, NC",
+    "kind": "venue",
+    "events_url": null,
+    "note": "Own homepage read Dec 8-9; exact events URL not retained in this session. Dec 13 Denny Love is from Ticketmaster/aggregators (not on venue homepage). Emo Night Karaoke Jan 23 excluded (karaoke, not live music).",
+    "showCount": 14
+  },
+  {
+    "name": "NoDa Brewing Company",
+    "address": "2921 N Tryon St, Charlotte, NC 28206",
+    "kind": "brewery",
+    "events_url": null,
+    "note": "Own site (nodabrewing.com) lists weekly live music at Wine & Prime Wednesdays and the Charlotte Symphony On Tap series, but no named acts in the window (next On Tap is Mar 16-17, 2027). Dec 12 Holiday Silent Disco is a DJ event, excluded.",
+    "showCount": 0
+  },
+  {
+    "name": "Olde Mecklenburg Brewery (Ballantyne)",
+    "address": "15025 Bowl St, Charlotte, NC 28277",
+    "kind": "brewery",
+    "events_url": null,
+    "note": "Same as LoSo: Christmas Market weekends advertise live music in the Biergarten with no named acts or set times published, so no dated shows are included.",
+    "showCount": 0
+  },
+  {
+    "name": "Olde Mecklenburg Brewery (LoSo)",
+    "address": "4150 Yancey Rd, Charlotte, NC 28217",
+    "kind": "brewery",
+    "events_url": null,
+    "note": "Christmas Market weekends (Nov 27-29, Dec 4-6, 11-13, 18-20) advertise live music in the Biergarten, but no named acts or set times are published, so no dated shows are included.",
+    "showCount": 0
+  },
+  {
+    "name": "Ovens Auditorium",
+    "address": "2900 E Independence Blvd, Charlotte, NC 28205",
+    "kind": "venue",
+    "events_url": "https://www.ticketmaster.com/ovens-auditorium-tickets-charlotte/venue/368656",
+    "note": "Schedule from the venue's Ticketmaster page. Comedy (Rene Vaca, Gary Owen, Jo Koy, Heather McMahan), ballet and the cancelled Feb 2 Christine D'Clario show excluded.",
+    "showCount": 5
+  },
+  {
+    "name": "Petra's",
+    "address": "1919 Commonwealth Ave, Charlotte, NC",
+    "kind": "venue",
+    "events_url": "https://petrasbar.com/",
+    "note": "Own events page read Dec 8-9 (December calendar plus Jan 1-2); exact events URL not retained. Karaoke nights, Tiny Dances, burlesque/dance parties and the Hazy Sunday DJ day party excluded. Page only lists through Jan 2, 2027. Events URL verified Dec 9, 2026: the homepage serves The Events Calendar listings with JSON-LD.",
+    "showCount": 14
+  },
+  {
+    "name": "Replay Brewing",
+    "address": "1317 Broadcloth St, Fort Mill, SC 29715",
+    "kind": "brewery",
+    "events_url": "https://www.replaybrewing.com/",
+    "note": "Own site read Dec 9. Upcoming events are weekly recurring (trivia, music bingo, run club, pinball) with no named live-music acts in the window.",
+    "showCount": 0
+  },
+  {
+    "name": "Resident Culture Brewing",
+    "address": "2101 Central Ave, Charlotte, NC 28205",
+    "kind": "brewery",
+    "events_url": "https://residentculturebrewing.com/event/apres-ski-party-2026-11-13/",
+    "note": "December live-music dates are from the brewery's own December taproom video (The Beta Macks Dec 12, Heart & Soul Dec 19, The Ventucky Stompers at the Dec 31 NYE party). Food Truck Fridays have live music with no named acts.",
+    "showCount": 3
+  },
+  {
+    "name": "Snug Harbor",
+    "address": "1228 Gordon St, Charlotte, NC 28205",
+    "kind": "venue",
+    "events_url": "http://snugrock.com",
+    "note": "Own site read Dec 9 with full schedule through May 2027. Standard times: Mon/Tue shows 8 PM, Wed/Fri/Sat shows 9 PM. No prices listed on the venue site, so prices are null. Thursday/Sunday karaoke excluded.",
+    "showCount": 15
+  },
+  {
+    "name": "Spectrum Center",
+    "address": "333 E Trade St, Charlotte, NC 28202",
+    "kind": "venue",
+    "events_url": "https://charlotte.events/venue/spectrum-center/",
+    "note": "Schedule from the venue's Ticketmaster page. Hornets games, tennis and Hot Wheels Monster Trucks excluded; only Trans-Siberian Orchestra and Andrea Bocelli are live music in the window.",
+    "showCount": 3
+  },
+  {
+    "name": "Sycamore Brewing",
+    "address": "2161 Hawkins St, Charlotte, NC",
+    "kind": "brewery",
+    "events_url": null,
+    "note": "Wanderlog lists Sycamore Brewing as permanently closed; no live-music listings found for the window.",
+    "showCount": 0
+  },
+  {
+    "name": "The Evening Muse",
+    "address": "3227 N Davidson St, Charlotte, NC 28205",
+    "kind": "venue",
+    "events_url": "https://www.eventbrite.com/cc/december-2026-4856679?aff=odclrlmcfto",
+    "note": "Venue homepage links to Eventbrite month collections (Dec 2026, Jan 2027, Feb 2027); all shows listed are free. Dec 8 James Bruner show was CANCELED and excluded; Dec 20 aMUSEd comedy and Dec 25 HAPPY HOLIDAYS (no act) excluded.",
+    "showCount": 38
+  },
+  {
+    "name": "The Fillmore Charlotte",
+    "address": "820 Hamilton St, Charlotte, NC",
+    "kind": "venue",
+    "events_url": null,
+    "note": "Own fillmorenc.com pages read Dec 8-9 (Dec calendar page returned no events, so shows are from the venue's own event pages found via search); exact events URL not retained. DJ/electronic sets (Liquid Stranger) and the Dec 9 podcast excluded.",
+    "showCount": 11
+  },
+  {
+    "name": "The Milestone",
+    "address": "3400 Tuckaseegee Rd, Charlotte, NC 28208",
+    "kind": "venue",
+    "events_url": "https://themilestone.club/",
+    "note": "Own site shows only the current featured show (Dec 12 Catholic Morphine Fest II); remaining dates are from livemusicclt.com (which cites themilestone.club as its source) and Bandsintown. Dec 19 Digital Noir DJ night excluded.",
+    "showCount": 16
+  },
+  {
+    "name": "The Underground",
+    "address": "820 Hamilton St, Charlotte, NC",
+    "kind": "venue",
+    "events_url": null,
+    "note": "Room within The Fillmore Charlotte complex; own fillmorenc.com room page read Dec 8-9. DJ/rave parties (U+Me+RNB, House Party Rave, Kawaii Rave, Club 90s, 2000s Rave, DJ Meredith Marks, GOLDEN K-Pop Party) excluded.",
+    "showCount": 4
+  },
+  {
+    "name": "Tommy's Pub",
+    "address": "3124 Eastway Dr Ste 710, Charlotte, NC 28205",
+    "kind": "venue",
+    "events_url": null,
+    "note": "No own events page found (venue lists Facebook as its site); only one dated show in the window, from Bandsintown.",
+    "showCount": 1
+  },
+  {
+    "name": "Town Brewing Co.",
+    "address": "800 Grandin Rd, Charlotte, NC",
+    "kind": "brewery",
+    "events_url": null,
+    "note": "Own homepage read Dec 8-9; no live music listed through Dec 27, 2026 (only run club, trivia, Trail Talk, Kids Eat Free, Sip & Stitch, Christmas). Exact events URL not retained.",
+    "showCount": 0
+  },
+  {
+    "name": "Triple C Brewing",
+    "address": "2900 Griffith St, Charlotte, NC 28203",
+    "kind": "brewery",
+    "events_url": "https://triplecbrewing.com/live-music-events",
+    "note": "Own live-music-events page read in full Dec 9 (782 lines, Nov-Dec 2026). No live-music acts in the Dec 8-Feb 6 window; only Grievous Angels Band on Nov 21 (before window). Rest is trivia, yoga, run club, line dancing, comedy and markets.",
+    "showCount": 0
+  },
+  {
+    "name": "U.S. National Whitewater Center",
+    "address": "5000 Whitewater Center Parkway, Charlotte, NC 28214",
+    "kind": "venue",
+    "events_url": "https://whitewater.org/events-races/river-jam/",
+    "note": "Home of River Jam, the Center's free outdoor concert series: over 80 shows on Thursday, Friday and Saturday nights, May through September, plus music at its festivals. Concerts are free; parking is $13 per vehicle. The season is out of the current winter window, so no dated shows are listed yet — the daily refresh will pick up the River Jam lineup from the Center's own River Jam page once the next season is posted.",
+    "showCount": 0
+  },
+  {
+    "name": "Visulite Theatre",
+    "address": "1615 Elizabeth Ave, Charlotte, NC",
+    "kind": "venue",
+    "events_url": "https://visulite.com/",
+    "note": "Own events page is the homepage (visulite.com), which lists shows with date, headliner, supports, doors/show times and prices; URL and layout verified Dec 9, 2026.",
+    "showCount": 19
+  },
+  {
+    "name": "Wooden Robot Brewery (Brewery, South End)",
+    "address": "1440 S Tryon St, Charlotte, NC 28203",
+    "kind": "brewery",
+    "events_url": "https://woodenrobotbrewery.com/event/krampus-krawl-2026-2026-12-05/",
+    "note": "Own site read Dec 9. Only dated live music found was the Dec 5 Krampus Krawl (before the window); no Dec 8-Feb 6 live-music acts listed.",
+    "showCount": 0
+  },
+  {
+    "name": "Wooden Robot Brewery (The Chamber, NoDa)",
+    "address": "416 E 36th St #100, Charlotte, NC 28205",
+    "kind": "brewery",
+    "events_url": "https://woodenrobotbrewery.com/event/krampus-krawl-2026-2026-12-05/",
+    "note": "Krampus Krawl live music was at The Chamber on Dec 5 (before the window). The monthly 36th Street Market with live music ended its season Oct 31; no Dec 8-Feb 6 live-music acts listed.",
+    "showCount": 0
+  }
+]

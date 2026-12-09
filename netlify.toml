@@ -1,0 +1,16 @@
+# Netlify configuration for Charlotte Live Music.
+# - Publishes the static site from the repo root.
+# - The daily refresh is a GitHub Actions workflow (see
+#   .github/workflows/refresh.yml), NOT a Netlify scheduled function: the
+#   old scheduled chunk functions were removed when the refresh moved to
+#   Actions. netlify/functions/refresh.mjs is only the on-demand endpoint
+#   for the site's Refresh button.
+# - included_files makes the data and refresh code available to the
+#   function at runtime; without them it cannot read the listings.
+
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[functions]
+  included_files = ["data/**", "refresh/**"]
