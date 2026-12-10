@@ -95,8 +95,8 @@
     "genre": null,
     "price": "$23.91 - $26.68",
     "url": "https://www.eventbrite.com/e/easy-honey-with-the-wallabies-tickets-2002559327857?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "Easy Honey with The Wallabies",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/easy-honey-with-the-wallabies-tickets-2002559327857"
   },
   {
     "act": "Mindi Abair's I Can't Wait For Christmas Tour, 2026",
@@ -128,8 +128,8 @@
     "genre": null,
     "price": "$26.68 - $32.26",
     "url": "https://www.eventbrite.com/e/pyletribe-featuring-artimus-pyle-tickets-2002349777085?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "Pyletribe featuring Artimus Pyle",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/pyletribe-featuring-artimus-pyle-tickets-2002349777085"
   },
   {
     "act": "FRIENDSHIP + CHARLOTTE CORNFIELD",
@@ -260,8 +260,8 @@
     "genre": null,
     "price": null,
     "url": "https://residentculturebrewing.com/",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "When you step through the portal to Resident Culture’s realm, you reach a space where the absurd is normalized and accepted.",
+    "descriptionSourceUrl": "https://residentculturebrewing.com/"
   },
   {
     "act": "Kim & Kayla Waters, Urban Jazz Royalty",
@@ -271,8 +271,8 @@
     "genre": "Jazz",
     "price": null,
     "url": "https://middlecjazz.com/event/kim-kayla-waters-urban-jazz-royalty/",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "To share a breathtaking family legacy, Kim Waters returns to Middle C Jazz with his legendary saxophone mastery, joined by daughter Kayla Waters’ brilliant, chart-topping piano prowess for an unforgettable night of contemporary jazz.",
+    "descriptionSourceUrl": "https://middlecjazz.com/event/kim-kayla-waters-urban-jazz-royalty/"
   },
   {
     "act": "Live Music Saturday",
@@ -315,8 +315,19 @@
     "genre": null,
     "price": "$31.96 - $37.75",
     "url": "https://www.eventbrite.com/e/susto-solo-show-reserved-seats-sro-sold-out-tickets-2000606771709?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "SUSTO Solo Show (Reserved Seats & SRO)",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/susto-solo-show-reserved-seats-sro-sold-out-tickets-2000606771709?aff=odcleoeventsincollection"
+  },
+  {
+    "act": "SUSTO Solo Show (Reserved Seats & SRO) - SOLD OUT",
+    "date": "2026-12-12",
+    "time": "7:00 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": null,
+    "url": "https://www.eventbrite.com/e/susto-solo-show-reserved-seats-sro-sold-out-tickets-2000606771709",
+    "description": "SUSTO Solo Show (Reserved Seats & SRO)",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/susto-solo-show-reserved-seats-sro-sold-out-tickets-2000606771709"
   },
   {
     "act": "Trans-Siberian Orchestra (Evening Show)",
@@ -359,8 +370,8 @@
     "genre": "Jazz",
     "price": null,
     "url": "https://middlecjazz.com/event/kim-kayla-waters-urban-jazz-royalty-2/",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "To share a breathtaking family legacy, Kim Waters returns to Middle C Jazz with his legendary saxophone mastery, joined by daughter Kayla Waters’ brilliant, chart-topping piano prowess for an unforgettable night of contemporary jazz.",
+    "descriptionSourceUrl": "https://middlecjazz.com/event/kim-kayla-waters-urban-jazz-royalty-2/"
   },
   {
     "act": "MIDNITER",
@@ -381,8 +392,8 @@
     "genre": null,
     "price": "$32.26 - $38.10",
     "url": "https://www.eventbrite.com/e/susto-solo-show-reserved-seats-sro-second-show-added-tickets-2003861150644?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "SUSTO Solo Show (Reserved Seats & SRO)",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/susto-solo-show-reserved-seats-sro-second-show-added-tickets-2003861150644"
   },
   {
     "act": "Charlotte Symphony: Cirque de Noel",
@@ -425,8 +436,8 @@
     "genre": "Jazz",
     "price": null,
     "url": "https://middlecjazz.com/event/evan-taylor-adrian-crutchfield-other-holiday-delights/",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "Join world-renowned saxophonist Adrian Crutchfield and versatile trumpet master Evan Taylor for an unforgettable evening of high-energy jazz, funk, and festive “Holiday Delights.",
+    "descriptionSourceUrl": "https://middlecjazz.com/event/evan-taylor-adrian-crutchfield-other-holiday-delights/"
   },
   {
     "act": "Any Given Sunday",
@@ -480,8 +491,8 @@
     "genre": null,
     "price": "$26.68 - $32.26",
     "url": "https://www.eventbrite.com/e/hannah-wicklund-the-red-gorilla-tour-with-slow-funeral-and-leah-blevins-tickets-2002103694044?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "Hannah Wicklund with Slow Funeral and Leah Blevins",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/hannah-wicklund-the-red-gorilla-tour-with-slow-funeral-and-leah-blevins-tickets-2002103694044"
   },
   {
     "act": "Find Your Muse Open MIC featuring Dru Billions!",
@@ -491,8 +502,8 @@
     "genre": null,
     "price": "$8.24",
     "url": "https://www.eventbrite.com/e/find-your-muse-open-mic-featuring-dru-billions-tickets-2000638493590?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "Charlotte's longest running and #1 Open MIC",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/find-your-muse-open-mic-featuring-dru-billions-tickets-2000638493590"
   },
   {
     "act": "The Bill Hanna Legacy Jazz Session",
@@ -579,8 +590,8 @@
     "genre": null,
     "price": "$22.59 - $28.65",
     "url": "https://www.eventbrite.com/e/iluka-the-wings-tour-with-peggy-sold-out-tickets-2000487250217?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "ILUKA",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/iluka-the-wings-tour-with-peggy-sold-out-tickets-2000487250217"
   },
   {
     "act": "American Football",
@@ -601,8 +612,8 @@
     "genre": "Jazz",
     "price": "$10 cover",
     "url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "Get ready to groove and jam with some smooth jazz vibes at our Bop Theory Jazz Jam event!",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse"
   },
   {
     "act": "A Charlie Brown Christmas - Featuring Lovell Bradford and Tyra Scott (Late Show)",
@@ -689,8 +700,8 @@
     "genre": null,
     "price": "$15.00 advanced / $20.00 day of show",
     "url": "https://visulite.com/",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "with FACULTY LOUNGE (formerly Pdaddies) Thursday, December 17, 2026 at Visulite Theatre Doors open at 07:00 PM / Show starts at 08:00 PM",
+    "descriptionSourceUrl": "https://visulite.com/"
   },
   {
     "act": "A Charlie Brown Christmas - Featuring Lovell Bradford and Tyra Scott (Late Show)",
@@ -744,8 +755,19 @@
     "genre": null,
     "price": "$20.57 - $23.91",
     "url": "https://www.eventbrite.com/e/karla-davis-holiday-show-tickets-2004954095672?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "Karla Davis Holiday Show",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/karla-davis-holiday-show-tickets-2004954095672?aff=odcleoeventsincollection"
+  },
+  {
+    "act": "Karla Davis Holiday Show - SOLD OUT",
+    "date": "2026-12-18",
+    "time": "7:00 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": null,
+    "url": "https://www.eventbrite.com/e/karla-davis-holiday-show-sold-out-tickets-2004954095672",
+    "description": "Karla Davis Holiday Show",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/karla-davis-holiday-show-sold-out-tickets-2004954095672"
   },
   {
     "act": "AJ Ghent and His Singing Guitar",
@@ -920,8 +942,8 @@
     "genre": null,
     "price": "$26.68 - $32.26",
     "url": "https://www.eventbrite.com/e/a-candlelight-christmas-with-erick-baker-reserved-seats-sro-tickets-1998653776247?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "A Candlelight Christmas with Erick Baker (Reserved Seats & SRO)",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/a-candlelight-christmas-with-erick-baker-reserved-seats-sro-tickets-1998653776247"
   },
   {
     "act": "Jeff Parker ETA IVtet",
@@ -1074,8 +1096,8 @@
     "genre": null,
     "price": "$8.31",
     "url": "https://www.eventbrite.com/e/find-your-muse-open-mic-featuring-you-and-your-original-tunes-tickets-2000638565806?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "Charlotte's longest running and #1 Open MIC",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/find-your-muse-open-mic-featuring-you-and-your-original-tunes-tickets-2000638565806"
   },
   {
     "act": "The Bill Hanna Legacy Jazz Session",
@@ -1188,6 +1210,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "HAPPY HOLIDAYS",
+    "date": "2026-12-25",
+    "time": null,
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": null,
+    "url": "https://www.eventbrite.com/e/happy-holidays-tickets-2005826401763",
+    "description": "WISHING YOU AND YOURS A PEACEFUL AND LOVING HOLIDAY",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/happy-holidays-tickets-2005826401763"
+  },
+  {
     "act": "OFF THE WALL",
     "date": "2026-12-26",
     "time": null,
@@ -1272,8 +1305,8 @@
     "genre": null,
     "price": "$8.31",
     "url": "https://www.eventbrite.com/e/find-your-muse-open-mic-featuring-you-and-your-original-tunes-tickets-2000638612947?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "Charlotte's longest running and #1 Open MIC",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/find-your-muse-open-mic-featuring-you-and-your-original-tunes-tickets-2000638612947"
   },
   {
     "act": "The Bill Hanna Legacy Jazz Session",
@@ -1305,8 +1338,8 @@
     "genre": null,
     "price": "$11.66 - $20.57",
     "url": "https://www.eventbrite.com/e/sam-on-someday-tickets-2005550571748?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "Sam on Someday at The Evening Muse!",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/sam-on-someday-tickets-2005550571748"
   },
   {
     "act": "Tim Scott - On the Record: Round About Midnight",
@@ -1327,8 +1360,8 @@
     "genre": null,
     "price": "$17.22",
     "url": "https://www.eventbrite.com/e/chip-mcgee-and-dane-page-and-alexa-jenson-tickets-2005284006444?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "Chip McGee and Dane Page and Alexa Jenson",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/chip-mcgee-and-dane-page-and-alexa-jenson-tickets-2005284006444"
   },
   {
     "act": "Bop Theory Jazz Jam",
@@ -2706,6 +2739,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "TAS (The Album Series) RECREATING THE ZAPPA EXPERIENCE",
+    "date": "2027-02-06",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$15.00 advanced",
+    "url": "https://visulite.com/shows/details/showID/11138",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Chris Botti",
     "date": "2027-02-06",
     "time": "8:30 PM",
@@ -2761,6 +2805,39 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "ONE IRISH ROVER BAND - Celebrating the Music of Van Morrison",
+    "date": "2027-02-13",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$25.00 advanced",
+    "url": "https://visulite.com/shows/details/showID/11108",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "RAYNES with TBA",
+    "date": "2027-02-15",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$20.00 advanced",
+    "url": "https://visulite.com/shows/details/showID/11113",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "An Evening With SUN GROWN Formerly: Suns of Stars",
+    "date": "2027-02-18",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$15.00 advanced",
+    "url": "https://visulite.com/shows/details/showID/11133",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "DUUNES with Vision Arcade, Outside Dog",
     "date": "2027-02-19",
     "time": null,
@@ -2768,6 +2845,28 @@
     "genre": null,
     "price": null,
     "url": "https://ci.ovationtix.com/36423/production/1294817?performanceId=11883127",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "JUPITER COYOTE",
+    "date": "2027-02-19",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$20.00 advanced",
+    "url": "https://visulite.com/shows/details/showID/11116",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "BADMOTORFINGER - The Ultimate Soundgarden Tribute",
+    "date": "2027-02-20",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$15.00 advanced",
+    "url": "https://visulite.com/shows/details/showID/11125",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2794,6 +2893,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "KENDALL STREET COMPANY Lovers Tour 2027 with FO DANIELS",
+    "date": "2027-02-25",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$20.00 advanced",
+    "url": "https://visulite.com/shows/details/showID/11128",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "THE BLACKOUTS with Celler Dwellers, Willingdon",
     "date": "2027-02-26",
     "time": null,
@@ -2801,6 +2911,17 @@
     "genre": null,
     "price": null,
     "url": "https://ci.ovationtix.com/36423/production/1297474?performanceId=11893615",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "ASHES & ARROWS Impossible Dream Tour with TBA",
+    "date": "2027-02-27",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$20.00 advanced",
+    "url": "https://visulite.com/shows/details/showID/11117",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2816,6 +2937,39 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "MARTIN SEXTON - Live Wide Open Tour",
+    "date": "2027-03-06",
+    "time": null,
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": null,
+    "url": "https://visulite.com/shows/details/showID/11145",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "FIRESIDE COLLECTIVE + DIZGO",
+    "date": "2027-03-11",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$20.00 advanced",
+    "url": "https://visulite.com/shows/details/showID/11129",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "ALEX SAMPSON with TBA",
+    "date": "2027-03-18",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$25.00 advanced",
+    "url": "https://visulite.com/shows/details/showID/11109",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "DONEFOR with ALYK, Laniidae",
     "date": "2027-03-19",
     "time": null,
@@ -2823,6 +2977,17 @@
     "genre": null,
     "price": null,
     "url": "https://ci.ovationtix.com/36423/production/1298506?performanceId=11897041",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "OUR LIPS ARE SEALED - Music of The Go-Gos and The Bangles",
+    "date": "2027-03-19",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$20.00 advanced",
+    "url": "https://visulite.com/shows/details/showID/11105",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2838,6 +3003,39 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "ROBERT JON & THE WRECK with TBA",
+    "date": "2027-03-24",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$35.00 advanced",
+    "url": "https://visulite.com/shows/details/showID/11092",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "RIO ROMEO Personal Slot Machine Tour",
+    "date": "2027-04-11",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$23.50 advanced",
+    "url": "https://visulite.com/shows/details/showID/11126",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "YELLOW HOUSE with TBA",
+    "date": "2027-04-22",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$20.00 advanced",
+    "url": "https://visulite.com/shows/details/showID/11114",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "BABES IN CANYON with Camp Bedford, Smokey Brights",
     "date": "2027-04-23",
     "time": null,
@@ -2845,6 +3043,17 @@
     "genre": null,
     "price": null,
     "url": "https://ci.ovationtix.com/36423/production/1295500?performanceId=11886259",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "KING BUFFALO Doomsayer Tour with PINK FUZZ",
+    "date": "2027-04-23",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$25.00 advanced",
+    "url": "https://visulite.com/shows/details/showID/11136",
     "description": null,
     "descriptionSourceUrl": null
   },
