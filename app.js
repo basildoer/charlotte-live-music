@@ -18,8 +18,22 @@
   var REFRESH_ENDPOINT = CONFIG.refreshEndpoint || null;
   var STALE_MS = (CONFIG.staleHours || 3) * 60 * 60 * 1000;
   var CACHE_KEY = "clm-cache-v1";
+  var FAV_KEY = "clm-favorite-venues-v1";
   var POLL_MS = 15000;
   var POLL_MAX = 20;
+
+  // Favorite venues persist on the device, no account needed.
+  function loadFavorites() {
+    try {
+      var raw = JSON.parse(localStorage.getItem(FAV_KEY) || "[]");
+      if (Array.isArray(raw)) return raw.filter(function (n) { return typeof n === "string"; });
+    } catch (e) { /* storage may be unavailable */ }
+    return [];
+  }
+
+  function saveFavorites(list) {
+    try { localStorage.setItem(FAV_KEY, JSON.stringify(list)); } catch (e) { /* best-effort */ }
+  }
 
   var state = {
     shows: [],
@@ -31,7 +45,8 @@
     query: "",
     checking: false,
     pollTimer: null,
-    pollToken: 0
+    pollToken: 0,
+    favorites: loadFavorites()
   };
 
   var $ = function (id) { return document.getElementById(id); };
@@ -104,6 +119,26 @@
   function venueKind(name) {
     var v = state.venueByName[name];
     return v ? v.kind : null;
+  }
+
+  function isFavorite(name) {
+    return state.favorites.indexOf(name) !== -1;
+  }
+
+  function toggleFavorite(name) {
+    var i = state.favorites.indexOf(name);
+    if (i === -1) state.favorites.push(name);
+    else state.favorites.splice(i, 1);
+    saveFavorites(state.favorites);
+  }
+
+  // Star button for a venue: filled when favorited, outline otherwise.
+  function favBtnHTML(name) {
+    var fav = isFavorite(name);
+    return '<button class="fav-btn' + (fav ? " is-fav" : "") + '" type="button" data-fav-venue="' + esc(name) +
+      '" aria-label="' + (fav ? "Remove " : "Favorite ") + esc(name) +
+      '" title="' + (fav ? "Remove from favorites" : "Favorite this venue") + '">' +
+      (fav ? "★" : "☆") + "</button>";
   }
 
   function applyData(data) {
@@ -182,6 +217,7 @@
       if (state.filter === "brewery" && venueKind(s.venue) !== "brewery") return false;
       if (state.filter === "venue" && venueKind(s.venue) !== "venue") return false;
       if (state.filter === "free" && !isFree(s)) return false;
+      if (state.filter === "favorites" && !isFavorite(s.venue)) return false;
       if (q && s.act.toLowerCase().indexOf(q) === -1 &&
           s.venue.toLowerCase().indexOf(q) === -1) return false;
       return true;
@@ -201,6 +237,7 @@
       '<span class="sep">·</span>' + (s.price ? esc(s.price) : "Price not listed");
     return '<div class="show-row">' +
       '<button class="act-btn" type="button" data-show-idx="' + idx + '">' + esc(s.act) + "</button>" +
+      favBtnHTML(s.venue) +
       genre +
       '<p class="show-meta">' + meta + "</p>" +
       "</div>";
@@ -208,6 +245,14 @@
 
   function renderShows() {
     var list = visibleShows();
+    // Favorites first within each date, then by time.
+    list.sort(function (a, b) {
+      if (a.date !== b.date) return a.date < b.date ? -1 : 1;
+      var fa = isFavorite(a.venue) ? 0 : 1;
+      var fb = isFavorite(b.venue) ? 0 : 1;
+      if (fa !== fb) return fa - fb;
+      return timeMinutes(a.time) - timeMinutes(b.time);
+    });
     var html = "";
     var currentDate = null;
     list.forEach(function (s) {
@@ -227,6 +272,7 @@
     return state.venues.filter(function (v) {
       if (state.filter === "brewery" && v.kind !== "brewery") return false;
       if (state.filter === "venue" && v.kind !== "venue") return false;
+      if (state.filter === "favorites" && !isFavorite(v.name)) return false;
       if (q && v.name.toLowerCase().indexOf(q) === -1 &&
           (v.address || "").toLowerCase().indexOf(q) === -1) return false;
       return true;
@@ -235,13 +281,17 @@
 
   function renderVenues() {
     var list = visibleVenues();
+    // Favorite venues first, otherwise keep the directory order.
+    list.sort(function (a, b) {
+      return (isFavorite(a.name) ? 0 : 1) - (isFavorite(b.name) ? 0 : 1);
+    });
     var html = list.map(function (v) {
       var badge = v.kind === "brewery" ? "Brewery" : "Venue";
       var link = v.events_url
         ? '<p class="venue-links"><a href="' + esc(v.events_url) + '" target="_blank" rel="noopener">Venue events page</a></p>'
         : '<p class="venue-links">No events page on file.</p>';
       return '<article class="venue-card">' +
-        "<h3>" + esc(v.name) + '<span class="kind-badge">' + badge + "</span></h3>" +
+        "<h3>" + favBtnHTML(v.name) + esc(v.name) + '<span class="kind-badge">' + badge + "</span></h3>" +
         '<p class="venue-addr">' + esc(v.address || "") + "</p>" +
         '<p class="venue-note">' + esc(v.note || "") + "</p>" +
         "<p class=\"venue-note\"><strong>" + (v.showCount || 0) + "</strong> show" +
@@ -291,7 +341,7 @@
     var body = "<h2 id=\"modalTitle\">" + esc(show.act) + "</h2>";
     body += '<p class="detail-when">' + esc(fmtDateLong(show.date)) +
       (show.time ? " · " + esc(show.time) : " · Time not listed") + "</p>";
-    body += "<p><strong>" + esc(show.venue) + "</strong>" +
+    body += "<p>" + favBtnHTML(show.venue) + "<strong>" + esc(show.venue) + "</strong>" +
       (v.address ? "<br>" + esc(v.address) : "") + "</p>";
     if (show.genre) body += "<p>Genre: <strong>" + esc(show.genre) + "</strong></p>";
     body += "<p>Price: <strong>" + (show.price ? esc(show.price) : "Not listed") + "</strong></p>";
@@ -304,10 +354,16 @@
     } else {
       body += '<p class="detail-desc missing">No description found for this act yet — the listing didn\u2019t include one, and no reliable bio turned up. Check the venue\u2019s page for details.</p>';
     }
-    body += '<p class="detail-links">';
-    if (show.url) body += '<a href="' + esc(show.url) + '" target="_blank" rel="noopener">Tickets / details</a>';
-    if (v.events_url) body += '<a href="' + esc(v.events_url) + '" target="_blank" rel="noopener">Venue events page</a>';
-    body += "</p>";
+    // The ticket link is the main call to action. When the listing has no
+    // ticket URL, the venue's own events page is the button instead.
+    var links = "";
+    if (show.url) {
+      links += '<a class="detail-cta" href="' + esc(show.url) + '" target="_blank" rel="noopener">Get tickets</a>';
+      if (v.events_url) links += '<a href="' + esc(v.events_url) + '" target="_blank" rel="noopener">Venue events page</a>';
+    } else if (v.events_url) {
+      links += '<a class="detail-cta" href="' + esc(v.events_url) + '" target="_blank" rel="noopener">Venue events page</a>';
+    }
+    if (links) body += '<p class="detail-links">' + links + "</p>";
     $("modalBody").innerHTML = body;
     $("modalOverlay").hidden = false;
     $("modalClose").focus();
@@ -423,10 +479,35 @@
   });
 
   showsEl.addEventListener("click", function (e) {
+    var fav = e.target.closest ? e.target.closest(".fav-btn") : null;
+    if (fav) {
+      toggleFavorite(fav.getAttribute("data-fav-venue"));
+      render();
+      return;
+    }
     var btn = e.target.closest ? e.target.closest(".act-btn") : null;
     if (!btn) return;
     var show = state.shows[parseInt(btn.getAttribute("data-show-idx"), 10)];
     if (show) openDetail(show);
+  });
+
+  venuesEl.addEventListener("click", function (e) {
+    var fav = e.target.closest ? e.target.closest(".fav-btn") : null;
+    if (!fav) return;
+    toggleFavorite(fav.getAttribute("data-fav-venue"));
+    render();
+  });
+
+  $("modalBody").addEventListener("click", function (e) {
+    var fav = e.target.closest ? e.target.closest(".fav-btn") : null;
+    if (!fav) return;
+    var name = fav.getAttribute("data-fav-venue");
+    toggleFavorite(name);
+    var isFav = isFavorite(name);
+    fav.classList.toggle("is-fav", isFav);
+    fav.textContent = isFav ? "★" : "☆";
+    fav.setAttribute("aria-label", (isFav ? "Remove " : "Favorite ") + name);
+    render();
   });
 
   $("modalClose").addEventListener("click", closeDetail);
@@ -448,6 +529,8 @@
     render: render,
     openDetail: openDetail,
     visibleShows: visibleShows,
-    visibleVenues: visibleVenues
+    visibleVenues: visibleVenues,
+    isFavorite: isFavorite,
+    toggleFavorite: toggleFavorite
   };
 })();

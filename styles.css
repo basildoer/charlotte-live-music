@@ -288,3 +288,28 @@ main {
 .modal .detail-source a { color: var(--accent); }
 .modal .detail-links { margin-top: 14px; }
 .modal .detail-links a { color: var(--accent); margin-right: 14px; }
+
+/* Favorite star: outline until favorited, gold once it is. */
+.fav-btn {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 1.25rem;
+  line-height: 1;
+  padding: 2px 6px;
+  color: var(--muted);
+  vertical-align: middle;
+}
+.fav-btn.is-fav { color: #d9a521; }
+
+/* Ticket link as a real button so it can't be missed. */
+.modal .detail-links a.detail-cta {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-right: 14px;
+}

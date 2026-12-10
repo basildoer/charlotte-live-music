@@ -16,31 +16,56 @@
  * Without them the refresh still runs and its report is returned, but the
  * deployed site keeps its previous listings.
  *
+ * Netlify's function filesystem is read-only except /tmp, and the refresh
+ * script writes its outputs atomically (file.tmp + rename) into the data
+ * dir — pointing it at the deployed data dir fails with EROFS. So the
+ * current data files are staged in a fresh temp dir, refreshed there, and
+ * read back from there for the commit step.
+ *
  * netlify.toml must list the data and refresh files under
  * [functions] included_files so the function can read them at runtime.
  */
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { runRefresh, rotatingChunk } from "../../refresh/refresh.mjs";
 import { commitFiles, githubConfigFromEnv } from "../../refresh/github.mjs";
 
 const DATA_DIR = process.env.DATA_DIR || path.join(process.cwd(), "data");
 const CHUNKS = 4;
+const DATA_FILES = ["shows.json", "venues.json", "meta.json", "refresh-report.json"];
+
+// Stage the current data files in a fresh temp dir (the only writable
+// spot in a function) so runRefresh can write its outputs there.
+function stageWorkDir() {
+  const workDir = fs.mkdtempSync(path.join(os.tmpdir(), "clm-refresh-"));
+  for (const name of DATA_FILES) {
+    const src = path.join(DATA_DIR, name);
+    if (fs.existsSync(src)) fs.copyFileSync(src, path.join(workDir, name));
+  }
+  return workDir;
+}
+
+function readWorkFiles(workDir) {
+  return DATA_FILES
+    .filter((name) => fs.existsSync(path.join(workDir, name)))
+    .map((name) => ({
+      path: `data/${name}`,
+      content: fs.readFileSync(path.join(workDir, name), "utf8"),
+    }));
+}
 
 export const handler = async () => {
+  const workDir = stageWorkDir();
   try {
     const chunk = rotatingChunk(CHUNKS);
-    const report = await runRefresh({ dataDir: DATA_DIR, limit: 8, chunk, chunks: CHUNKS });
+    const report = await runRefresh({ dataDir: workDir, limit: 8, chunk, chunks: CHUNKS });
     let committed = null;
     let commitError = null;
     const gh = githubConfigFromEnv(process.env);
     if (gh) {
       try {
-        const files = ["shows.json", "venues.json", "meta.json", "refresh-report.json"].map((name) => ({
-          path: `data/${name}`,
-          content: fs.readFileSync(path.join(DATA_DIR, name), "utf8"),
-        }));
-        committed = await commitFiles({ ...gh, files });
+        committed = await commitFiles({ ...gh, files: readWorkFiles(workDir) });
       } catch (err) {
         commitError = String(err.message || err);
       }
@@ -59,5 +84,7 @@ export const handler = async () => {
     };
   } catch (err) {
     return { statusCode: 500, body: JSON.stringify({ ok: false, error: String(err.message || err) }) };
+  } finally {
+    try { fs.rmSync(workDir, { recursive: true, force: true }); } catch (e) { /* best-effort cleanup */ }
   }
 };

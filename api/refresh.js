@@ -18,18 +18,26 @@
  * the updated files to the GitHub repo so the site redeploys with fresh
  * listings.
  *
+ * Vercel's filesystem is read-only except /tmp, and the refresh script
+ * writes its outputs atomically (file.tmp + rename) into the data dir —
+ * pointing it at the deployed data dir fails with EROFS. So the current
+ * data files are staged in a fresh temp dir, refreshed there, and read
+ * back from there for the commit step.
+ *
  * Env required for the commit step: GITHUB_TOKEN, GITHUB_REPO, GITHUB_BRANCH.
  * Without them the refresh still runs and its report is returned, but the
  * deployed site keeps its previous listings (the function filesystem is
  * ephemeral, so nothing persists without the commit).
  */
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { runRefresh, rotatingChunk } from "../refresh/refresh.mjs";
 import { commitFiles, githubConfigFromEnv } from "../refresh/github.mjs";
 
 const DATA_DIR = process.env.DATA_DIR || path.join(process.cwd(), "data");
 const CHUNKS = 4;
+const DATA_FILES = ["shows.json", "venues.json", "meta.json", "refresh-report.json"];
 
 function pickChunk(req) {
   let raw = req.query?.chunk;
@@ -43,21 +51,38 @@ function pickChunk(req) {
   return rotatingChunk(CHUNKS);
 }
 
+// Stage the current data files in a fresh temp dir (the only writable
+// spot on Vercel) so runRefresh can write its outputs there.
+function stageWorkDir() {
+  const workDir = fs.mkdtempSync(path.join(os.tmpdir(), "clm-refresh-"));
+  for (const name of DATA_FILES) {
+    const src = path.join(DATA_DIR, name);
+    if (fs.existsSync(src)) fs.copyFileSync(src, path.join(workDir, name));
+  }
+  return workDir;
+}
+
+function readWorkFiles(workDir) {
+  return DATA_FILES
+    .filter((name) => fs.existsSync(path.join(workDir, name)))
+    .map((name) => ({
+      path: `data/${name}`,
+      content: fs.readFileSync(path.join(workDir, name), "utf8"),
+    }));
+}
+
 export default async function handler(req, res) {
+  const workDir = stageWorkDir();
   try {
     const chunk = pickChunk(req);
     const limit = parseInt(req.query?.limit ?? "", 10) || 25;
-    const report = await runRefresh({ dataDir: DATA_DIR, limit, chunk, chunks: CHUNKS });
+    const report = await runRefresh({ dataDir: workDir, limit, chunk, chunks: CHUNKS });
     let committed = null;
     let commitError = null;
     const gh = githubConfigFromEnv(process.env);
     if (gh) {
       try {
-        const files = ["shows.json", "venues.json", "meta.json", "refresh-report.json"].map((name) => ({
-          path: `data/${name}`,
-          content: fs.readFileSync(path.join(DATA_DIR, name), "utf8"),
-        }));
-        committed = await commitFiles({ ...gh, files });
+        committed = await commitFiles({ ...gh, files: readWorkFiles(workDir) });
       } catch (err) {
         commitError = String(err.message || err);
       }
@@ -73,5 +98,7 @@ export default async function handler(req, res) {
     });
   } catch (err) {
     res.status(500).json({ ok: false, error: String(err.message || err) });
+  } finally {
+    try { fs.rmSync(workDir, { recursive: true, force: true }); } catch (e) { /* best-effort cleanup */ }
   }
 }
