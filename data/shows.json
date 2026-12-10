@@ -29,7 +29,7 @@
     "genre": "Jazz",
     "price": "$10 cover",
     "url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
-    "description": "A weekly jazz jam at Eighty Eights with smooth jazz vibes \u2014 bring your instrument and sit in with the house band, or just come and enjoy the music.",
+    "description": "A weekly jazz jam at Eighty Eights with smooth jazz vibes — bring your instrument and sit in with the house band, or just come and enjoy the music.",
     "descriptionSourceUrl": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse"
   },
   {
@@ -95,7 +95,7 @@
     "genre": null,
     "price": "$20.38 - $26.44",
     "url": "https://www.eventbrite.com/e/the-great-outdoors-and-redbud-tickets-2001272773739?aff=odcleoeventsincollection",
-    "description": "The Great Outdoors are a Nashville jam band where roots rock collides with improvisation \u2014 no two shows are ever the same. Redbud is a bluegrass band from Boone, NC, honoring traditional bluegrass with a fresh, modern style.",
+    "description": "The Great Outdoors are a Nashville jam band where roots rock collides with improvisation — no two shows are ever the same. Redbud is a bluegrass band from Boone, NC, honoring traditional bluegrass with a fresh, modern style.",
     "descriptionSourceUrl": "https://www.eventbrite.com/e/the-great-outdoors-and-redbud-tickets-2001272773739?aff=odcleoeventsincollection"
   },
   {
@@ -139,6 +139,28 @@
     "genre": null,
     "price": null,
     "url": "https://www.ticketmaster.com/neighborhood-theatre-main-room-tickets-charlotte/venue/368972",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Charlotte Symphony: Cirque de Noel",
+    "date": "2026-12-11",
+    "time": null,
+    "venue": "Knight Theater",
+    "genre": null,
+    "price": null,
+    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-cirque-de-noel-4",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Easy Honey with The Wallabies",
+    "date": "2026-12-11",
+    "time": "10:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "$23.91 - $26.68",
+    "url": "https://www.eventbrite.com/e/easy-honey-with-the-wallabies-tickets-2002559327857?aff=odcleoeventsincollection",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -198,7 +220,7 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "JAZZVILLAINY \u2013 An MF DOOM Tribute Show",
+    "act": "JAZZVILLAINY – An MF DOOM Tribute Show",
     "date": "2026-12-11",
     "time": "8:00 PM",
     "venue": "Petra's",
@@ -227,7 +249,7 @@
     "genre": null,
     "price": "GA $15 ADV // $18 DOS + Ticketing Fees",
     "url": "https://amossouthend.com/event/tomorrows-problem/",
-    "description": "Tomorrow\u2019s Problem is an energetic and upbeat band from Columbia, South Carolina. Formed at the University of South Carolina, the band later moved to Charleston, SC to craft their debut EP.",
+    "description": "Tomorrow’s Problem is an energetic and upbeat band from Columbia, South Carolina. Formed at the University of South Carolina, the band later moved to Charleston, SC to craft their debut EP.",
     "descriptionSourceUrl": "https://amossouthend.com/event/tomorrows-problem/"
   },
   {
@@ -253,19 +275,8 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Easy Honey with The Wallabies",
-    "date": "2026-12-11",
-    "time": "10:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "$23.91 - $26.68",
-    "url": "https://www.eventbrite.com/e/easy-honey-with-the-wallabies-tickets-2002559327857?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Charlotte Symphony: Cirque de Noel",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": null,
     "venue": "Knight Theater",
     "genre": null,
@@ -441,7 +452,7 @@
   },
   {
     "act": "Charlotte Symphony: Cirque de Noel",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "time": null,
     "venue": "Knight Theater",
     "genre": null,
@@ -535,17 +546,6 @@
     "genre": null,
     "price": "$26.68 - $32.26",
     "url": "https://www.eventbrite.com/e/hannah-wicklund-the-red-gorilla-tour-with-slow-funeral-and-leah-blevins-tickets-2002103694044?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Charlotte Symphony: Cirque de Noel",
-    "date": "2026-12-13",
-    "time": null,
-    "venue": "Knight Theater",
-    "genre": null,
-    "price": null,
-    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-cirque-de-noel-4",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -770,6 +770,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Charlotte Symphony: Holiday Pops",
+    "date": "2026-12-18",
+    "time": null,
+    "venue": "Knight Theater",
+    "genre": null,
+    "price": null,
+    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-2",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Joe Middleton",
     "date": "2026-12-18",
     "time": "6:00 PM",
@@ -870,12 +881,23 @@
   },
   {
     "act": "Charlotte Symphony: Holiday Pops",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "time": null,
     "venue": "Knight Theater",
     "genre": null,
     "price": null,
     "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-2",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "GIRL POP with Karma + Ivory Layne",
+    "date": "2026-12-19",
+    "time": null,
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1291821?performanceId=11870610",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1024,7 +1046,7 @@
   },
   {
     "act": "Charlotte Symphony: Holiday Pops",
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "time": null,
     "venue": "Knight Theater",
     "genre": null,
@@ -1089,13 +1111,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Charlotte Symphony: Holiday Pops",
-    "date": "2026-12-20",
+    "act": "SAD AND UGLY",
+    "date": "2026-12-21",
     "time": null,
-    "venue": "Knight Theater",
+    "venue": "Snug Harbor",
     "genre": null,
     "price": null,
-    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-2",
+    "url": "https://ci.ovationtix.com/36423/production/1298824?performanceId=11897936",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1133,6 +1155,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Trailer with AS-33, Plancha & G-Virus",
+    "date": "2026-12-22",
+    "time": null,
+    "venue": "The Milestone",
+    "genre": null,
+    "price": null,
+    "url": "https://themilestone.club/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Winter Jazz Wonderland: Act 2",
     "date": "2026-12-22",
     "time": "7:00 PM",
@@ -1149,7 +1182,7 @@
     "time": "7:30 PM",
     "venue": "Eighty Eights",
     "genre": null,
-    "price": "$20\u201325",
+    "price": "$20–25",
     "url": null,
     "description": null,
     "descriptionSourceUrl": null
@@ -1173,17 +1206,6 @@
     "genre": null,
     "price": "$20.00 advanced / $25.00 day of show",
     "url": "https://visulite.com/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Trailer with AS-33, Plancha & G-Virus",
-    "date": "2026-12-22",
-    "time": null,
-    "venue": "The Milestone",
-    "genre": null,
-    "price": null,
-    "url": "https://themilestone.club/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1228,6 +1250,17 @@
     "genre": "Jazz",
     "price": null,
     "url": null,
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "OFF THE WALL",
+    "date": "2026-12-26",
+    "time": null,
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1294409?performanceId=11881263",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1386,6 +1419,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "New Year's Eve Celebration with Voltage Brothers (Late Show)",
+    "date": "2026-12-31",
+    "time": "10:00 PM",
+    "venue": "Middle C Jazz",
+    "genre": null,
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "NYE Midnight Boot Drop w/ The Ventucky Stompers",
     "date": "2026-12-31",
     "time": "7:00 PM",
@@ -1463,17 +1507,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "New Year's Eve Celebration with Voltage Brothers (Late Show)",
-    "date": "2026-12-31",
-    "time": "10:00 PM",
-    "venue": "Middle C Jazz",
-    "genre": null,
-    "price": null,
-    "url": "https://middlecjazz.com/events/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "COSMIC CHARLIE - High Energy Grateful Dead Night 1",
     "date": "2027-01-01",
     "time": "8:00 PM",
@@ -1503,6 +1536,17 @@
     "genre": null,
     "price": null,
     "url": "https://petrasbar.com/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Terence Young",
+    "date": "2027-01-02",
+    "time": null,
+    "venue": "Middle C Jazz",
+    "genre": null,
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1562,13 +1606,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Terence Young",
-    "date": "2027-01-02",
+    "act": "This Island Earth with Sowing, FFO: Chillin, Blush & Lawn Enforcement",
+    "date": "2027-01-03",
     "time": null,
-    "venue": "Middle C Jazz",
+    "venue": "The Milestone",
     "genre": null,
     "price": null,
-    "url": "https://middlecjazz.com/events/",
+    "url": "https://themilestone.club/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1580,17 +1624,6 @@
     "genre": null,
     "price": null,
     "url": "http://eightyeightsclt.com/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "This Island Earth with Sowing, FFO: Chillin, Blush & Lawn Enforcement",
-    "date": "2027-01-03",
-    "time": null,
-    "venue": "The Milestone",
-    "genre": null,
-    "price": null,
-    "url": "https://themilestone.club/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1650,6 +1683,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "JAVA BAND",
+    "date": "2027-01-08",
+    "time": null,
+    "venue": "Middle C Jazz",
+    "genre": null,
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "ABBEY ROAD LIVE! - Beatles Tribute",
     "date": "2027-01-08",
     "time": "8:00 PM",
@@ -1701,17 +1745,6 @@
     "genre": null,
     "price": null,
     "url": "http://snugrock.com",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "JAVA BAND",
-    "date": "2027-01-08",
-    "time": null,
-    "venue": "Middle C Jazz",
-    "genre": null,
-    "price": null,
-    "url": "https://middlecjazz.com/events/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1881,6 +1914,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Emma Nissen",
+    "date": "2027-01-15",
+    "time": null,
+    "venue": "Middle C Jazz",
+    "genre": null,
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "BOOZEWA",
     "date": "2027-01-15",
     "time": "7:00 PM",
@@ -1947,13 +1991,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Emma Nissen",
-    "date": "2027-01-15",
+    "act": "ENTER THE CHAMBER with Breaking Cypher, Open Hip-Hop Style Cypher",
+    "date": "2027-01-16",
     "time": null,
-    "venue": "Middle C Jazz",
+    "venue": "Snug Harbor",
     "genre": null,
     "price": null,
-    "url": "https://middlecjazz.com/events/",
+    "url": "https://ci.ovationtix.com/36423/production/1296087?performanceId=11888916",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2332,6 +2376,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "The Retrograde - Come Around Again Tour with Von Attica",
+    "date": "2027-01-29",
+    "time": "10:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "The Band Memo and Davie Circle",
     "date": "2027-01-29",
     "time": "7:30 PM",
@@ -2394,17 +2449,6 @@
     "genre": null,
     "price": null,
     "url": "https://middlecjazz.com/events/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "The Retrograde - Come Around Again Tour with Von Attica",
-    "date": "2027-01-29",
-    "time": "10:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "Free",
-    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2585,6 +2629,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Lua Flora with Ramblewood",
+    "date": "2027-02-05",
+    "time": "10:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.eventbrite.com/cc/february-2027-4884070?aff=odclrlmcfto",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "BO STALOCH - The 'Too Big, Too Big' Tour",
     "date": "2027-02-05",
     "time": "8:00 PM",
@@ -2651,8 +2706,8 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Lua Flora with Ramblewood",
-    "date": "2027-02-05",
+    "act": "Bakalao Stars with Rastacoustic",
+    "date": "2027-02-06",
     "time": "10:30 PM",
     "venue": "The Evening Muse",
     "genre": null,
@@ -2739,17 +2794,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Bakalao Stars with Rastacoustic",
-    "date": "2027-02-06",
-    "time": "10:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "Free",
-    "url": "https://www.eventbrite.com/cc/february-2027-4884070?aff=odclrlmcfto",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Any Given Sunday",
     "date": "2027-02-07",
     "time": "7:00 PM",
@@ -2768,6 +2812,116 @@
     "genre": null,
     "price": null,
     "url": "https://www.ticketmaster.com/neighborhood-theatre-main-room-tickets-charlotte/venue/369952",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "THE MARCH VIOLETS with Dusty Gannon, The Agonal Gasps, Feyleux",
+    "date": "2027-02-12",
+    "time": null,
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1296125?performanceId=11889047",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "DUUNES with Vision Arcade, Outside Dog",
+    "date": "2027-02-19",
+    "time": null,
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1294817?performanceId=11883127",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "SEAN DIAZ with Tiny City, Family Video",
+    "date": "2027-02-23",
+    "time": null,
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1296249?performanceId=11889433",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "ISTA with Dolly Creamer",
+    "date": "2027-02-24",
+    "time": null,
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1296251?performanceId=11889435",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "THE BLACKOUTS with Celler Dwellers, Willingdon",
+    "date": "2027-02-26",
+    "time": null,
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1297474?performanceId=11893615",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "HOMEBOY SANDMAN with Coolzey, Griot Noy",
+    "date": "2027-03-03",
+    "time": null,
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1297475?performanceId=11893616",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "DONEFOR with ALYK, Laniidae",
+    "date": "2027-03-19",
+    "time": null,
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1298506?performanceId=11897041",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "VLAD HOLIDAY with Modern Cult",
+    "date": "2027-03-24",
+    "time": null,
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1293562?performanceId=11878129",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "BABES IN CANYON with Camp Bedford, Smokey Brights",
+    "date": "2027-04-23",
+    "time": null,
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1295500?performanceId=11886259",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "FUN LOVIN’ CRIMINALS with Rob Eberle",
+    "date": "2027-05-31",
+    "time": null,
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1295499?performanceId=11886258",
     "description": null,
     "descriptionSourceUrl": null
   }
