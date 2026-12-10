@@ -1,9 +1,9 @@
 {
-  "lastRefreshedAt": "2026-12-10T01:03:20.187Z",
+  "lastRefreshedAt": "2026-12-10T01:03:46.966Z",
   "today": "2026-12-10",
-  "generatedAt": "2026-12-10T01:03:20.187Z",
+  "generatedAt": "2026-12-10T01:03:46.966Z",
   "source": "hosting refresh script (venues' own pages)",
-  "showCount": 246,
+  "showCount": 264,
   "venueCount": 33,
-  "lastChunk": 2
+  "lastChunk": 3
 }
