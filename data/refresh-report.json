@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-10T14:03:42.027Z",
-  "chunk": 3,
+  "startedAt": "2026-12-10T19:38:31.292Z",
+  "chunk": 4,
   "chunks": 4,
   "venuesChecked": 8,
   "perVenue": [
@@ -134,7 +134,7 @@
       "venue": "Snug Harbor",
       "status": "ok",
       "found": 26,
-      "added": 14,
+      "added": 0,
       "updated": 0,
       "error": null,
       "chunk": 4
@@ -221,12 +221,12 @@
       "chunk": 4
     }
   ],
-  "added": 28,
+  "added": 14,
   "updated": 0,
   "enriched": 0,
-  "droppedPast": 8,
+  "droppedPast": 0,
   "errors": [],
-  "finishedAt": "2026-12-10T14:03:59.496Z",
+  "finishedAt": "2026-12-10T19:39:20.795Z",
   "totalShows": 279,
   "enrichedByChunk": {
     "2": 0,
@@ -236,6 +236,6 @@
   "chunkRuns": {
     "2": "2026-12-10T05:23:13.422Z",
     "3": "2026-12-10T14:03:42.027Z",
-    "4": "2026-12-10T01:12:04.078Z"
+    "4": "2026-12-10T19:38:31.292Z"
   }
 }
