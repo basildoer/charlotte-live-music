@@ -29,7 +29,7 @@
     "genre": "Jazz",
     "price": "$10 cover",
     "url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
-    "description": "A weekly jazz jam at Eighty Eights with smooth jazz vibes — bring your instrument and sit in with the house band, or just come and enjoy the music.",
+    "description": "A weekly jazz jam at Eighty Eights with smooth jazz vibes \u2014 bring your instrument and sit in with the house band, or just come and enjoy the music.",
     "descriptionSourceUrl": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse"
   },
   {
@@ -95,7 +95,7 @@
     "genre": null,
     "price": "$20.38 - $26.44",
     "url": "https://www.eventbrite.com/e/the-great-outdoors-and-redbud-tickets-2001272773739?aff=odcleoeventsincollection",
-    "description": "The Great Outdoors are a Nashville jam band where roots rock collides with improvisation — no two shows are ever the same. Redbud is a bluegrass band from Boone, NC, honoring traditional bluegrass with a fresh, modern style.",
+    "description": "The Great Outdoors are a Nashville jam band where roots rock collides with improvisation \u2014 no two shows are ever the same. Redbud is a bluegrass band from Boone, NC, honoring traditional bluegrass with a fresh, modern style.",
     "descriptionSourceUrl": "https://www.eventbrite.com/e/the-great-outdoors-and-redbud-tickets-2001272773739?aff=odcleoeventsincollection"
   },
   {
@@ -220,7 +220,7 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "JAZZVILLAINY – An MF DOOM Tribute Show",
+    "act": "JAZZVILLAINY \u2013 An MF DOOM Tribute Show",
     "date": "2026-12-11",
     "time": "8:00 PM",
     "venue": "Petra's",
@@ -249,7 +249,7 @@
     "genre": null,
     "price": "GA $15 ADV // $18 DOS + Ticketing Fees",
     "url": "https://amossouthend.com/event/tomorrows-problem/",
-    "description": "Tomorrow’s Problem is an energetic and upbeat band from Columbia, South Carolina. Formed at the University of South Carolina, the band later moved to Charleston, SC to craft their debut EP.",
+    "description": "Tomorrow\u2019s Problem is an energetic and upbeat band from Columbia, South Carolina. Formed at the University of South Carolina, the band later moved to Charleston, SC to craft their debut EP.",
     "descriptionSourceUrl": "https://amossouthend.com/event/tomorrows-problem/"
   },
   {
@@ -1182,7 +1182,7 @@
     "time": "7:30 PM",
     "venue": "Eighty Eights",
     "genre": null,
-    "price": "$20–25",
+    "price": "$20\u201325",
     "url": null,
     "description": null,
     "descriptionSourceUrl": null
@@ -2915,7 +2915,7 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "FUN LOVIN’ CRIMINALS with Rob Eberle",
+    "act": "FUN LOVIN\u2019 CRIMINALS with Rob Eberle",
     "date": "2027-05-31",
     "time": null,
     "venue": "Snug Harbor",

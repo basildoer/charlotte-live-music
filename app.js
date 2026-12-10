@@ -110,10 +110,11 @@
   /* ---------- data ---------- */
 
   function isFree(show) {
-    // Free means the listing says so, or the venue lists all its shows free.
-    // The Evening Muse publishes every show free (see its venue note).
-    if (show.price && /free/i.test(show.price)) return true;
-    return show.venue === "The Evening Muse";
+    // Free means the listing says so. A price with a dollar amount is
+    // never free — even at venues that are usually free (The Evening
+    // Muse's Eventbrite collections mix free and ticketed shows; 15 of
+    // its 38 listings are paid). A missing price is "not listed", not free.
+    return !!show.price && /free/i.test(show.price);
   }
 
   function venueKind(name) {
