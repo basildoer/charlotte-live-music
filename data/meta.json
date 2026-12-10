@@ -1,8 +1,9 @@
 {
-  "lastRefreshedAt": "2026-12-09T13:08:33.690Z",
-  "today": "2026-12-09",
-  "generatedAt": "2026-12-09T15:30:00Z",
-  "source": "Muse artifact charlotte-live-music getBoard (live data)",
-  "showCount": 252,
-  "venueCount": 33
+  "lastRefreshedAt": "2026-12-10T01:03:20.187Z",
+  "today": "2026-12-10",
+  "generatedAt": "2026-12-10T01:03:20.187Z",
+  "source": "hosting refresh script (venues' own pages)",
+  "showCount": 246,
+  "venueCount": 33,
+  "lastChunk": 2
 }
