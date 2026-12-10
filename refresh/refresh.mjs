@@ -162,9 +162,11 @@ function writeJsonAtomic(file, value) {
 }
 
 function todayIso() {
-  const n = new Date();
-  const p = (x) => String(x).padStart(2, "0");
-  return `${n.getFullYear()}-${p(n.getMonth() + 1)}-${p(n.getDate())}`;
+  // The audience is in Charlotte: "today" is the Eastern date, not the
+  // server's local date. Vercel runs on UTC, so after 7 PM ET the UTC
+  // date is already tomorrow — using it here dropped tonight's shows as
+  // "past" on every evening refresh.
+  return new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
 }
 
 function normalizeAct(act) {

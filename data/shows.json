@@ -1,5 +1,71 @@
 [
   {
+    "act": "Bria Skonberg Jingle Bell Swing",
+    "date": "2026-12-09",
+    "time": "6:00 PM",
+    "venue": "Middle C Jazz",
+    "genre": "Jazz",
+    "price": null,
+    "url": "https://middlecjazz.com/event/bria-skonberg-jingle-bell-swing/",
+    "description": "Canadian-born, New York-based singer, trumpeter and songwriter Bria Skonberg brings her own take on seasonal favorites to the stage each December. The Juno Award winner and 10-time DownBeat Rising Star is known for smoky vocals, blistering trumpet and compelling compositions.",
+    "descriptionSourceUrl": "https://middlecjazz.com/event/bria-skonberg-jingle-bell-swing/"
+  },
+  {
+    "act": "Nathan Angelo : Christmas Special",
+    "date": "2026-12-09",
+    "time": "7:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "$20.57 - $23.91",
+    "url": "https://www.eventbrite.com/e/nathan-angelo-christmas-special-tickets-2002207407253?aff=odcleoeventsincollection",
+    "description": "Nathan Angelo is a pop singer-songwriter who embraces the classic elements of popular music and the backbeat of American tradition. Since 2006 he has toured the US with a high-spirited live show and relatable songwriting, independently selling over 40,000 albums and earning more than 27 million Spotify streams.",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/nathan-angelo-christmas-special-tickets-2002207407253?aff=odcleoeventsincollection"
+  },
+  {
+    "act": "Bop Theory Jazz Jam",
+    "date": "2026-12-09",
+    "time": "8:00 PM",
+    "venue": "Eighty Eights",
+    "genre": "Jazz",
+    "price": "$10 cover",
+    "url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
+    "description": "A weekly jazz jam at Eighty Eights with smooth jazz vibes \u2014 bring your instrument and sit in with the house band, or just come and enjoy the music.",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse"
+  },
+  {
+    "act": "CHAINED w/ EYES OF SALT, GRAVE HUNTER, FORTIFY & BIBLE BELT",
+    "date": "2026-12-09",
+    "time": "8:00 PM",
+    "venue": "The Milestone",
+    "genre": null,
+    "price": "$15 DAY OF SHOW (+$5 SURCHARGE FOR UNDER 21)",
+    "url": "https://themilestone.club/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Jason Bonham's Led Zeppelin Evening",
+    "date": "2026-12-09",
+    "time": "8:00 PM",
+    "venue": "Ovens Auditorium",
+    "genre": null,
+    "price": null,
+    "url": "https://www.ticketmaster.com/ovens-auditorium-tickets-charlotte/venue/368656",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Bria Skonberg Jingle Bell Swing (Late Show)",
+    "date": "2026-12-09",
+    "time": "8:30 PM",
+    "venue": "Middle C Jazz",
+    "genre": "Jazz",
+    "price": null,
+    "url": "https://middlecjazz.com/event/bria-skonberg-jingle-bell-swing/",
+    "description": "Canadian-born, New York-based singer, trumpeter and songwriter Bria Skonberg brings her own take on seasonal favorites to the stage each December. The Juno Award winner and 10-time DownBeat Rising Star is known for smoky vocals, blistering trumpet and compelling compositions.",
+    "descriptionSourceUrl": "https://middlecjazz.com/event/bria-skonberg-jingle-bell-swing/"
+  },
+  {
     "act": "Rodney Shelton & Eric Brice Present: Brandon Stevens Holiday Party Hits",
     "date": "2026-12-10",
     "time": "7:00 PM",
@@ -29,7 +95,7 @@
     "genre": null,
     "price": "$20.38 - $26.44",
     "url": "https://www.eventbrite.com/e/the-great-outdoors-and-redbud-tickets-2001272773739?aff=odcleoeventsincollection",
-    "description": "The Great Outdoors are a Nashville jam band where roots rock collides with improvisation — no two shows are ever the same. Redbud is a bluegrass band from Boone, NC, honoring traditional bluegrass with a fresh, modern style.",
+    "description": "The Great Outdoors are a Nashville jam band where roots rock collides with improvisation \u2014 no two shows are ever the same. Redbud is a bluegrass band from Boone, NC, honoring traditional bluegrass with a fresh, modern style.",
     "descriptionSourceUrl": "https://www.eventbrite.com/e/the-great-outdoors-and-redbud-tickets-2001272773739?aff=odcleoeventsincollection"
   },
   {
@@ -73,28 +139,6 @@
     "genre": null,
     "price": null,
     "url": "https://www.ticketmaster.com/neighborhood-theatre-main-room-tickets-charlotte/venue/368972",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Charlotte Symphony: Cirque de Noel",
-    "date": "2026-12-11",
-    "time": null,
-    "venue": "Knight Theater",
-    "genre": null,
-    "price": null,
-    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-cirque-de-noel-4",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Easy Honey with The Wallabies",
-    "date": "2026-12-11",
-    "time": "10:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "$23.91 - $26.68",
-    "url": "https://www.eventbrite.com/e/easy-honey-with-the-wallabies-tickets-2002559327857?aff=odcleoeventsincollection",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -154,7 +198,7 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "JAZZVILLAINY – An MF DOOM Tribute Show",
+    "act": "JAZZVILLAINY \u2013 An MF DOOM Tribute Show",
     "date": "2026-12-11",
     "time": "8:00 PM",
     "venue": "Petra's",
@@ -183,7 +227,7 @@
     "genre": null,
     "price": "GA $15 ADV // $18 DOS + Ticketing Fees",
     "url": "https://amossouthend.com/event/tomorrows-problem/",
-    "description": "Tomorrow’s Problem is an energetic and upbeat band from Columbia, South Carolina. Formed at the University of South Carolina, the band later moved to Charleston, SC to craft their debut EP.",
+    "description": "Tomorrow\u2019s Problem is an energetic and upbeat band from Columbia, South Carolina. Formed at the University of South Carolina, the band later moved to Charleston, SC to craft their debut EP.",
     "descriptionSourceUrl": "https://amossouthend.com/event/tomorrows-problem/"
   },
   {
@@ -209,8 +253,19 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Easy Honey with The Wallabies",
+    "date": "2026-12-11",
+    "time": "10:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "$23.91 - $26.68",
+    "url": "https://www.eventbrite.com/e/easy-honey-with-the-wallabies-tickets-2002559327857?aff=odcleoeventsincollection",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Charlotte Symphony: Cirque de Noel",
-    "date": "2026-12-12",
+    "date": "2026-12-11",
     "time": null,
     "venue": "Knight Theater",
     "genre": null,
@@ -386,7 +441,7 @@
   },
   {
     "act": "Charlotte Symphony: Cirque de Noel",
-    "date": "2026-12-13",
+    "date": "2026-12-12",
     "time": null,
     "venue": "Knight Theater",
     "genre": null,
@@ -480,6 +535,17 @@
     "genre": null,
     "price": "$26.68 - $32.26",
     "url": "https://www.eventbrite.com/e/hannah-wicklund-the-red-gorilla-tour-with-slow-funeral-and-leah-blevins-tickets-2002103694044?aff=odcleoeventsincollection",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Charlotte Symphony: Cirque de Noel",
+    "date": "2026-12-13",
+    "time": null,
+    "venue": "Knight Theater",
+    "genre": null,
+    "price": null,
+    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-cirque-de-noel-4",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -704,17 +770,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Charlotte Symphony: Holiday Pops",
-    "date": "2026-12-18",
-    "time": null,
-    "venue": "Knight Theater",
-    "genre": null,
-    "price": null,
-    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-2",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Joe Middleton",
     "date": "2026-12-18",
     "time": "6:00 PM",
@@ -815,7 +870,7 @@
   },
   {
     "act": "Charlotte Symphony: Holiday Pops",
-    "date": "2026-12-19",
+    "date": "2026-12-18",
     "time": null,
     "venue": "Knight Theater",
     "genre": null,
@@ -969,7 +1024,7 @@
   },
   {
     "act": "Charlotte Symphony: Holiday Pops",
-    "date": "2026-12-20",
+    "date": "2026-12-19",
     "time": null,
     "venue": "Knight Theater",
     "genre": null,
@@ -1034,6 +1089,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Charlotte Symphony: Holiday Pops",
+    "date": "2026-12-20",
+    "time": null,
+    "venue": "Knight Theater",
+    "genre": null,
+    "price": null,
+    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-2",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Charlotte Bronze's Holiday Concert 2026",
     "date": "2026-12-21",
     "time": "7:00 PM",
@@ -1067,17 +1133,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Trailer with AS-33, Plancha & G-Virus",
-    "date": "2026-12-22",
-    "time": null,
-    "venue": "The Milestone",
-    "genre": null,
-    "price": null,
-    "url": "https://themilestone.club/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Winter Jazz Wonderland: Act 2",
     "date": "2026-12-22",
     "time": "7:00 PM",
@@ -1094,7 +1149,7 @@
     "time": "7:30 PM",
     "venue": "Eighty Eights",
     "genre": null,
-    "price": "$20–25",
+    "price": "$20\u201325",
     "url": null,
     "description": null,
     "descriptionSourceUrl": null
@@ -1118,6 +1173,17 @@
     "genre": null,
     "price": "$20.00 advanced / $25.00 day of show",
     "url": "https://visulite.com/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Trailer with AS-33, Plancha & G-Virus",
+    "date": "2026-12-22",
+    "time": null,
+    "venue": "The Milestone",
+    "genre": null,
+    "price": null,
+    "url": "https://themilestone.club/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1320,17 +1386,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "New Year's Eve Celebration with Voltage Brothers (Late Show)",
-    "date": "2026-12-31",
-    "time": "10:00 PM",
-    "venue": "Middle C Jazz",
-    "genre": null,
-    "price": null,
-    "url": "https://middlecjazz.com/events/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "NYE Midnight Boot Drop w/ The Ventucky Stompers",
     "date": "2026-12-31",
     "time": "7:00 PM",
@@ -1408,6 +1463,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "New Year's Eve Celebration with Voltage Brothers (Late Show)",
+    "date": "2026-12-31",
+    "time": "10:00 PM",
+    "venue": "Middle C Jazz",
+    "genre": null,
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "COSMIC CHARLIE - High Energy Grateful Dead Night 1",
     "date": "2027-01-01",
     "time": "8:00 PM",
@@ -1437,17 +1503,6 @@
     "genre": null,
     "price": null,
     "url": "https://petrasbar.com/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Terence Young",
-    "date": "2027-01-02",
-    "time": null,
-    "venue": "Middle C Jazz",
-    "genre": null,
-    "price": null,
-    "url": "https://middlecjazz.com/events/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1507,13 +1562,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "This Island Earth with Sowing, FFO: Chillin, Blush & Lawn Enforcement",
-    "date": "2027-01-03",
+    "act": "Terence Young",
+    "date": "2027-01-02",
     "time": null,
-    "venue": "The Milestone",
+    "venue": "Middle C Jazz",
     "genre": null,
     "price": null,
-    "url": "https://themilestone.club/",
+    "url": "https://middlecjazz.com/events/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1525,6 +1580,17 @@
     "genre": null,
     "price": null,
     "url": "http://eightyeightsclt.com/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "This Island Earth with Sowing, FFO: Chillin, Blush & Lawn Enforcement",
+    "date": "2027-01-03",
+    "time": null,
+    "venue": "The Milestone",
+    "genre": null,
+    "price": null,
+    "url": "https://themilestone.club/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1584,17 +1650,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "JAVA BAND",
-    "date": "2027-01-08",
-    "time": null,
-    "venue": "Middle C Jazz",
-    "genre": null,
-    "price": null,
-    "url": "https://middlecjazz.com/events/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "ABBEY ROAD LIVE! - Beatles Tribute",
     "date": "2027-01-08",
     "time": "8:00 PM",
@@ -1646,6 +1701,17 @@
     "genre": null,
     "price": null,
     "url": "http://snugrock.com",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "JAVA BAND",
+    "date": "2027-01-08",
+    "time": null,
+    "venue": "Middle C Jazz",
+    "genre": null,
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1815,17 +1881,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Emma Nissen",
-    "date": "2027-01-15",
-    "time": null,
-    "venue": "Middle C Jazz",
-    "genre": null,
-    "price": null,
-    "url": "https://middlecjazz.com/events/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "BOOZEWA",
     "date": "2027-01-15",
     "time": "7:00 PM",
@@ -1888,6 +1943,17 @@
     "genre": null,
     "price": null,
     "url": "http://snugrock.com",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Emma Nissen",
+    "date": "2027-01-15",
+    "time": null,
+    "venue": "Middle C Jazz",
+    "genre": null,
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2266,17 +2332,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "The Retrograde - Come Around Again Tour with Von Attica",
-    "date": "2027-01-29",
-    "time": "10:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "Free",
-    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "The Band Memo and Davie Circle",
     "date": "2027-01-29",
     "time": "7:30 PM",
@@ -2339,6 +2394,17 @@
     "genre": null,
     "price": null,
     "url": "https://middlecjazz.com/events/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "The Retrograde - Come Around Again Tour with Von Attica",
+    "date": "2027-01-29",
+    "time": "10:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2519,17 +2585,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Lua Flora with Ramblewood",
-    "date": "2027-02-05",
-    "time": "10:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "Free",
-    "url": "https://www.eventbrite.com/cc/february-2027-4884070?aff=odclrlmcfto",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "BO STALOCH - The 'Too Big, Too Big' Tour",
     "date": "2027-02-05",
     "time": "8:00 PM",
@@ -2596,8 +2651,8 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Bakalao Stars with Rastacoustic",
-    "date": "2027-02-06",
+    "act": "Lua Flora with Ramblewood",
+    "date": "2027-02-05",
     "time": "10:30 PM",
     "venue": "The Evening Muse",
     "genre": null,
@@ -2680,6 +2735,17 @@
     "genre": null,
     "price": null,
     "url": "http://snugrock.com",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Bakalao Stars with Rastacoustic",
+    "date": "2027-02-06",
+    "time": "10:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.eventbrite.com/cc/february-2027-4884070?aff=odclrlmcfto",
     "description": null,
     "descriptionSourceUrl": null
   },
