@@ -1,0 +1,93 @@
+{
+  "startedAt": "2026-12-10T01:03:00.782Z",
+  "chunk": 2,
+  "chunks": 4,
+  "venuesChecked": 8,
+  "perVenue": [
+    {
+      "venue": "Amos' Southend",
+      "status": "unparsed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 2
+    },
+    {
+      "venue": "Divine Barrel Brewing",
+      "status": "ok",
+      "found": 7,
+      "added": 6,
+      "updated": 1,
+      "error": null,
+      "chunk": 2
+    },
+    {
+      "venue": "Lore Brewing",
+      "status": "no-url",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 2
+    },
+    {
+      "venue": "Olde Mecklenburg Brewery (Ballantyne)",
+      "status": "no-url",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 2
+    },
+    {
+      "venue": "Replay Brewing",
+      "status": "unparsed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 2
+    },
+    {
+      "venue": "Sycamore Brewing",
+      "status": "no-url",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 2
+    },
+    {
+      "venue": "The Underground",
+      "status": "no-url",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 2
+    },
+    {
+      "venue": "U.S. National Whitewater Center",
+      "status": "unparsed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 2
+    }
+  ],
+  "added": 6,
+  "updated": 1,
+  "enriched": 1,
+  "droppedPast": 12,
+  "errors": [],
+  "finishedAt": "2026-12-10T01:03:20.187Z",
+  "totalShows": 246,
+  "enrichedByChunk": {
+    "2": 1
+  },
+  "chunkRuns": {
+    "2": "2026-12-10T01:03:00.782Z"
+  }
+}
