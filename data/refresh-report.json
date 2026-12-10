@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-10T05:23:13.422Z",
-  "chunk": 2,
+  "startedAt": "2026-12-10T10:43:05.134Z",
+  "chunk": 3,
   "chunks": 4,
   "venuesChecked": 8,
   "perVenue": [
@@ -12,6 +12,15 @@
       "updated": 0,
       "error": null,
       "chunk": 2
+    },
+    {
+      "venue": "Birdsong Brewing",
+      "status": "unparsed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 3
     },
     {
       "venue": "Bojangles Coliseum",
@@ -32,6 +41,15 @@
       "chunk": 2
     },
     {
+      "venue": "Eighty Eights",
+      "status": "ok",
+      "found": 1,
+      "added": 1,
+      "updated": 0,
+      "error": null,
+      "chunk": 3
+    },
+    {
       "venue": "Free Range Brewing",
       "status": "failed",
       "found": 0,
@@ -48,6 +66,15 @@
       "updated": 0,
       "error": null,
       "chunk": 2
+    },
+    {
+      "venue": "Middle C Jazz",
+      "status": "unparsed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 3
     },
     {
       "venue": "Neighborhood Theatre",
@@ -68,6 +95,15 @@
       "chunk": 2
     },
     {
+      "venue": "Olde Mecklenburg Brewery (LoSo)",
+      "status": "no-url",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 3
+    },
+    {
       "venue": "Ovens Auditorium",
       "status": "failed",
       "found": 0,
@@ -84,6 +120,15 @@
       "updated": 0,
       "error": null,
       "chunk": 2
+    },
+    {
+      "venue": "Resident Culture Brewing",
+      "status": "unparsed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 3
     },
     {
       "venue": "Snug Harbor",
@@ -104,6 +149,15 @@
       "chunk": 2
     },
     {
+      "venue": "The Evening Muse",
+      "status": "ok",
+      "found": 23,
+      "added": 10,
+      "updated": 11,
+      "error": null,
+      "chunk": 3
+    },
+    {
       "venue": "The Fillmore Charlotte",
       "status": "no-url",
       "found": 0,
@@ -120,6 +174,15 @@
       "updated": 0,
       "error": null,
       "chunk": 2
+    },
+    {
+      "venue": "Tommy's Pub",
+      "status": "no-url",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 3
     },
     {
       "venue": "Town Brewing Co.",
@@ -140,6 +203,15 @@
       "chunk": 2
     },
     {
+      "venue": "Visulite Theatre",
+      "status": "ok",
+      "found": 35,
+      "added": 16,
+      "updated": 0,
+      "error": null,
+      "chunk": 3
+    },
+    {
       "venue": "Wooden Robot Brewery (Brewery, South End)",
       "status": "unparsed",
       "found": 0,
@@ -149,19 +221,21 @@
       "chunk": 4
     }
   ],
-  "added": 20,
-  "updated": 0,
-  "enriched": 0,
-  "droppedPast": 6,
+  "added": 47,
+  "updated": 11,
+  "enriched": 8,
+  "droppedPast": 8,
   "errors": [],
-  "finishedAt": "2026-12-10T05:23:33.158Z",
-  "totalShows": 260,
+  "finishedAt": "2026-12-10T10:43:32.140Z",
+  "totalShows": 279,
   "enrichedByChunk": {
     "2": 0,
+    "3": 8,
     "4": 0
   },
   "chunkRuns": {
     "2": "2026-12-10T05:23:13.422Z",
+    "3": "2026-12-10T10:43:05.134Z",
     "4": "2026-12-10T01:12:04.078Z"
   }
 }
