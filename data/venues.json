@@ -157,7 +157,7 @@
     "kind": "venue",
     "events_url": "http://snugrock.com",
     "note": "Own site read Dec 9 with full schedule through May 2027. Standard times: Mon/Tue shows 8 PM, Wed/Fri/Sat shows 9 PM. No prices listed on the venue site, so prices are null. Thursday/Sunday karaoke excluded.",
-    "showCount": 15
+    "showCount": 29
   },
   {
     "name": "Spectrum Center",
@@ -236,7 +236,7 @@
     "address": "5000 Whitewater Center Parkway, Charlotte, NC 28214",
     "kind": "venue",
     "events_url": "https://whitewater.org/events-races/river-jam/",
-    "note": "Home of River Jam, the Center's free outdoor concert series: over 80 shows on Thursday, Friday and Saturday nights, May through September, plus music at its festivals. Concerts are free; parking is $13 per vehicle. The season is out of the current winter window, so no dated shows are listed yet \u2014 the daily refresh will pick up the River Jam lineup from the Center's own River Jam page once the next season is posted.",
+    "note": "Home of River Jam, the Center's free outdoor concert series: over 80 shows on Thursday, Friday and Saturday nights, May through September, plus music at its festivals. Concerts are free; parking is $13 per vehicle. The season is out of the current winter window, so no dated shows are listed yet — the daily refresh will pick up the River Jam lineup from the Center's own River Jam page once the next season is posted.",
     "showCount": 0
   },
   {
