@@ -1,71 +1,5 @@
 [
   {
-    "act": "Bria Skonberg Jingle Bell Swing",
-    "date": "2026-12-09",
-    "time": "6:00 PM",
-    "venue": "Middle C Jazz",
-    "genre": "Jazz",
-    "price": null,
-    "url": "https://middlecjazz.com/event/bria-skonberg-jingle-bell-swing/",
-    "description": "Canadian-born, New York-based singer, trumpeter and songwriter Bria Skonberg brings her own take on seasonal favorites to the stage each December. The Juno Award winner and 10-time DownBeat Rising Star is known for smoky vocals, blistering trumpet and compelling compositions.",
-    "descriptionSourceUrl": "https://middlecjazz.com/event/bria-skonberg-jingle-bell-swing/"
-  },
-  {
-    "act": "Nathan Angelo : Christmas Special",
-    "date": "2026-12-09",
-    "time": "7:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "$20.57 - $23.91",
-    "url": "https://www.eventbrite.com/e/nathan-angelo-christmas-special-tickets-2002207407253?aff=odcleoeventsincollection",
-    "description": "Nathan Angelo is a pop singer-songwriter who embraces the classic elements of popular music and the backbeat of American tradition. Since 2006 he has toured the US with a high-spirited live show and relatable songwriting, independently selling over 40,000 albums and earning more than 27 million Spotify streams.",
-    "descriptionSourceUrl": "https://www.eventbrite.com/e/nathan-angelo-christmas-special-tickets-2002207407253?aff=odcleoeventsincollection"
-  },
-  {
-    "act": "Bop Theory Jazz Jam",
-    "date": "2026-12-09",
-    "time": "8:00 PM",
-    "venue": "Eighty Eights",
-    "genre": "Jazz",
-    "price": "$10 cover",
-    "url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
-    "description": "A weekly jazz jam at Eighty Eights with smooth jazz vibes \u2014 bring your instrument and sit in with the house band, or just come and enjoy the music.",
-    "descriptionSourceUrl": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse"
-  },
-  {
-    "act": "CHAINED w/ EYES OF SALT, GRAVE HUNTER, FORTIFY & BIBLE BELT",
-    "date": "2026-12-09",
-    "time": "8:00 PM",
-    "venue": "The Milestone",
-    "genre": null,
-    "price": "$15 DAY OF SHOW (+$5 SURCHARGE FOR UNDER 21)",
-    "url": "https://themilestone.club/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Jason Bonham's Led Zeppelin Evening",
-    "date": "2026-12-09",
-    "time": "8:00 PM",
-    "venue": "Ovens Auditorium",
-    "genre": null,
-    "price": null,
-    "url": "https://www.ticketmaster.com/ovens-auditorium-tickets-charlotte/venue/368656",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Bria Skonberg Jingle Bell Swing (Late Show)",
-    "date": "2026-12-09",
-    "time": "8:30 PM",
-    "venue": "Middle C Jazz",
-    "genre": "Jazz",
-    "price": null,
-    "url": "https://middlecjazz.com/event/bria-skonberg-jingle-bell-swing/",
-    "description": "Canadian-born, New York-based singer, trumpeter and songwriter Bria Skonberg brings her own take on seasonal favorites to the stage each December. The Juno Award winner and 10-time DownBeat Rising Star is known for smoky vocals, blistering trumpet and compelling compositions.",
-    "descriptionSourceUrl": "https://middlecjazz.com/event/bria-skonberg-jingle-bell-swing/"
-  },
-  {
     "act": "Rodney Shelton & Eric Brice Present: Brandon Stevens Holiday Party Hits",
     "date": "2026-12-10",
     "time": "7:00 PM",
@@ -95,7 +29,7 @@
     "genre": null,
     "price": "$20.38 - $26.44",
     "url": "https://www.eventbrite.com/e/the-great-outdoors-and-redbud-tickets-2001272773739?aff=odcleoeventsincollection",
-    "description": "The Great Outdoors are a Nashville jam band where roots rock collides with improvisation \u2014 no two shows are ever the same. Redbud is a bluegrass band from Boone, NC, honoring traditional bluegrass with a fresh, modern style.",
+    "description": "The Great Outdoors are a Nashville jam band where roots rock collides with improvisation — no two shows are ever the same. Redbud is a bluegrass band from Boone, NC, honoring traditional bluegrass with a fresh, modern style.",
     "descriptionSourceUrl": "https://www.eventbrite.com/e/the-great-outdoors-and-redbud-tickets-2001272773739?aff=odcleoeventsincollection"
   },
   {
@@ -220,7 +154,7 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "JAZZVILLAINY \u2013 An MF DOOM Tribute Show",
+    "act": "JAZZVILLAINY – An MF DOOM Tribute Show",
     "date": "2026-12-11",
     "time": "8:00 PM",
     "venue": "Petra's",
@@ -249,7 +183,7 @@
     "genre": null,
     "price": "GA $15 ADV // $18 DOS + Ticketing Fees",
     "url": "https://amossouthend.com/event/tomorrows-problem/",
-    "description": "Tomorrow\u2019s Problem is an energetic and upbeat band from Columbia, South Carolina. Formed at the University of South Carolina, the band later moved to Charleston, SC to craft their debut EP.",
+    "description": "Tomorrow’s Problem is an energetic and upbeat band from Columbia, South Carolina. Formed at the University of South Carolina, the band later moved to Charleston, SC to craft their debut EP.",
     "descriptionSourceUrl": "https://amossouthend.com/event/tomorrows-problem/"
   },
   {
@@ -1182,7 +1116,7 @@
     "time": "7:30 PM",
     "venue": "Eighty Eights",
     "genre": null,
-    "price": "$20\u201325",
+    "price": "$20–25",
     "url": null,
     "description": null,
     "descriptionSourceUrl": null
@@ -1492,8 +1426,8 @@
     "genre": null,
     "price": "GA Standing $25 ADV / $30 DOS || GA Guaranteed Seating in Mezzanine $50 ADV / $60 DOS || + Ticketing Fees",
     "url": "https://amossouthend.com/event/the-dave-matthews-tribute-band-dangerous-hours-2026-nye-run/amos-southend/charlotte-north-carolina/",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "Doors 8 pm 8pm till 9 pm.",
+    "descriptionSourceUrl": "https://amossouthend.com/event/the-dave-matthews-tribute-band-dangerous-hours-2026-nye-run/amos-southend/charlotte-north-carolina/"
   },
   {
     "act": "NYE with Carolina Down Boys | Noir Noir | Sinners & Saints | La Brava",
@@ -2915,7 +2849,7 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "FUN LOVIN\u2019 CRIMINALS with Rob Eberle",
+    "act": "FUN LOVIN’ CRIMINALS with Rob Eberle",
     "date": "2027-05-31",
     "time": null,
     "venue": "Snug Harbor",
