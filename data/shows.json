@@ -1,78 +1,12 @@
 [
   {
-    "act": "Bop Theory Jazz Jam",
-    "date": "2026-12-09",
-    "time": "8:00 PM",
-    "venue": "Eighty Eights",
-    "genre": "Jazz",
-    "price": "$10 cover",
-    "url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
-    "description": "A weekly jazz jam at Eighty Eights with smooth jazz vibes — bring your instrument and sit in with the house band, or just come and enjoy the music.",
-    "descriptionSourceUrl": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse"
-  },
-  {
-    "act": "Bria Skonberg Jingle Bell Swing",
-    "date": "2026-12-09",
-    "time": "6:00 PM",
-    "venue": "Middle C Jazz",
-    "genre": "Jazz",
-    "price": null,
-    "url": "https://middlecjazz.com/event/bria-skonberg-jingle-bell-swing/",
-    "description": "Canadian-born, New York-based singer, trumpeter and songwriter Bria Skonberg brings her own take on seasonal favorites to the stage each December. The Juno Award winner and 10-time DownBeat Rising Star is known for smoky vocals, blistering trumpet and compelling compositions.",
-    "descriptionSourceUrl": "https://middlecjazz.com/event/bria-skonberg-jingle-bell-swing/"
-  },
-  {
-    "act": "Bria Skonberg Jingle Bell Swing (Late Show)",
-    "date": "2026-12-09",
-    "time": "8:30 PM",
-    "venue": "Middle C Jazz",
-    "genre": "Jazz",
-    "price": null,
-    "url": "https://middlecjazz.com/event/bria-skonberg-jingle-bell-swing/",
-    "description": "Canadian-born, New York-based singer, trumpeter and songwriter Bria Skonberg brings her own take on seasonal favorites to the stage each December. The Juno Award winner and 10-time DownBeat Rising Star is known for smoky vocals, blistering trumpet and compelling compositions.",
-    "descriptionSourceUrl": "https://middlecjazz.com/event/bria-skonberg-jingle-bell-swing/"
-  },
-  {
-    "act": "CHAINED w/ EYES OF SALT, GRAVE HUNTER, FORTIFY & BIBLE BELT",
-    "date": "2026-12-09",
-    "time": "8:00 PM",
-    "venue": "The Milestone",
-    "genre": null,
-    "price": "$15 DAY OF SHOW (+$5 SURCHARGE FOR UNDER 21)",
-    "url": "https://themilestone.club/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Jason Bonham's Led Zeppelin Evening",
-    "date": "2026-12-09",
-    "time": "8:00 PM",
-    "venue": "Ovens Auditorium",
-    "genre": null,
-    "price": null,
-    "url": "https://www.ticketmaster.com/ovens-auditorium-tickets-charlotte/venue/368656",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Nathan Angelo : Christmas Special",
-    "date": "2026-12-09",
-    "time": "7:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "$20.57 - $23.91",
-    "url": "https://www.eventbrite.com/e/nathan-angelo-christmas-special-tickets-2002207407253?aff=odcleoeventsincollection",
-    "description": "Nathan Angelo is a pop singer-songwriter who embraces the classic elements of popular music and the backbeat of American tradition. Since 2006 he has toured the US with a high-spirited live show and relatable songwriting, independently selling over 40,000 albums and earning more than 27 million Spotify streams.",
-    "descriptionSourceUrl": "https://www.eventbrite.com/e/nathan-angelo-christmas-special-tickets-2002207407253?aff=odcleoeventsincollection"
-  },
-  {
-    "act": "Belis | Nia J | Jacqueline Denisse",
+    "act": "Rodney Shelton & Eric Brice Present: Brandon Stevens Holiday Party Hits",
     "date": "2026-12-10",
-    "time": "8:00 PM",
-    "venue": "Petra's",
-    "genre": null,
-    "price": "$10.00",
-    "url": "https://petrasbar.com/",
+    "time": "7:00 PM",
+    "venue": "Middle C Jazz",
+    "genre": "Jazz",
+    "price": null,
+    "url": "https://middlecjazz.com/event/rodney-shelton-eric-brice-present-brandon-stevens-holiday-party-hits/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -84,6 +18,28 @@
     "genre": null,
     "price": "From $53.26",
     "url": "https://www.blumenthalarts.org/offers/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "The Great Outdoors and Redbud",
+    "date": "2026-12-10",
+    "time": "7:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "$20.38 - $26.44",
+    "url": "https://www.eventbrite.com/e/the-great-outdoors-and-redbud-tickets-2001272773739?aff=odcleoeventsincollection",
+    "description": "The Great Outdoors are a Nashville jam band where roots rock collides with improvisation — no two shows are ever the same. Redbud is a bluegrass band from Boone, NC, honoring traditional bluegrass with a fresh, modern style.",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/the-great-outdoors-and-redbud-tickets-2001272773739?aff=odcleoeventsincollection"
+  },
+  {
+    "act": "Belis | Nia J | Jacqueline Denisse",
+    "date": "2026-12-10",
+    "time": "8:00 PM",
+    "venue": "Petra's",
+    "genre": null,
+    "price": "$10.00",
+    "url": "https://petrasbar.com/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -108,28 +64,6 @@
     "url": "http://eightyeightsclt.com/",
     "description": null,
     "descriptionSourceUrl": null
-  },
-  {
-    "act": "Rodney Shelton & Eric Brice Present: Brandon Stevens Holiday Party Hits",
-    "date": "2026-12-10",
-    "time": "7:00 PM",
-    "venue": "Middle C Jazz",
-    "genre": "Jazz",
-    "price": null,
-    "url": "https://middlecjazz.com/event/rodney-shelton-eric-brice-present-brandon-stevens-holiday-party-hits/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "The Great Outdoors and Redbud",
-    "date": "2026-12-10",
-    "time": "7:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "$20.38 - $26.44",
-    "url": "https://www.eventbrite.com/e/the-great-outdoors-and-redbud-tickets-2001272773739?aff=odcleoeventsincollection",
-    "description": "The Great Outdoors are a Nashville jam band where roots rock collides with improvisation — no two shows are ever the same. Redbud is a bluegrass band from Boone, NC, honoring traditional bluegrass with a fresh, modern style.",
-    "descriptionSourceUrl": "https://www.eventbrite.com/e/the-great-outdoors-and-redbud-tickets-2001272773739?aff=odcleoeventsincollection"
   },
   {
     "act": "Winyah",
@@ -165,13 +99,35 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "FLANNELMOUTH",
+    "act": "Mindi Abair's I Can't Wait For Christmas Tour, 2026",
     "date": "2026-12-11",
-    "time": "9:00 PM",
-    "venue": "Snug Harbor",
-    "genre": null,
+    "time": "6:00 PM",
+    "venue": "Middle C Jazz",
+    "genre": "Jazz",
     "price": null,
-    "url": "http://snugrock.com",
+    "url": "https://middlecjazz.com/event/mindi-abairs-i-cant-wait-for-christmas-tour-2026/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Woodland Duo",
+    "date": "2026-12-11",
+    "time": "6:00 PM",
+    "venue": "Lore Brewing",
+    "genre": null,
+    "price": "Free",
+    "url": null,
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Pyletribe featuring Artimus Pyle",
+    "date": "2026-12-11",
+    "time": "7:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "$26.68 - $32.26",
+    "url": "https://www.eventbrite.com/e/pyletribe-featuring-artimus-pyle-tickets-2002349777085?aff=odcleoeventsincollection",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -209,39 +165,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Mindi Abair's I Can't Wait For Christmas Tour, 2026",
-    "date": "2026-12-11",
-    "time": "6:00 PM",
-    "venue": "Middle C Jazz",
-    "genre": "Jazz",
-    "price": null,
-    "url": "https://middlecjazz.com/event/mindi-abairs-i-cant-wait-for-christmas-tour-2026/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Mindi Abair's I Can't Wait For Christmas Tour, 2026 (Late Show)",
-    "date": "2026-12-11",
-    "time": "8:30 PM",
-    "venue": "Middle C Jazz",
-    "genre": "Jazz",
-    "price": null,
-    "url": "https://middlecjazz.com/event/mindi-abairs-i-cant-wait-for-christmas-tour-2026-2/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Pyletribe featuring Artimus Pyle",
-    "date": "2026-12-11",
-    "time": "7:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "$26.68 - $32.26",
-    "url": "https://www.eventbrite.com/e/pyletribe-featuring-artimus-pyle-tickets-2002349777085?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "SOUTHERN CULTURE ON THE SKIDS",
     "date": "2026-12-11",
     "time": "8:00 PM",
@@ -260,28 +183,28 @@
     "genre": null,
     "price": "GA $15 ADV // $18 DOS + Ticketing Fees",
     "url": "https://amossouthend.com/event/tomorrows-problem/",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "Tomorrow’s Problem is an energetic and upbeat band from Columbia, South Carolina. Formed at the University of South Carolina, the band later moved to Charleston, SC to craft their debut EP.",
+    "descriptionSourceUrl": "https://amossouthend.com/event/tomorrows-problem/"
   },
   {
-    "act": "Woodland Duo",
+    "act": "Mindi Abair's I Can't Wait For Christmas Tour, 2026 (Late Show)",
     "date": "2026-12-11",
-    "time": "6:00 PM",
-    "venue": "Lore Brewing",
-    "genre": null,
-    "price": "Free",
-    "url": null,
+    "time": "8:30 PM",
+    "venue": "Middle C Jazz",
+    "genre": "Jazz",
+    "price": null,
+    "url": "https://middlecjazz.com/event/mindi-abairs-i-cant-wait-for-christmas-tour-2026-2/",
     "description": null,
     "descriptionSourceUrl": null
   },
   {
-    "act": "CATHOLIC MORPHINE FEST II: DOLLARS TAXES, SOMNIUM, SAINTLOGIC, COLD SUMMER II, DREAMSCENT & SAD AND PATHETIC",
-    "date": "2026-12-12",
-    "time": "8:00 PM",
-    "venue": "The Milestone",
+    "act": "FLANNELMOUTH",
+    "date": "2026-12-11",
+    "time": "9:00 PM",
+    "venue": "Snug Harbor",
     "genre": null,
-    "price": "$15 DAY OF SHOW (+$5 SURCHARGE FOR UNDER 21)",
-    "url": "https://themilestone.club/",
+    "price": null,
+    "url": "http://snugrock.com",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -308,13 +231,35 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "DILLON FENCE: Celebrating Outside In",
+    "act": "Trans-Siberian Orchestra",
     "date": "2026-12-12",
-    "time": "8:00 PM",
-    "venue": "Neighborhood Theatre",
+    "time": "3:00 PM",
+    "venue": "Spectrum Center",
+    "genre": null,
+    "price": "From $69",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Mackaman",
+    "date": "2026-12-12",
+    "time": "4:30 PM",
+    "venue": "Birdsong Brewing",
     "genre": null,
     "price": null,
-    "url": "https://www.ticketmaster.com/neighborhood-theatre-main-room-tickets-charlotte/venue/368972",
+    "url": "https://birdsongbrewing.com/events",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "The Beta Macks",
+    "date": "2026-12-12",
+    "time": "5:30 PM",
+    "venue": "Resident Culture Brewing",
+    "genre": null,
+    "price": null,
+    "url": "https://residentculturebrewing.com/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -330,17 +275,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Kim & Kayla Waters, Urban Jazz Royalty (Late Show)",
-    "date": "2026-12-12",
-    "time": "8:30 PM",
-    "venue": "Middle C Jazz",
-    "genre": "Jazz",
-    "price": null,
-    "url": "https://middlecjazz.com/event/kim-kayla-waters-urban-jazz-royalty-2/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Live Music Saturday",
     "date": "2026-12-12",
     "time": "6:00 PM",
@@ -348,28 +282,6 @@
     "genre": null,
     "price": "Free",
     "url": null,
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "MIDNITER",
-    "date": "2026-12-12",
-    "time": "9:00 PM",
-    "venue": "Snug Harbor",
-    "genre": null,
-    "price": null,
-    "url": "http://snugrock.com",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Mackaman",
-    "date": "2026-12-12",
-    "time": "4:30 PM",
-    "venue": "Birdsong Brewing",
-    "genre": null,
-    "price": null,
-    "url": "https://birdsongbrewing.com/events",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -407,39 +319,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "SUSTO Solo Show (Reserved Seats & SRO) - Second Show Added!",
-    "date": "2026-12-12",
-    "time": "9:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "$32.26 - $38.10",
-    "url": "https://www.eventbrite.com/e/susto-solo-show-reserved-seats-sro-second-show-added-tickets-2003861150644?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "The Beta Macks",
-    "date": "2026-12-12",
-    "time": "5:30 PM",
-    "venue": "Resident Culture Brewing",
-    "genre": null,
-    "price": null,
-    "url": "https://residentculturebrewing.com/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Trans-Siberian Orchestra",
-    "date": "2026-12-12",
-    "time": "3:00 PM",
-    "venue": "Spectrum Center",
-    "genre": null,
-    "price": "From $69",
-    "url": "https://charlotte.events/venue/spectrum-center/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Trans-Siberian Orchestra (Evening Show)",
     "date": "2026-12-12",
     "time": "7:30 PM",
@@ -451,13 +330,57 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Any Given Sunday",
-    "date": "2026-12-13",
-    "time": "7:00 PM",
-    "venue": "Eighty Eights",
+    "act": "CATHOLIC MORPHINE FEST II: DOLLARS TAXES, SOMNIUM, SAINTLOGIC, COLD SUMMER II, DREAMSCENT & SAD AND PATHETIC",
+    "date": "2026-12-12",
+    "time": "8:00 PM",
+    "venue": "The Milestone",
+    "genre": null,
+    "price": "$15 DAY OF SHOW (+$5 SURCHARGE FOR UNDER 21)",
+    "url": "https://themilestone.club/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "DILLON FENCE: Celebrating Outside In",
+    "date": "2026-12-12",
+    "time": "8:00 PM",
+    "venue": "Neighborhood Theatre",
     "genre": null,
     "price": null,
-    "url": "http://eightyeightsclt.com/",
+    "url": "https://www.ticketmaster.com/neighborhood-theatre-main-room-tickets-charlotte/venue/368972",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Kim & Kayla Waters, Urban Jazz Royalty (Late Show)",
+    "date": "2026-12-12",
+    "time": "8:30 PM",
+    "venue": "Middle C Jazz",
+    "genre": "Jazz",
+    "price": null,
+    "url": "https://middlecjazz.com/event/kim-kayla-waters-urban-jazz-royalty-2/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "MIDNITER",
+    "date": "2026-12-12",
+    "time": "9:00 PM",
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "http://snugrock.com",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "SUSTO Solo Show (Reserved Seats & SRO) - Second Show Added!",
+    "date": "2026-12-12",
+    "time": "9:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "$32.26 - $38.10",
+    "url": "https://www.eventbrite.com/e/susto-solo-show-reserved-seats-sro-second-show-added-tickets-2003861150644?aff=odcleoeventsincollection",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -469,6 +392,50 @@
     "genre": null,
     "price": null,
     "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-cirque-de-noel-4",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "SCHOOL OF ROCK CHARLOTTE Fall 2026 Final Show",
+    "date": "2026-12-13",
+    "time": "2:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "Free",
+    "url": "https://visulite.com/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Live Music Sunday featuring Jack Lawrence and Patrick Crouch",
+    "date": "2026-12-13",
+    "time": "3:00 PM",
+    "venue": "Free Range Brewing",
+    "genre": null,
+    "price": "Free",
+    "url": "https://freerangebrewing.com/events",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Evan Taylor, Adrian Crutchfield, & Other Holiday Delights",
+    "date": "2026-12-13",
+    "time": "5:00 PM",
+    "venue": "Middle C Jazz",
+    "genre": "Jazz",
+    "price": null,
+    "url": "https://middlecjazz.com/event/evan-taylor-adrian-crutchfield-other-holiday-delights/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Any Given Sunday",
+    "date": "2026-12-13",
+    "time": "7:00 PM",
+    "venue": "Eighty Eights",
+    "genre": null,
+    "price": null,
+    "url": "http://eightyeightsclt.com/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -495,17 +462,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Evan Taylor, Adrian Crutchfield, & Other Holiday Delights",
-    "date": "2026-12-13",
-    "time": "5:00 PM",
-    "venue": "Middle C Jazz",
-    "genre": "Jazz",
-    "price": null,
-    "url": "https://middlecjazz.com/event/evan-taylor-adrian-crutchfield-other-holiday-delights/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Evan Taylor, Adrian Crutchfield, & Other Holiday Delights (Late Show)",
     "date": "2026-12-13",
     "time": "7:30 PM",
@@ -524,39 +480,6 @@
     "genre": null,
     "price": "$26.68 - $32.26",
     "url": "https://www.eventbrite.com/e/hannah-wicklund-the-red-gorilla-tour-with-slow-funeral-and-leah-blevins-tickets-2002103694044?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Live Music Sunday featuring Jack Lawrence and Patrick Crouch",
-    "date": "2026-12-13",
-    "time": "3:00 PM",
-    "venue": "Free Range Brewing",
-    "genre": null,
-    "price": "Free",
-    "url": "https://freerangebrewing.com/events",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "SCHOOL OF ROCK CHARLOTTE Fall 2026 Final Show",
-    "date": "2026-12-13",
-    "time": "2:00 PM",
-    "venue": "Visulite Theatre",
-    "genre": null,
-    "price": "Free",
-    "url": "https://visulite.com/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "BLOOD RAVE",
-    "date": "2026-12-14",
-    "time": "8:00 PM",
-    "venue": "Snug Harbor",
-    "genre": null,
-    "price": null,
-    "url": "http://snugrock.com",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -590,6 +513,17 @@
     "genre": null,
     "price": null,
     "url": "https://www.blumenthalarts.org/offers/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "BLOOD RAVE",
+    "date": "2026-12-14",
+    "time": "8:00 PM",
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "http://snugrock.com",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -638,13 +572,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "A Charlie Brown Christmas - Featuring Lovell Bradford and Tyra Scott (Late Show)",
+    "act": "ILUKA - The Wings Tour with PEGGY",
     "date": "2026-12-16",
-    "time": "8:30 PM",
-    "venue": "Middle C Jazz",
-    "genre": "Jazz",
-    "price": null,
-    "url": "https://middlecjazz.com/events/",
+    "time": "7:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "$22.59 - $28.65",
+    "url": "https://www.eventbrite.com/e/iluka-the-wings-tour-with-peggy-sold-out-tickets-2000487250217?aff=odcleoeventsincollection",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -660,17 +594,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "BROTALITY w/ VIOLENT END & OCEANS RUN RED",
-    "date": "2026-12-16",
-    "time": "9:00 PM",
-    "venue": "The Milestone",
-    "genre": null,
-    "price": "$20 DAY OF SHOW (+$5 SURCHARGE FOR UNDER 21)",
-    "url": "https://themilestone.club/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Bop Theory Jazz Jam",
     "date": "2026-12-16",
     "time": "8:00 PM",
@@ -678,6 +601,28 @@
     "genre": "Jazz",
     "price": "$10 cover",
     "url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "A Charlie Brown Christmas - Featuring Lovell Bradford and Tyra Scott (Late Show)",
+    "date": "2026-12-16",
+    "time": "8:30 PM",
+    "venue": "Middle C Jazz",
+    "genre": "Jazz",
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "BROTALITY w/ VIOLENT END & OCEANS RUN RED",
+    "date": "2026-12-16",
+    "time": "9:00 PM",
+    "venue": "The Milestone",
+    "genre": null,
+    "price": "$20 DAY OF SHOW (+$5 SURCHARGE FOR UNDER 21)",
+    "url": "https://themilestone.club/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -693,31 +638,9 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "ILUKA - The Wings Tour with PEGGY",
-    "date": "2026-12-16",
-    "time": "7:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "$22.59 - $28.65",
-    "url": "https://www.eventbrite.com/e/iluka-the-wings-tour-with-peggy-sold-out-tickets-2000487250217?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "A Charlie Brown Christmas - Featuring Lovell Bradford and Tyra Scott",
     "date": "2026-12-17",
     "time": "6:00 PM",
-    "venue": "Middle C Jazz",
-    "genre": "Jazz",
-    "price": null,
-    "url": "https://middlecjazz.com/events/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "A Charlie Brown Christmas - Featuring Lovell Bradford and Tyra Scott (Late Show)",
-    "date": "2026-12-17",
-    "time": "8:30 PM",
     "venue": "Middle C Jazz",
     "genre": "Jazz",
     "price": null,
@@ -770,24 +693,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "ACTUS REUS w/ MIDVALE TERRACE, FRAILSKIN & DULL APPEARANCE",
-    "date": "2026-12-18",
-    "time": "9:00 PM",
-    "venue": "The Milestone",
-    "genre": null,
-    "price": "$15 DAY OF SHOW (+$5 SURCHARGE FOR UNDER 21)",
-    "url": "https://themilestone.club/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "AJ Ghent and His Singing Guitar",
-    "date": "2026-12-18",
-    "time": "7:30 PM",
-    "venue": "The Fillmore Charlotte",
-    "genre": null,
+    "act": "A Charlie Brown Christmas - Featuring Lovell Bradford and Tyra Scott (Late Show)",
+    "date": "2026-12-17",
+    "time": "8:30 PM",
+    "venue": "Middle C Jazz",
+    "genre": "Jazz",
     "price": null,
-    "url": "https://www.ticketmaster.com/the-fillmore-charlotte-tickets-charlotte/venue/369588",
+    "url": "https://middlecjazz.com/events/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -799,17 +711,6 @@
     "genre": null,
     "price": null,
     "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-2",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Guardians of the Jukebox",
-    "date": "2026-12-18",
-    "time": "8:30 PM",
-    "venue": "Amos' Southend",
-    "genre": null,
-    "price": "GA Standing $15 ADV / $20 DOS || GA Guaranteed Seating in Mezzanine $25 ADV / $30 DOS + Ticketing Fees",
-    "url": "https://amossouthend.com/event/guardians-of-the-jukebox-9/amos-southend/charlotte-north-carolina/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -836,17 +737,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Joey Santo (Late Show)",
-    "date": "2026-12-18",
-    "time": "8:30 PM",
-    "venue": "Middle C Jazz",
-    "genre": "Jazz",
-    "price": null,
-    "url": "https://middlecjazz.com/events/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Karla Davis Holiday Show",
     "date": "2026-12-18",
     "time": "7:00 PM",
@@ -854,6 +744,17 @@
     "genre": null,
     "price": "$20.57 - $23.91",
     "url": "https://www.eventbrite.com/e/karla-davis-holiday-show-tickets-2004954095672?aff=odcleoeventsincollection",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "AJ Ghent and His Singing Guitar",
+    "date": "2026-12-18",
+    "time": "7:30 PM",
+    "venue": "The Fillmore Charlotte",
+    "genre": null,
+    "price": null,
+    "url": "https://www.ticketmaster.com/the-fillmore-charlotte-tickets-charlotte/venue/369588",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -869,6 +770,39 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Guardians of the Jukebox",
+    "date": "2026-12-18",
+    "time": "8:30 PM",
+    "venue": "Amos' Southend",
+    "genre": null,
+    "price": "GA Standing $15 ADV / $20 DOS || GA Guaranteed Seating in Mezzanine $25 ADV / $30 DOS + Ticketing Fees",
+    "url": "https://amossouthend.com/event/guardians-of-the-jukebox-9/amos-southend/charlotte-north-carolina/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Joey Santo (Late Show)",
+    "date": "2026-12-18",
+    "time": "8:30 PM",
+    "venue": "Middle C Jazz",
+    "genre": "Jazz",
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "ACTUS REUS w/ MIDVALE TERRACE, FRAILSKIN & DULL APPEARANCE",
+    "date": "2026-12-18",
+    "time": "9:00 PM",
+    "venue": "The Milestone",
+    "genre": null,
+    "price": "$15 DAY OF SHOW (+$5 SURCHARGE FOR UNDER 21)",
+    "url": "https://themilestone.club/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Revelwood Mission with Flame Tides",
     "date": "2026-12-18",
     "time": "9:00 PM",
@@ -876,39 +810,6 @@
     "genre": null,
     "price": "$10.00",
     "url": "https://petrasbar.com/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "A Candlelight Christmas with Erick Baker (Reserved Seats & SRO)",
-    "date": "2026-12-19",
-    "time": "7:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "$26.68 - $32.26",
-    "url": "https://www.eventbrite.com/e/a-candlelight-christmas-with-erick-baker-reserved-seats-sro-tickets-1998653776247?aff=odcleoeventsincollection",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "BK Jackson",
-    "date": "2026-12-19",
-    "time": "6:00 PM",
-    "venue": "Middle C Jazz",
-    "genre": "Jazz",
-    "price": null,
-    "url": "https://middlecjazz.com/events/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "BK Jackson (Late Show)",
-    "date": "2026-12-19",
-    "time": "8:30 PM",
-    "venue": "Middle C Jazz",
-    "genre": "Jazz",
-    "price": null,
-    "url": "https://middlecjazz.com/events/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -935,13 +836,24 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Forever This Way",
+    "act": "Kim Ware and the Good Graces",
     "date": "2026-12-19",
-    "time": "6:30 PM",
-    "venue": "Amos' Southend",
+    "time": "5:00 PM",
+    "venue": "Tommy's Pub",
     "genre": null,
-    "price": "GA Standing $20 ADV / $25 DOS || GA Guaranteed Seating in Mezzanine $32.50 ADV / $35 DOS + Ticketing Fees",
-    "url": "https://amossouthend.com/event/forever-this-way-fake-happy-the-dirty-little-rejects-breathe-today/amos-southend/charlotte-north-carolina/",
+    "price": null,
+    "url": null,
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "BK Jackson",
+    "date": "2026-12-19",
+    "time": "6:00 PM",
+    "venue": "Middle C Jazz",
+    "genre": "Jazz",
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -957,39 +869,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Jeff Parker ETA IVtet",
-    "date": "2026-12-19",
-    "time": "7:30 PM",
-    "venue": "Neighborhood Theatre",
-    "genre": null,
-    "price": null,
-    "url": "https://www.ticketmaster.com/neighborhood-theatre-main-room-tickets-charlotte/venue/368972",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Jodeci - 35th Anniversary Tour of Forever My Lady",
-    "date": "2026-12-19",
-    "time": "8:00 PM",
-    "venue": "Ovens Auditorium",
-    "genre": null,
-    "price": null,
-    "url": "https://www.ticketmaster.com/ovens-auditorium-tickets-charlotte/venue/368656",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Kim Ware and the Good Graces",
-    "date": "2026-12-19",
-    "time": "5:00 PM",
-    "venue": "Tommy's Pub",
-    "genre": null,
-    "price": null,
-    "url": null,
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Live Music Saturday",
     "date": "2026-12-19",
     "time": "6:00 PM",
@@ -1001,24 +880,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Modern Alibi",
+    "act": "Forever This Way",
     "date": "2026-12-19",
-    "time": "7:30 PM",
-    "venue": "The Underground",
+    "time": "6:30 PM",
+    "venue": "Amos' Southend",
     "genre": null,
-    "price": null,
-    "url": "https://www.ticketmaster.com/the-underground-tickets-charlotte/venue/369736",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "RUNAWAY GIN - A Tribute to Phish",
-    "date": "2026-12-19",
-    "time": "8:00 PM",
-    "venue": "Visulite Theatre",
-    "genre": null,
-    "price": "$18.00 advanced / $25.00 day of show",
-    "url": "https://visulite.com/",
+    "price": "GA Standing $20 ADV / $25 DOS || GA Guaranteed Seating in Mezzanine $32.50 ADV / $35 DOS + Ticketing Fees",
+    "url": "https://amossouthend.com/event/forever-this-way-fake-happy-the-dirty-little-rejects-breathe-today/amos-southend/charlotte-north-carolina/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1034,13 +902,68 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Any Given Sunday",
-    "date": "2026-12-20",
-    "time": "7:00 PM",
-    "venue": "Eighty Eights",
+    "act": "A Candlelight Christmas with Erick Baker (Reserved Seats & SRO)",
+    "date": "2026-12-19",
+    "time": "7:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "$26.68 - $32.26",
+    "url": "https://www.eventbrite.com/e/a-candlelight-christmas-with-erick-baker-reserved-seats-sro-tickets-1998653776247?aff=odcleoeventsincollection",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Jeff Parker ETA IVtet",
+    "date": "2026-12-19",
+    "time": "7:30 PM",
+    "venue": "Neighborhood Theatre",
     "genre": null,
     "price": null,
-    "url": "http://eightyeightsclt.com/",
+    "url": "https://www.ticketmaster.com/neighborhood-theatre-main-room-tickets-charlotte/venue/368972",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Modern Alibi",
+    "date": "2026-12-19",
+    "time": "7:30 PM",
+    "venue": "The Underground",
+    "genre": null,
+    "price": null,
+    "url": "https://www.ticketmaster.com/the-underground-tickets-charlotte/venue/369736",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Jodeci - 35th Anniversary Tour of Forever My Lady",
+    "date": "2026-12-19",
+    "time": "8:00 PM",
+    "venue": "Ovens Auditorium",
+    "genre": null,
+    "price": null,
+    "url": "https://www.ticketmaster.com/ovens-auditorium-tickets-charlotte/venue/368656",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "RUNAWAY GIN - A Tribute to Phish",
+    "date": "2026-12-19",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$18.00 advanced / $25.00 day of show",
+    "url": "https://visulite.com/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "BK Jackson (Late Show)",
+    "date": "2026-12-19",
+    "time": "8:30 PM",
+    "venue": "Middle C Jazz",
+    "genre": "Jazz",
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1052,17 +975,6 @@
     "genre": null,
     "price": null,
     "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-2",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Jodeci - 35th Anniversary Tour of Forever My Lady",
-    "date": "2026-12-20",
-    "time": "8:00 PM",
-    "venue": "Ovens Auditorium",
-    "genre": null,
-    "price": null,
-    "url": "https://www.ticketmaster.com/ovens-auditorium-tickets-charlotte/venue/368656",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1085,6 +997,28 @@
     "genre": "Jazz",
     "price": null,
     "url": "https://divinebarrel.com/upcoming-event/sunday-jazz-with-charlotte-pride-band-9/",
+    "description": "<p>Join Charlotte Pride Band for a jazz jam from 5-8pm on Sunday, December 20th. A great way to end the weekend with smooth jazz vibes.",
+    "descriptionSourceUrl": "https://divinebarrel.com/upcoming-event/sunday-jazz-with-charlotte-pride-band-9/"
+  },
+  {
+    "act": "Any Given Sunday",
+    "date": "2026-12-20",
+    "time": "7:00 PM",
+    "venue": "Eighty Eights",
+    "genre": null,
+    "price": null,
+    "url": "http://eightyeightsclt.com/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Jodeci - 35th Anniversary Tour of Forever My Lady",
+    "date": "2026-12-20",
+    "time": "8:00 PM",
+    "venue": "Ovens Auditorium",
+    "genre": null,
+    "price": null,
+    "url": "https://www.ticketmaster.com/ovens-auditorium-tickets-charlotte/venue/368656",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1133,6 +1067,39 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Trailer with AS-33, Plancha & G-Virus",
+    "date": "2026-12-22",
+    "time": null,
+    "venue": "The Milestone",
+    "genre": null,
+    "price": null,
+    "url": "https://themilestone.club/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Winter Jazz Wonderland: Act 2",
+    "date": "2026-12-22",
+    "time": "7:00 PM",
+    "venue": "Eighty Eights",
+    "genre": "Jazz",
+    "price": null,
+    "url": null,
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Velvet Verses (Spoken Word & Live Music) featuring Hydra",
+    "date": "2026-12-22",
+    "time": "7:30 PM",
+    "venue": "Eighty Eights",
+    "genre": null,
+    "price": "$20–25",
+    "url": null,
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Carolyn Kashmanian & Sophia Redd",
     "date": "2026-12-22",
     "time": "8:00 PM",
@@ -1155,39 +1122,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Trailer with AS-33, Plancha & G-Virus",
-    "date": "2026-12-22",
-    "time": null,
-    "venue": "The Milestone",
-    "genre": null,
-    "price": null,
-    "url": "https://themilestone.club/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Velvet Verses (Spoken Word & Live Music) featuring Hydra",
-    "date": "2026-12-22",
-    "time": "7:30 PM",
-    "venue": "Eighty Eights",
-    "genre": null,
-    "price": "$20–25",
-    "url": null,
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Winter Jazz Wonderland: Act 2",
-    "date": "2026-12-22",
-    "time": "7:00 PM",
-    "venue": "Eighty Eights",
-    "genre": "Jazz",
-    "price": null,
-    "url": null,
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Bop Theory Jazz Jam",
     "date": "2026-12-23",
     "time": "8:00 PM",
@@ -1199,17 +1133,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "SCENE REPORT",
-    "date": "2026-12-23",
-    "time": "9:00 PM",
-    "venue": "Snug Harbor",
-    "genre": null,
-    "price": null,
-    "url": "http://snugrock.com",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "THE HOLDOUTS & MOOSE KICK",
     "date": "2026-12-23",
     "time": "8:00 PM",
@@ -1217,6 +1140,17 @@
     "genre": null,
     "price": "$20.00 advanced / $25.00 day of show",
     "url": "https://visulite.com/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "SCENE REPORT",
+    "date": "2026-12-23",
+    "time": "9:00 PM",
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "http://snugrock.com",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1276,17 +1210,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Any Given Sunday",
-    "date": "2026-12-27",
-    "time": "7:00 PM",
-    "venue": "Eighty Eights",
-    "genre": null,
-    "price": null,
-    "url": "http://eightyeightsclt.com/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Phillip Doc Martin",
     "date": "2026-12-27",
     "time": "6:00 PM",
@@ -1294,6 +1217,17 @@
     "genre": "Jazz",
     "price": null,
     "url": "https://middlecjazz.com/events/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Any Given Sunday",
+    "date": "2026-12-27",
+    "time": "7:00 PM",
+    "venue": "Eighty Eights",
+    "genre": null,
+    "price": null,
+    "url": "http://eightyeightsclt.com/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1320,6 +1254,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Tim Scott - On the Record: Round About Midnight",
+    "date": "2026-12-29",
+    "time": "7:00 PM",
+    "venue": "Middle C Jazz",
+    "genre": null,
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Sam on Someday",
     "date": "2026-12-29",
     "time": "7:30 PM",
@@ -1332,23 +1277,12 @@
   },
   {
     "act": "Tim Scott - On the Record: Round About Midnight",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "time": "7:00 PM",
     "venue": "Middle C Jazz",
     "genre": null,
     "price": null,
     "url": "https://middlecjazz.com/events/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Bop Theory Jazz Jam",
-    "date": "2026-12-30",
-    "time": "8:00 PM",
-    "venue": "Eighty Eights",
-    "genre": "Jazz",
-    "price": "$10 cover",
-    "url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1364,13 +1298,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Tim Scott - On the Record: Round About Midnight",
+    "act": "Bop Theory Jazz Jam",
     "date": "2026-12-30",
-    "time": "7:00 PM",
-    "venue": "Middle C Jazz",
-    "genre": null,
-    "price": null,
-    "url": "https://middlecjazz.com/events/",
+    "time": "8:00 PM",
+    "venue": "Eighty Eights",
+    "genre": "Jazz",
+    "price": "$10 cover",
+    "url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1382,6 +1316,39 @@
     "genre": null,
     "price": null,
     "url": "https://www.ticketmaster.com/bojangles-coliseum-tickets-charlotte/venue/368653?camefrom=cfc_bojangles_website_boxoffice",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "New Year's Eve Celebration with Voltage Brothers (Late Show)",
+    "date": "2026-12-31",
+    "time": "10:00 PM",
+    "venue": "Middle C Jazz",
+    "genre": null,
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "NYE Midnight Boot Drop w/ The Ventucky Stompers",
+    "date": "2026-12-31",
+    "time": "7:00 PM",
+    "venue": "Resident Culture Brewing",
+    "genre": null,
+    "price": null,
+    "url": "https://residentculturebrewing.com/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "New Year's Eve Celebration with Voltage Brothers",
+    "date": "2026-12-31",
+    "time": "7:00 PM",
+    "venue": "Middle C Jazz",
+    "genre": null,
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1408,46 +1375,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "NYE Midnight Boot Drop w/ The Ventucky Stompers",
+    "act": "Widespread Panic",
     "date": "2026-12-31",
-    "time": "7:00 PM",
-    "venue": "Resident Culture Brewing",
+    "time": "8:00 PM",
+    "venue": "Bojangles Coliseum",
     "genre": null,
     "price": null,
-    "url": "https://residentculturebrewing.com/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "NYE with Carolina Down Boys | Noir Noir | Sinners & Saints | La Brava",
-    "date": "2026-12-31",
-    "time": "9:00 PM",
-    "venue": "Petra's",
-    "genre": null,
-    "price": null,
-    "url": "https://petrasbar.com/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "New Year's Eve Celebration with Voltage Brothers",
-    "date": "2026-12-31",
-    "time": "7:00 PM",
-    "venue": "Middle C Jazz",
-    "genre": null,
-    "price": null,
-    "url": "https://middlecjazz.com/events/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "New Year's Eve Celebration with Voltage Brothers (Late Show)",
-    "date": "2026-12-31",
-    "time": "10:00 PM",
-    "venue": "Middle C Jazz",
-    "genre": null,
-    "price": null,
-    "url": "https://middlecjazz.com/events/",
+    "url": "https://www.ticketmaster.com/bojangles-coliseum-tickets-charlotte/venue/368653?camefrom=cfc_bojangles_website_boxoffice",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1463,13 +1397,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Widespread Panic",
+    "act": "NYE with Carolina Down Boys | Noir Noir | Sinners & Saints | La Brava",
     "date": "2026-12-31",
-    "time": "8:00 PM",
-    "venue": "Bojangles Coliseum",
+    "time": "9:00 PM",
+    "venue": "Petra's",
     "genre": null,
     "price": null,
-    "url": "https://www.ticketmaster.com/bojangles-coliseum-tickets-charlotte/venue/368653?camefrom=cfc_bojangles_website_boxoffice",
+    "url": "https://petrasbar.com/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1485,17 +1419,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "FreeMind Twinz | SoulBySlim | J. ROD",
-    "date": "2027-01-01",
-    "time": "9:00 PM",
-    "venue": "Petra's",
-    "genre": null,
-    "price": null,
-    "url": "https://petrasbar.com/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "blankstate. with Tourneforte, Home for the Day, Cold Summer II & Slugline",
     "date": "2027-01-01",
     "time": "8:00 PM",
@@ -1507,13 +1430,35 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "COSMIC CHARLIE - High Energy Grateful Dead Night 2",
-    "date": "2027-01-02",
-    "time": "8:00 PM",
-    "venue": "Visulite Theatre",
+    "act": "FreeMind Twinz | SoulBySlim | J. ROD",
+    "date": "2027-01-01",
+    "time": "9:00 PM",
+    "venue": "Petra's",
     "genre": null,
-    "price": "$20.00 advanced / $25.00 day of show",
-    "url": "https://visulite.com/",
+    "price": null,
+    "url": "https://petrasbar.com/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Terence Young",
+    "date": "2027-01-02",
+    "time": null,
+    "venue": "Middle C Jazz",
+    "genre": null,
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Live Music Saturday",
+    "date": "2027-01-02",
+    "time": "6:00 PM",
+    "venue": "Lore Brewing",
+    "genre": null,
+    "price": "Free",
+    "url": null,
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1525,6 +1470,17 @@
     "genre": null,
     "price": null,
     "url": "https://www.ticketmaster.com/the-fillmore-charlotte-tickets-charlotte/venue/369588",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "COSMIC CHARLIE - High Energy Grateful Dead Night 2",
+    "date": "2027-01-02",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$20.00 advanced / $25.00 day of show",
+    "url": "https://visulite.com/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1551,24 +1507,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Live Music Saturday",
-    "date": "2027-01-02",
-    "time": "6:00 PM",
-    "venue": "Lore Brewing",
-    "genre": null,
-    "price": "Free",
-    "url": null,
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Terence Young",
-    "date": "2027-01-02",
+    "act": "This Island Earth with Sowing, FFO: Chillin, Blush & Lawn Enforcement",
+    "date": "2027-01-03",
     "time": null,
-    "venue": "Middle C Jazz",
+    "venue": "The Milestone",
     "genre": null,
     "price": null,
-    "url": "https://middlecjazz.com/events/",
+    "url": "https://themilestone.club/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1580,17 +1525,6 @@
     "genre": null,
     "price": null,
     "url": "http://eightyeightsclt.com/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "This Island Earth with Sowing, FFO: Chillin, Blush & Lawn Enforcement",
-    "date": "2027-01-03",
-    "time": null,
-    "venue": "The Milestone",
-    "genre": null,
-    "price": null,
-    "url": "https://themilestone.club/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1650,6 +1584,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "JAVA BAND",
+    "date": "2027-01-08",
+    "time": null,
+    "venue": "Middle C Jazz",
+    "genre": null,
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "ABBEY ROAD LIVE! - Beatles Tribute",
     "date": "2027-01-08",
     "time": "8:00 PM",
@@ -1672,24 +1617,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "JAVA BAND",
+    "act": "Tell Me Lies - A Tribute to Fleetwood Mac",
     "date": "2027-01-08",
-    "time": null,
-    "venue": "Middle C Jazz",
+    "time": "8:00 PM",
+    "venue": "The Fillmore Charlotte",
     "genre": null,
     "price": null,
-    "url": "https://middlecjazz.com/events/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "LITTLE MOUNTAIN KART CLUB",
-    "date": "2027-01-08",
-    "time": "9:00 PM",
-    "venue": "Snug Harbor",
-    "genre": null,
-    "price": null,
-    "url": "http://snugrock.com",
+    "url": "https://www.ticketmaster.com/the-fillmore-charlotte-tickets-charlotte/venue/369588",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1705,35 +1639,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Tell Me Lies - A Tribute to Fleetwood Mac",
+    "act": "LITTLE MOUNTAIN KART CLUB",
     "date": "2027-01-08",
-    "time": "8:00 PM",
-    "venue": "The Fillmore Charlotte",
+    "time": "9:00 PM",
+    "venue": "Snug Harbor",
     "genre": null,
     "price": null,
-    "url": "https://www.ticketmaster.com/the-fillmore-charlotte-tickets-charlotte/venue/369588",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Beach Floyd",
-    "date": "2027-01-09",
-    "time": "8:30 PM",
-    "venue": "Amos' Southend",
-    "genre": null,
-    "price": "GA Standing $20 Adv // $25 DOS || Guaranteed Seating $32.50 Adv // $35 DOS + Ticketing Fees",
-    "url": "https://amossouthend.com/event/beach-floyd-the-ultimate-tribute-to-pink-floyd/amos-southend/charlotte-north-carolina/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "It's Snakes and Dead Eggs",
-    "date": "2027-01-09",
-    "time": "7:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "Free",
-    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
+    "url": "http://snugrock.com",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1749,24 +1661,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "MJ: THE ILLUSION",
+    "act": "It's Snakes and Dead Eggs",
     "date": "2027-01-09",
-    "time": "8:00 PM",
-    "venue": "Knight Theater",
+    "time": "7:30 PM",
+    "venue": "The Evening Muse",
     "genre": null,
-    "price": null,
-    "url": "https://www.blumenthalarts.org/offers/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Shoegaze Fest",
-    "date": "2027-01-09",
-    "time": "9:00 PM",
-    "venue": "Snug Harbor",
-    "genre": null,
-    "price": null,
-    "url": "http://snugrock.com",
+    "price": "Free",
+    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1778,6 +1679,39 @@
     "genre": null,
     "price": "$12.00 advanced / $15.00 day of show",
     "url": "https://visulite.com/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "MJ: THE ILLUSION",
+    "date": "2027-01-09",
+    "time": "8:00 PM",
+    "venue": "Knight Theater",
+    "genre": null,
+    "price": null,
+    "url": "https://www.blumenthalarts.org/offers/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Beach Floyd",
+    "date": "2027-01-09",
+    "time": "8:30 PM",
+    "venue": "Amos' Southend",
+    "genre": null,
+    "price": "GA Standing $20 Adv // $25 DOS || Guaranteed Seating $32.50 Adv // $35 DOS + Ticketing Fees",
+    "url": "https://amossouthend.com/event/beach-floyd-the-ultimate-tribute-to-pink-floyd/amos-southend/charlotte-north-carolina/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Shoegaze Fest",
+    "date": "2027-01-09",
+    "time": "9:00 PM",
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "http://snugrock.com",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1881,13 +1815,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Adeem the Artist",
+    "act": "Emma Nissen",
     "date": "2027-01-15",
-    "time": "7:30 PM",
-    "venue": "The Evening Muse",
+    "time": null,
+    "venue": "Middle C Jazz",
     "genre": null,
-    "price": "Free",
-    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1903,24 +1837,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Emma Nissen",
+    "act": "Adeem the Artist",
     "date": "2027-01-15",
-    "time": null,
-    "venue": "Middle C Jazz",
+    "time": "7:30 PM",
+    "venue": "The Evening Muse",
     "genre": null,
-    "price": null,
-    "url": "https://middlecjazz.com/events/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "FEATHERPOCKET",
-    "date": "2027-01-15",
-    "time": "9:00 PM",
-    "venue": "Snug Harbor",
-    "genre": null,
-    "price": null,
-    "url": "http://snugrock.com",
+    "price": "Free",
+    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1958,13 +1881,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Landslide",
-    "date": "2027-01-16",
-    "time": "8:30 PM",
-    "venue": "Amos' Southend",
+    "act": "FEATHERPOCKET",
+    "date": "2027-01-15",
+    "time": "9:00 PM",
+    "venue": "Snug Harbor",
     "genre": null,
-    "price": "GA Standing $15 ADV / $20 DOS || GA Guaranteed Seating in Mezzanine $25 ADV // $30 DOS + Ticketing Fees",
-    "url": "https://amossouthend.com/event/landslide-a-tribute-to-fleetwood-mac/amos-southend/charlotte-north-carolina/",
+    "price": null,
+    "url": "http://snugrock.com",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1987,6 +1910,17 @@
     "genre": null,
     "price": "$20.00 advanced / $20.00 day of show",
     "url": "https://visulite.com/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Landslide",
+    "date": "2027-01-16",
+    "time": "8:30 PM",
+    "venue": "Amos' Southend",
+    "genre": null,
+    "price": "GA Standing $15 ADV / $20 DOS || GA Guaranteed Seating in Mezzanine $25 ADV // $30 DOS + Ticketing Fees",
+    "url": "https://amossouthend.com/event/landslide-a-tribute-to-fleetwood-mac/amos-southend/charlotte-north-carolina/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2024,13 +1958,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "BOY A/C",
+    "act": "Dig Deep and Gage Saylor & The Creekside Boys",
     "date": "2027-01-20",
-    "time": "9:00 PM",
-    "venue": "Snug Harbor",
+    "time": "7:30 PM",
+    "venue": "The Evening Muse",
     "genre": null,
-    "price": null,
-    "url": "http://snugrock.com",
+    "price": "Free",
+    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2046,17 +1980,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Dig Deep and Gage Saylor & The Creekside Boys",
-    "date": "2027-01-20",
-    "time": "7:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "Free",
-    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "The Womack Sisters",
     "date": "2027-01-20",
     "time": "8:00 PM",
@@ -2064,6 +1987,17 @@
     "genre": null,
     "price": null,
     "url": "https://www.ticketmaster.com/the-underground-tickets-charlotte/venue/369736",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "BOY A/C",
+    "date": "2027-01-20",
+    "time": "9:00 PM",
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "http://snugrock.com",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2079,39 +2013,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Adam Ezra Group",
-    "date": "2027-01-22",
-    "time": "7:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "Free",
-    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "An Evening with PATRICK DAVIS & HIS MIDNIGHT CHOIR",
-    "date": "2027-01-22",
-    "time": "8:00 PM",
-    "venue": "Visulite Theatre",
-    "genre": null,
-    "price": "$25.00 advanced / $32.00 day of show",
-    "url": "https://visulite.com/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Charlotte Symphony: The Heart of The Blues",
-    "date": "2027-01-22",
-    "time": "7:30 PM",
-    "venue": "Knight Theater",
-    "genre": null,
-    "price": "Starting at $55.77",
-    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-3",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "ENOX",
     "date": "2027-01-22",
     "time": "6:00 PM",
@@ -2123,24 +2024,24 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "I HATE DAVE",
+    "act": "Adam Ezra Group",
     "date": "2027-01-22",
-    "time": "9:00 PM",
-    "venue": "Snug Harbor",
+    "time": "7:30 PM",
+    "venue": "The Evening Muse",
     "genre": null,
-    "price": null,
-    "url": "http://snugrock.com",
+    "price": "Free",
+    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
     "description": null,
     "descriptionSourceUrl": null
   },
   {
-    "act": "The California Honeydrops: Winter 2027 Tour",
+    "act": "Charlotte Symphony: The Heart of The Blues",
     "date": "2027-01-22",
-    "time": "8:00 PM",
-    "venue": "Neighborhood Theatre",
+    "time": "7:30 PM",
+    "venue": "Knight Theater",
     "genre": null,
-    "price": null,
-    "url": "https://www.ticketmaster.com/neighborhood-theatre-main-room-tickets-charlotte/venue/368972",
+    "price": "Starting at $55.77",
+    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-3",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2156,30 +2057,30 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Charlotte Symphony: The Blues on Parade",
-    "date": "2027-01-23",
-    "time": "11:00 AM",
-    "venue": "Knight Theater",
+    "act": "An Evening with PATRICK DAVIS & HIS MIDNIGHT CHOIR",
+    "date": "2027-01-22",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$25.00 advanced / $32.00 day of show",
+    "url": "https://visulite.com/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "The California Honeydrops: Winter 2027 Tour",
+    "date": "2027-01-22",
+    "time": "8:00 PM",
+    "venue": "Neighborhood Theatre",
     "genre": null,
     "price": null,
-    "url": "https://www.blumenthalarts.org/offers/",
+    "url": "https://www.ticketmaster.com/neighborhood-theatre-main-room-tickets-charlotte/venue/368972",
     "description": null,
     "descriptionSourceUrl": null
   },
   {
-    "act": "Charlotte Symphony: The Heart of The Blues",
-    "date": "2027-01-23",
-    "time": "7:30 PM",
-    "venue": "Knight Theater",
-    "genre": null,
-    "price": "Starting at $55.77",
-    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-3",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "ELLIE K",
-    "date": "2027-01-23",
+    "act": "I HATE DAVE",
+    "date": "2027-01-22",
     "time": "9:00 PM",
     "venue": "Snug Harbor",
     "genre": null,
@@ -2189,24 +2090,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "HANS WILLIAMS - Tour For The Neighbors",
+    "act": "Charlotte Symphony: The Blues on Parade",
     "date": "2027-01-23",
-    "time": "8:00 PM",
-    "venue": "Visulite Theatre",
+    "time": "11:00 AM",
+    "venue": "Knight Theater",
     "genre": null,
-    "price": "$21.00 advanced / $26.00 day of show",
-    "url": "https://visulite.com/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Joe May Album Release Show with Keyshawn V",
-    "date": "2027-01-23",
-    "time": "7:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "Free",
-    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
+    "price": null,
+    "url": "https://www.blumenthalarts.org/offers/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2222,6 +2112,39 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Charlotte Symphony: The Heart of The Blues",
+    "date": "2027-01-23",
+    "time": "7:30 PM",
+    "venue": "Knight Theater",
+    "genre": null,
+    "price": "Starting at $55.77",
+    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-3",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Joe May Album Release Show with Keyshawn V",
+    "date": "2027-01-23",
+    "time": "7:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "HANS WILLIAMS - Tour For The Neighbors",
+    "date": "2027-01-23",
+    "time": "8:00 PM",
+    "venue": "Visulite Theatre",
+    "genre": null,
+    "price": "$21.00 advanced / $26.00 day of show",
+    "url": "https://visulite.com/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "The Warped Band",
     "date": "2027-01-23",
     "time": "8:30 PM",
@@ -2229,6 +2152,17 @@
     "genre": null,
     "price": "GA Standing $15 ADV / $20 DOS || GA Guaranteed Seating in Mezzanine $25 ADV / $30 DOS + Ticketing Fees",
     "url": "https://amossouthend.com/event/the-warped-band-the-official-tribute-to-warped-tour-2/amos-southend/charlotte-north-carolina/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "ELLIE K",
+    "date": "2027-01-23",
+    "time": "9:00 PM",
+    "venue": "Snug Harbor",
+    "genre": null,
+    "price": null,
+    "url": "http://snugrock.com",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2288,17 +2222,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Bop Theory Jazz Jam",
-    "date": "2027-01-27",
-    "time": "8:00 PM",
-    "venue": "Eighty Eights",
-    "genre": "Jazz",
-    "price": "$10 cover",
-    "url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "KINGS X",
     "date": "2027-01-27",
     "time": "7:00 PM",
@@ -2306,6 +2229,17 @@
     "genre": null,
     "price": "GA Standing $34.50 ADV / $39.50 DOS || GA Guaranteed Seating in Mezzanine $49.50 ADV // $55 DOS + Ticketing Fees",
     "url": "https://amossouthend.com/event/kings-x/amos-southend/charlotte-north-carolina/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Bop Theory Jazz Jam",
+    "date": "2027-01-27",
+    "time": "8:00 PM",
+    "venue": "Eighty Eights",
+    "genre": "Jazz",
+    "price": "$10 cover",
+    "url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2332,6 +2266,28 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "The Retrograde - Come Around Again Tour with Von Attica",
+    "date": "2027-01-29",
+    "time": "10:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "The Band Memo and Davie Circle",
+    "date": "2027-01-29",
+    "time": "7:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Andrea Bocelli",
     "date": "2027-01-29",
     "time": "8:00 PM",
@@ -2354,17 +2310,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Feeling 22",
-    "date": "2027-01-29",
-    "time": "8:30 PM",
-    "venue": "Amos' Southend",
-    "genre": null,
-    "price": "GA Standing $18 ADV / $22 DOS || GA Guaranteed Seating in Mezzanine $30 ADV / $35 DOS + Ticketing Fees",
-    "url": "https://amossouthend.com/event/feeling-22-a-full-band-tribute-to-taylor-swift-3/amos-southend/charlotte-north-carolina/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "JOLENE Reunion",
     "date": "2027-01-29",
     "time": "8:00 PM",
@@ -2372,6 +2317,17 @@
     "genre": null,
     "price": "$25.00 advanced / $30.00 day of show",
     "url": "https://visulite.com/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Feeling 22",
+    "date": "2027-01-29",
+    "time": "8:30 PM",
+    "venue": "Amos' Southend",
+    "genre": null,
+    "price": "GA Standing $18 ADV / $22 DOS || GA Guaranteed Seating in Mezzanine $30 ADV / $35 DOS + Ticketing Fees",
+    "url": "https://amossouthend.com/event/feeling-22-a-full-band-tribute-to-taylor-swift-3/amos-southend/charlotte-north-carolina/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2387,35 +2343,13 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "The Band Memo and Davie Circle",
-    "date": "2027-01-29",
-    "time": "7:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "Free",
-    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "The Retrograde - Come Around Again Tour with Von Attica",
-    "date": "2027-01-29",
-    "time": "10:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "Free",
-    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Excitable",
+    "act": "Live Music Saturday",
     "date": "2027-01-30",
-    "time": "8:30 PM",
-    "venue": "Amos' Southend",
+    "time": "6:00 PM",
+    "venue": "Lore Brewing",
     "genre": null,
-    "price": "GA Standing $15 ADV / $18 DOS || GA Guaranteed Seating in Mezzanine $25 ADV // $28 DOS + Ticketing Fees",
-    "url": "https://amossouthend.com/event/excitable-the-ultimate-tribute-to-def-leppard-4/amos-southend/charlotte-north-carolina/",
+    "price": "Free",
+    "url": null,
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2427,17 +2361,6 @@
     "genre": null,
     "price": "Free",
     "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Live Music Saturday",
-    "date": "2027-01-30",
-    "time": "6:00 PM",
-    "venue": "Lore Brewing",
-    "genre": null,
-    "price": "Free",
-    "url": null,
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2464,6 +2387,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Excitable",
+    "date": "2027-01-30",
+    "time": "8:30 PM",
+    "venue": "Amos' Southend",
+    "genre": null,
+    "price": "GA Standing $15 ADV / $18 DOS || GA Guaranteed Seating in Mezzanine $25 ADV // $28 DOS + Ticketing Fees",
+    "url": "https://amossouthend.com/event/excitable-the-ultimate-tribute-to-def-leppard-4/amos-southend/charlotte-north-carolina/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "never easy",
     "date": "2027-01-30",
     "time": "9:00 PM",
@@ -2475,17 +2409,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "An Evening with Willi Carlisle - Golden Dragon Buffet Tour (SOLD OUT)",
-    "date": "2027-01-31",
-    "time": "7:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "Free",
-    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Any Given Sunday",
     "date": "2027-01-31",
     "time": "7:00 PM",
@@ -2493,6 +2416,17 @@
     "genre": null,
     "price": null,
     "url": "http://eightyeightsclt.com/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "An Evening with Willi Carlisle - Golden Dragon Buffet Tour (SOLD OUT)",
+    "date": "2027-01-31",
+    "time": "7:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2519,17 +2453,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Bop Theory Jazz Jam",
-    "date": "2027-02-03",
-    "time": "8:00 PM",
-    "venue": "Eighty Eights",
-    "genre": "Jazz",
-    "price": "$10 cover",
-    "url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Jesse Clegg and Msaki",
     "date": "2027-02-03",
     "time": "7:30 PM",
@@ -2537,6 +2460,17 @@
     "genre": null,
     "price": "Free",
     "url": "https://www.eventbrite.com/cc/february-2027-4884070?aff=odclrlmcfto",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Bop Theory Jazz Jam",
+    "date": "2027-02-03",
+    "time": "8:00 PM",
+    "venue": "Eighty Eights",
+    "genre": "Jazz",
+    "price": "$10 cover",
+    "url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2585,6 +2519,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Lua Flora with Ramblewood",
+    "date": "2027-02-05",
+    "time": "10:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.eventbrite.com/cc/february-2027-4884070?aff=odclrlmcfto",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "BO STALOCH - The 'Too Big, Too Big' Tour",
     "date": "2027-02-05",
     "time": "8:00 PM",
@@ -2603,6 +2548,17 @@
     "genre": null,
     "price": null,
     "url": "https://www.ticketmaster.com/the-fillmore-charlotte-tickets-charlotte/venue/369588",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Neverless.am",
+    "date": "2027-02-05",
+    "time": "8:00 PM",
+    "venue": "The Milestone",
+    "genre": null,
+    "price": "$15",
+    "url": "https://themilestone.club/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2629,28 +2585,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Lua Flora with Ramblewood",
-    "date": "2027-02-05",
-    "time": "10:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "Free",
-    "url": "https://www.eventbrite.com/cc/february-2027-4884070?aff=odclrlmcfto",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Neverless.am",
-    "date": "2027-02-05",
-    "time": "8:00 PM",
-    "venue": "The Milestone",
-    "genre": null,
-    "price": "$15",
-    "url": "https://themilestone.club/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "OFFSPEC",
     "date": "2027-02-05",
     "time": "9:00 PM",
@@ -2658,17 +2592,6 @@
     "genre": null,
     "price": null,
     "url": "http://snugrock.com",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "ALEXANDRA KAY - THE ONE WOMAN SHOW",
-    "date": "2027-02-06",
-    "time": "8:00 PM",
-    "venue": "The Fillmore Charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://www.ticketmaster.com/the-fillmore-charlotte-tickets-charlotte/venue/369588",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2684,6 +2607,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Live Music Saturday",
+    "date": "2027-02-06",
+    "time": "6:00 PM",
+    "venue": "Lore Brewing",
+    "genre": null,
+    "price": "Free",
+    "url": null,
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Caskets",
     "date": "2027-02-06",
     "time": "7:30 PM",
@@ -2691,6 +2625,39 @@
     "genre": null,
     "price": null,
     "url": "https://www.ticketmaster.com/the-underground-tickets-charlotte/venue/369736",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Matt Schuster \"Acoustic Nights Tour\" with Brody Clementi (SOLD OUT)",
+    "date": "2027-02-06",
+    "time": "7:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.eventbrite.com/cc/february-2027-4884070?aff=odclrlmcfto",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "ALEXANDRA KAY - THE ONE WOMAN SHOW",
+    "date": "2027-02-06",
+    "time": "8:00 PM",
+    "venue": "The Fillmore Charlotte",
+    "genre": null,
+    "price": null,
+    "url": "https://www.ticketmaster.com/the-fillmore-charlotte-tickets-charlotte/venue/369588",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Penelope Road: Maybe In Time Tour",
+    "date": "2027-02-06",
+    "time": "8:00 PM",
+    "venue": "Neighborhood Theatre",
+    "genre": null,
+    "price": null,
+    "url": "https://www.ticketmaster.com/neighborhood-theatre-main-room-tickets-charlotte/venue/368972",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2713,39 +2680,6 @@
     "genre": null,
     "price": null,
     "url": "http://snugrock.com",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Live Music Saturday",
-    "date": "2027-02-06",
-    "time": "6:00 PM",
-    "venue": "Lore Brewing",
-    "genre": null,
-    "price": "Free",
-    "url": null,
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Matt Schuster \"Acoustic Nights Tour\" with Brody Clementi (SOLD OUT)",
-    "date": "2027-02-06",
-    "time": "7:30 PM",
-    "venue": "The Evening Muse",
-    "genre": null,
-    "price": "Free",
-    "url": "https://www.eventbrite.com/cc/february-2027-4884070?aff=odclrlmcfto",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Penelope Road: Maybe In Time Tour",
-    "date": "2027-02-06",
-    "time": "8:00 PM",
-    "venue": "Neighborhood Theatre",
-    "genre": null,
-    "price": null,
-    "url": "https://www.ticketmaster.com/neighborhood-theatre-main-room-tickets-charlotte/venue/368972",
     "description": null,
     "descriptionSourceUrl": null
   },
