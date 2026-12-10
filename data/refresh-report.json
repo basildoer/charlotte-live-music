@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-10T01:05:09.839Z",
-  "chunk": 2,
+  "startedAt": "2026-12-10T01:12:04.078Z",
+  "chunk": 4,
   "chunks": 4,
   "venuesChecked": 8,
   "perVenue": [
@@ -14,6 +14,15 @@
       "chunk": 2
     },
     {
+      "venue": "Bojangles Coliseum",
+      "status": "failed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": "HTTP 403",
+      "chunk": 4
+    },
+    {
       "venue": "Divine Barrel Brewing",
       "status": "ok",
       "found": 7,
@@ -21,6 +30,15 @@
       "updated": 1,
       "error": null,
       "chunk": 2
+    },
+    {
+      "venue": "Free Range Brewing",
+      "status": "failed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": "HTTP 404",
+      "chunk": 4
     },
     {
       "venue": "Lore Brewing",
@@ -32,6 +50,15 @@
       "chunk": 2
     },
     {
+      "venue": "Neighborhood Theatre",
+      "status": "no-url",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 4
+    },
+    {
       "venue": "Olde Mecklenburg Brewery (Ballantyne)",
       "status": "no-url",
       "found": 0,
@@ -39,6 +66,15 @@
       "updated": 0,
       "error": null,
       "chunk": 2
+    },
+    {
+      "venue": "Ovens Auditorium",
+      "status": "failed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": "HTTP 403",
+      "chunk": 4
     },
     {
       "venue": "Replay Brewing",
@@ -50,6 +86,15 @@
       "chunk": 2
     },
     {
+      "venue": "Snug Harbor",
+      "status": "ok",
+      "found": 26,
+      "added": 14,
+      "updated": 0,
+      "error": null,
+      "chunk": 4
+    },
+    {
       "venue": "Sycamore Brewing",
       "status": "no-url",
       "found": 0,
@@ -57,6 +102,15 @@
       "updated": 0,
       "error": null,
       "chunk": 2
+    },
+    {
+      "venue": "The Fillmore Charlotte",
+      "status": "no-url",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 4
     },
     {
       "venue": "The Underground",
@@ -68,6 +122,15 @@
       "chunk": 2
     },
     {
+      "venue": "Town Brewing Co.",
+      "status": "no-url",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 4
+    },
+    {
       "venue": "U.S. National Whitewater Center",
       "status": "unparsed",
       "found": 0,
@@ -75,19 +138,30 @@
       "updated": 0,
       "error": null,
       "chunk": 2
+    },
+    {
+      "venue": "Wooden Robot Brewery (Brewery, South End)",
+      "status": "unparsed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 4
     }
   ],
-  "added": 6,
+  "added": 20,
   "updated": 1,
   "enriched": 1,
-  "droppedPast": 12,
+  "droppedPast": 0,
   "errors": [],
-  "finishedAt": "2026-12-10T01:05:45.837Z",
-  "totalShows": 246,
+  "finishedAt": "2026-12-10T01:12:53.916Z",
+  "totalShows": 266,
   "enrichedByChunk": {
-    "2": 1
+    "2": 1,
+    "4": 0
   },
   "chunkRuns": {
-    "2": "2026-12-10T01:05:09.839Z"
+    "2": "2026-12-10T01:05:09.839Z",
+    "4": "2026-12-10T01:12:04.078Z"
   }
 }
