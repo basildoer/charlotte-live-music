@@ -1,93 +1,93 @@
 {
-  "startedAt": "2026-12-10T01:03:00.782Z",
-  "chunk": 2,
+  "startedAt": "2026-12-10T01:03:23.302Z",
+  "chunk": 3,
   "chunks": 4,
   "venuesChecked": 8,
   "perVenue": [
     {
-      "venue": "Amos' Southend",
+      "venue": "Birdsong Brewing",
       "status": "unparsed",
       "found": 0,
       "added": 0,
       "updated": 0,
       "error": null,
-      "chunk": 2
+      "chunk": 3
     },
     {
-      "venue": "Divine Barrel Brewing",
+      "venue": "Eighty Eights",
       "status": "ok",
-      "found": 7,
-      "added": 6,
-      "updated": 1,
-      "error": null,
-      "chunk": 2
-    },
-    {
-      "venue": "Lore Brewing",
-      "status": "no-url",
-      "found": 0,
-      "added": 0,
+      "found": 1,
+      "added": 1,
       "updated": 0,
       "error": null,
-      "chunk": 2
+      "chunk": 3
     },
     {
-      "venue": "Olde Mecklenburg Brewery (Ballantyne)",
-      "status": "no-url",
-      "found": 0,
-      "added": 0,
-      "updated": 0,
-      "error": null,
-      "chunk": 2
-    },
-    {
-      "venue": "Replay Brewing",
+      "venue": "Middle C Jazz",
       "status": "unparsed",
       "found": 0,
       "added": 0,
       "updated": 0,
       "error": null,
-      "chunk": 2
+      "chunk": 3
     },
     {
-      "venue": "Sycamore Brewing",
+      "venue": "Olde Mecklenburg Brewery (LoSo)",
       "status": "no-url",
       "found": 0,
       "added": 0,
       "updated": 0,
       "error": null,
-      "chunk": 2
+      "chunk": 3
     },
     {
-      "venue": "The Underground",
-      "status": "no-url",
-      "found": 0,
-      "added": 0,
-      "updated": 0,
-      "error": null,
-      "chunk": 2
-    },
-    {
-      "venue": "U.S. National Whitewater Center",
+      "venue": "Resident Culture Brewing",
       "status": "unparsed",
       "found": 0,
       "added": 0,
       "updated": 0,
       "error": null,
-      "chunk": 2
+      "chunk": 3
+    },
+    {
+      "venue": "The Evening Muse",
+      "status": "ok",
+      "found": 23,
+      "added": 9,
+      "updated": 11,
+      "error": null,
+      "chunk": 3
+    },
+    {
+      "venue": "Tommy's Pub",
+      "status": "no-url",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 3
+    },
+    {
+      "venue": "Visulite Theatre",
+      "status": "ok",
+      "found": 34,
+      "added": 15,
+      "updated": 0,
+      "error": null,
+      "chunk": 3
     }
   ],
-  "added": 6,
-  "updated": 1,
-  "enriched": 1,
-  "droppedPast": 12,
+  "added": 25,
+  "updated": 11,
+  "enriched": 8,
+  "droppedPast": 13,
   "errors": [],
-  "finishedAt": "2026-12-10T01:03:20.187Z",
-  "totalShows": 246,
+  "finishedAt": "2026-12-10T01:03:46.966Z",
+  "totalShows": 264,
   "enrichedByChunk": {
-    "2": 1
+    "3": 8
   },
   "chunkRuns": {
-    "2": "2026-12-10T01:03:00.782Z"
+    "3": "2026-12-10T01:03:23.302Z"
   }
 }
