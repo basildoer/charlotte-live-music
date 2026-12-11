@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-11T02:45:53.929Z",
+  "startedAt": "2026-12-11T02:46:27.364Z",
   "chunk": 3,
   "chunks": 4,
   "venuesChecked": 8,
@@ -206,7 +206,7 @@
       "venue": "Visulite Theatre",
       "status": "ok",
       "found": 36,
-      "added": 1,
+      "added": 0,
       "updated": 0,
       "error": null,
       "chunk": 3
@@ -221,12 +221,12 @@
       "chunk": 4
     }
   ],
-  "added": 15,
+  "added": 14,
   "updated": 0,
   "enriched": 0,
   "droppedPast": 8,
   "errors": [],
-  "finishedAt": "2026-12-11T02:46:13.923Z",
+  "finishedAt": "2026-12-11T02:46:46.014Z",
   "totalShows": 280,
   "enrichedByChunk": {
     "2": 0,
@@ -235,7 +235,7 @@
   },
   "chunkRuns": {
     "2": "2026-12-10T05:23:13.422Z",
-    "3": "2026-12-11T02:45:53.929Z",
+    "3": "2026-12-11T02:46:27.364Z",
     "4": "2026-12-10T19:39:35.151Z"
   }
 }
