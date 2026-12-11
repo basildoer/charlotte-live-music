@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Songporch — Live Music Tonight</title>
-<meta name="description" content="Songporch — live music tonight. Every venue and brewery in one list, pulled from the venues' own pages and updated daily.">
-<meta property="og:title" content="Songporch — Live Music Tonight">
-<meta property="og:description" content="Live music tonight — every venue and brewery in one list, updated daily.">
+<title>Songporch — Live Music Tonight in Charlotte</title>
+<meta name="description" content="Songporch — live music tonight in Charlotte. Every venue and brewery in one list, pulled from the venues' own pages and updated daily.">
+<meta property="og:title" content="Songporch — Live Music Tonight in Charlotte">
+<meta property="og:description" content="Live music tonight in Charlotte — every venue and brewery in one list, updated daily.">
 <meta property="og:url" content="https://songporch.app">
 <meta property="og:type" content="website">
 <link rel="manifest" href="manifest.webmanifest">
@@ -30,7 +30,7 @@
       <img class="brand-logo" src="/icons/icon.svg" alt="" width="56" height="56">
       <div>
       <h1>Songporch</h1>
-      <p class="tagline">Live music tonight — every venue &amp; brewery, pulled from the venues&rsquo; own pages.</p>
+      <p class="tagline">Live music tonight in Charlotte — every venue &amp; brewery, pulled from the venues&rsquo; own pages.</p>
       </div>
     </div>
     <div class="header-actions">
@@ -38,6 +38,17 @@
       <button id="refreshBtn" class="btn" type="button">Refresh</button>
     </div>
   </div>
+    <div class="city-picker">
+      <label for="citySelect">City</label>
+      <select id="citySelect" aria-label="Choose your city">
+        <option value="charlotte" selected>Charlotte</option>
+        <option value="asheville" disabled>Asheville — coming soon</option>
+        <option value="raleigh" disabled>Raleigh — coming soon</option>
+        <option value="atlanta" disabled>Atlanta — coming soon</option>
+        <option value="nashville" disabled>Nashville — coming soon</option>
+      </select>
+      <span class="city-note">More cities coming soon</span>
+    </div>
   <p id="statusLine" class="status" aria-live="polite">Loading listings&hellip;</p>
 </header>
 

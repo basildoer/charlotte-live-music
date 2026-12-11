@@ -334,3 +334,8 @@ main {
 .brand{display:flex;gap:14px;align-items:center}
 .brand-logo{border-radius:14px;flex:none}
 .btn{display:inline-flex;align-items:center;gap:6px}
+
+.city-picker{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px;font-size:.9rem}
+.city-picker select{padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:transparent;color:inherit;font:inherit}
+.city-picker option{color:#211d19}
+.city-note{opacity:.75}
