@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-11T13:22:45.161Z",
-  "chunk": 2,
+  "startedAt": "2026-12-11T18:15:25.355Z",
+  "chunk": 3,
   "chunks": 4,
   "venuesChecked": 8,
   "perVenue": [
@@ -152,7 +152,7 @@
       "venue": "The Evening Muse",
       "status": "ok",
       "found": 23,
-      "added": 7,
+      "added": 9,
       "updated": 0,
       "error": null,
       "chunk": 3
@@ -221,21 +221,21 @@
       "chunk": 4
     }
   ],
-  "added": 14,
+  "added": 16,
   "updated": 0,
-  "enriched": 0,
-  "droppedPast": 6,
+  "enriched": 2,
+  "droppedPast": 9,
   "errors": [],
-  "finishedAt": "2026-12-11T13:23:03.905Z",
-  "totalShows": 273,
+  "finishedAt": "2026-12-11T18:15:45.326Z",
+  "totalShows": 274,
   "enrichedByChunk": {
     "2": 0,
-    "3": 0,
+    "3": 2,
     "4": 0
   },
   "chunkRuns": {
     "2": "2026-12-11T13:22:45.161Z",
-    "3": "2026-12-11T02:46:27.364Z",
+    "3": "2026-12-11T18:15:25.355Z",
     "4": "2026-12-10T19:39:35.151Z"
   }
 }
