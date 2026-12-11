@@ -3003,6 +3003,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "SiriusXM & Cann Present Yacht Rock Revue: 20th Anniversary Tour",
+    "date": "2027-05-07",
+    "time": "8:00 PM",
+    "venue": "TD Amp Ballantyne",
+    "genre": null,
+    "price": "$40",
+    "url": "https://www.tixr.com/groups/ampballantyne/events/siriusxm-cann-present-yacht-rock-revue-20th-anniversary-tour-217173",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "FUN LOVIN’ CRIMINALS with Rob Eberle",
     "date": "2027-05-31",
     "time": null,
@@ -3010,6 +3021,17 @@
     "genre": null,
     "price": null,
     "url": "https://ci.ovationtix.com/36423/production/1295499?performanceId=11886258",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Jason Isbell and the 400 Unit & Drive-By Truckers",
+    "date": "2027-07-25",
+    "time": "6:30 PM",
+    "venue": "TD Amp Ballantyne",
+    "genre": null,
+    "price": "$66",
+    "url": "https://www.tixr.com/groups/ampballantyne/events/jason-isbell-and-the-400-unit-drive-by-truckers-214914",
     "description": null,
     "descriptionSourceUrl": null
   }

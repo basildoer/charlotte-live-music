@@ -275,7 +275,8 @@
       if (state.filter === "venue" && v.kind !== "venue") return false;
       if (state.filter === "favorites" && !isFavorite(v.name)) return false;
       if (q && v.name.toLowerCase().indexOf(q) === -1 &&
-          (v.address || "").toLowerCase().indexOf(q) === -1) return false;
+          (v.address || "").toLowerCase().indexOf(q) === -1 &&
+          (v.note || "").toLowerCase().indexOf(q) === -1) return false;
       return true;
     });
   }

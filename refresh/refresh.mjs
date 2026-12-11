@@ -15,11 +15,22 @@
  *     the same platform (Eventbrite /event/ links, Ticketmaster /event/
  *     links, The Events Calendar /event/ links), the script follows a
  *     bounded number of those links and extracts JSON-LD from each.
- *  3. Snug Harbor adapter: its homepage is WordPress block markup with
- *     date headers ("WEDNESDAY, DECEMBER 9") followed by the headliner and
- *     supports. DJ-only entries are skipped, matching the app's rules.
- *     Visulite Theatre adapter: its homepage lists one `.show-id` block
- *     per show (headliner, supports, date, doors/show times, prices).
+ *  3. Venue adapters where the generic extraction is not enough:
+ *     Snug Harbor's homepage is WordPress block markup with date headers
+ *     ("WEDNESDAY, DECEMBER 9") followed by the headliner and supports.
+ *     Visulite Theatre's homepage lists one `.show-id` block per show
+ *     (headliner, supports, date, doors/show times, prices).
+ *     Anne Springs Close Greenway has two location adapters: the
+ *     Comporium Amphitheater series page is read only for an explicit
+ *     named-act Rooted Rhythm lineup, and the Greenway Canteen page is
+ *     read only for its explicit month/date singer-songwriter lineup
+ *     (plus a named Fresh Air Hour lineup at the same Canteen when one
+ *     is published). Coming-soon and finished-season pages produce no
+ *     shows. Symphony Park's Summer Pops page is read only for
+ *     future, explicitly dated concerts outside its Past Concerts
+ *     section. TD Amp Ballantyne's JSON-LD timestamps are converted to
+ *     Eastern time, and movie nights / other non-music events are
+ *     excluded.
  *  4. Anything else: the venue is flagged "unparsed" in
  *     data/refresh-report.json and its existing listings are kept.
  *
@@ -40,23 +51,13 @@
  *   runs the FULL refresh in one go — Actions has no 60-second function
  *   limit, so no chunking is needed there. The --chunk / --chunks flags
  *   remain for the on-demand endpoints (Vercel /api/refresh and the
- *   Netlify function), which still cap out well under a full 33-venue run
+ *   Netlify function), which still cap out well under a full 37-venue run
  *   (Vercel Hobby: 60 seconds; Netlify free: ~30 seconds). For those, the
- *   daily refresh is split into 4 chunks of 8-9 venues. Venues are
+ *   daily refresh is split into 4 chunks of 9–10 venues. Venues are
  *   assigned round-robin over the venues.json order, which spreads the
- *   URL-bearing venues (and the heavy collection-page ones) across chunks:
- *     chunk 1 (9 venues, 8 with URLs): Amor Artis, Booth Playhouse,
- *       Knight Theater, NoDa Brewing, Petra's, Spectrum Center,
- *       The Milestone, Triple C Brewing, Wooden Robot (The Chamber)
- *     chunk 2 (8 venues, 4 with URLs): Amos' Southend, Divine Barrel,
- *       Lore, Olde Mecklenburg (Ballantyne), Replay, Sycamore,
- *       The Underground, U.S. National Whitewater Center
- *     chunk 3 (8 venues, 6 with URLs): Birdsong, Eighty Eights,
- *       Middle C Jazz, Olde Mecklenburg (LoSo), Resident Culture,
- *       The Evening Muse, Tommy's Pub, Visulite Theatre
- *     chunk 4 (8 venues, 5 with URLs): Bojangles, Free Range,
- *       Neighborhood Theatre, Ovens, Snug Harbor, The Fillmore,
- *       Town Brewing, Wooden Robot (South End)
+ *   URL-bearing venues (and the heavy collection-page ones) across chunks.
+ *   The assignment is deterministic and self-adjusts when venues are
+ *   added or removed, so the exact membership is not listed here.
  *   One on-demand run per chunk covers a slice of the venues; repeated
  *   taps rotate through the chunks (see rotatingChunk). A chunk run also
  *   enriches descriptions only for its own venues' shows (still capped
@@ -90,7 +91,7 @@ const VENUE_CONCURRENCY = 4;
 const COLLECTION_LINK_LIMIT = 40;
 const DESCRIPTION_MAX_CHARS = 400;
 
-const EXCLUDED_RE = /\b(karaoke|comedy|ballet|nutcracker|trivia|yoga|sip\s*&\s*stitch|run\s+club|market)\b/i;
+const EXCLUDED_RE = /\b(karaoke|comedy|ballet|nutcracker|trivia|yoga|sip\s*&\s*stitch|run\s+club|market|movie night|film screening|movie screening|ice skating)\b/i;
 const DJ_ONLY_RE = /\bDJ\b/;
 
 /* ------------------------------------------------------------------ */
@@ -187,6 +188,32 @@ function formatTime12(iso) {
   return `${h}:${min} ${ap}`;
 }
 
+// Convert a structured-data start timestamp to the Charlotte (Eastern)
+// calendar date and wall-clock time. Timestamps with an explicit zone
+// (Z or an offset) are instants, so they must be converted — TD Amp
+// Ballantyne publishes UTC, and slicing the string would put an 8 PM
+// Eastern show on the next UTC date at midnight. A timestamp with no
+// zone is already the venue's local wall time, so it is kept as stated.
+function easternDateTime(start) {
+  const s = String(start).trim();
+  if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return { date: s, time: null };
+  if (!/^\d{4}-\d{2}-\d{2}T/.test(s)) return null;
+  if (/(?:Z|[+-]\d{2}:?\d{2})$/i.test(s)) {
+    const instant = new Date(s);
+    if (Number.isNaN(instant.getTime())) return null;
+    return {
+      date: instant.toLocaleDateString("en-CA", { timeZone: "America/New_York" }),
+      time: instant.toLocaleTimeString("en-US", {
+        timeZone: "America/New_York",
+        hour: "numeric",
+        minute: "2-digit",
+        hour12: true,
+      }).toUpperCase(),
+    };
+  }
+  return { date: s.slice(0, 10), time: formatTime12(s) };
+}
+
 function truncateDescription(text) {
   let t = text.replace(/\s+/g, " ").trim();
   // Keep at most two sentences / DESCRIPTION_MAX_CHARS.
@@ -235,14 +262,16 @@ function extractJsonLdEvents(html, pageUrl) {
     for (const item of items) {
       if (!item || typeof item !== "object") continue;
       const type = String(item["@type"] || "");
-      if (!/Event/i.test(type)) continue;
+      if (!/Event/i.test(type) || /ScreeningEvent/i.test(type)) continue;
       const name = item.name && String(item.name).trim();
       const start = item.startDate && String(item.startDate);
-      if (!name || !start || !/^\d{4}-\d{2}-\d{2}/.test(start)) continue;
+      if (!name || !start || EXCLUDED_RE.test(name)) continue;
+      const when = easternDateTime(start);
+      if (!when) continue;
       events.push({
         act: name,
-        date: start.slice(0, 10),
-        time: formatTime12(start),
+        date: when.date,
+        time: when.time,
         url: (item.url && String(item.url)) || pageUrl,
         price: priceFromOffers(item.offers),
         description: item.description ? truncateDescription(stripTags(String(item.description))) : null,
@@ -372,6 +401,360 @@ function extractSnugEvents(html, venueName) {
   return events;
 }
 
+// Visible text lines from an HTML page, preserving block boundaries.
+// Script/style content is dropped so structured data and tracking code
+// cannot masquerade as a published lineup.
+function htmlToLines(html) {
+  return html
+    .replace(/<script[\s\S]*?<\/script>/gi, "\n")
+    .replace(/<style[\s\S]*?<\/style>/gi, "\n")
+    .replace(/<br\s*\/?>/gi, "\n")
+    .replace(/<\/(?:p|li|div|h[1-6]|tr|section|article)>/gi, "\n")
+    .split(/\n+/)
+    .map((line) => stripTags(line))
+    .filter(Boolean);
+}
+
+const MONTHS = {
+  january: 1, february: 2, march: 3, april: 4, may: 5, june: 6,
+  july: 7, august: 8, september: 9, october: 10, november: 11, december: 12,
+};
+
+function isoDate(year, monthName, day) {
+  const month = MONTHS[String(monthName).toLowerCase()];
+  if (!month) return null;
+  return `${year}-${String(month).padStart(2, "0")}-${String(parseInt(day, 10)).padStart(2, "0")}`;
+}
+
+// TD Amp Ballantyne's calendar JSON-LD names each concert and price but
+// does not carry the show's own URL. The calendar page does link each
+// concert to Tixr, the venue's official ticketing partner, so match a
+// concert to its Tixr event link by title slug. A link is used only on
+// an exact normalized-title match or a near-complete token match; the
+// calendar URL remains the fallback.
+function tdAmpTicketUrl(html, act) {
+  const urls = html.match(/https?:\/\/[^"'<>\s]*tixr\.com\/groups\/ampballantyne\/events\/[^"'<>\s]+/gi) || [];
+  const title = normalizeAct(act);
+  const titleTokens = new Set(title.split(" ").filter(Boolean));
+  let best = null;
+  let bestScore = 0;
+  for (const rawUrl of urls) {
+    const url = decodeEntities(rawUrl.replace(/\\\//g, "/")).replace(/[),.;]+$/, "");
+    const slug = url.split("/events/")[1]?.split(/[?#]/)[0].replace(/-\d+$/, "") || "";
+    const slugTitle = normalizeAct(slug.replace(/-/g, " "));
+    if (!slugTitle) continue;
+    if (slugTitle === title) return url;
+    const slugTokens = new Set(slugTitle.split(" ").filter(Boolean));
+    const overlap = [...titleTokens].filter((token) => slugTokens.has(token)).length;
+    const score = overlap / Math.min(titleTokens.size, slugTokens.size);
+    if (overlap >= 4 && score > bestScore) {
+      best = url;
+      bestScore = score;
+    }
+  }
+  return bestScore >= 0.9 ? best : null;
+}
+
+// Anne Springs Close Greenway — Rooted Rhythm Concert Series page.
+// The page announces a Thursday-evening series before it names any acts
+// ("2027 ... Lineup Coming Soon!"), so this adapter reads ONLY an
+// explicit lineup section and ONLY lines of the form
+// "May 21: Act Name" / "May 21 – Act Name (stated genre)". A coming-soon
+// page therefore yields zero shows rather than generic series listings.
+// When a named lineup is published in that established format, the
+// future dated acts are collected; past dates are not resurrected.
+function extractAnneSpringsEvents(html, pageUrl) {
+  const lines = htmlToLines(html);
+  const headingAt = lines.findIndex((line) =>
+    /lineup/i.test(line) && /rooted rhythm|concert series/i.test(line));
+  if (headingAt === -1) return [];
+
+  const heading = lines[headingAt];
+  const pageText = lines.join("\n");
+  const yearMatch =
+    heading.match(/\b(20\d{2})\b/) ||
+    pageText.match(/\b(?:May|June|July)\s+\d{1,2}\s*[-–—]\s*(?:May|June|July)\s+\d{1,2},?\s+(20\d{2})\b/i) ||
+    pageText.match(/\b(20\d{2})\s+Rooted Rhythm/i);
+  if (!yearMatch) return [];
+  const year = parseInt(yearMatch[1], 10);
+
+  let end = lines.length;
+  for (let i = headingAt + 1; i < lines.length; i++) {
+    if (/^(event info|admission|pricing|underwriting circle)$/i.test(lines[i])) {
+      end = i;
+      break;
+    }
+  }
+
+  const time = /\b6\s*[-–—]\s*9\s*pm\b/i.test(pageText) ? "6:00 PM" : null;
+  const adult = pageText.match(/\$(\d+(?:\.\d{2})?)\s+per adult/i);
+  const youth = pageText.match(/\$(\d+(?:\.\d{2})?)\s+per youth/i);
+  const priceParts = [];
+  if (adult) priceParts.push(`$${adult[1]} adult`);
+  if (youth) priceParts.push(`$${youth[1]} youth`);
+  if (/free for (?:greenway )?members/i.test(pageText)) priceParts.push("free for members");
+  const price = priceParts.length ? priceParts.join(" / ") : null;
+
+  const events = [];
+  const seen = new Set();
+  const entryRe = /^(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})(?:st|nd|rd|th)?\s*(?::|[-–—])\s+(.+)$/i;
+  for (const line of lines.slice(headingAt + 1, end)) {
+    const m = line.match(entryRe);
+    if (!m) continue;
+    let act = m[3].trim();
+    if (/^(january|february|march|april|may|june|july|august|september|october|november|december)\b/i.test(act)) continue;
+    if (/coming soon|no concert|rescheduled|to be announced|^tba\b/i.test(act)) continue;
+    let genre = null;
+    const genreMatch = act.match(/^(.*?)\s*\(([^()]*)\)\s*$/);
+    if (genreMatch && genreMatch[1].trim() && genreMatch[2].trim()) {
+      act = genreMatch[1].trim();
+      genre = genreMatch[2].trim();
+    }
+    const date = isoDate(year, m[1], m[2]);
+    if (!date || date < todayIso() || EXCLUDED_RE.test(act)) continue;
+    const key = `${date}|${normalizeAct(act)}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    events.push({
+      act, date, time,
+      url: pageUrl,
+      price,
+      description: null,
+      genre,
+    });
+  }
+  return events;
+}
+
+// Anne Springs Close Greenway — Live Music at the Greenway Canteen.
+// This is a different entrance/address from Comporium Amphitheater and
+// runs Friday/Saturday evenings from March through early November. The
+// official recurring-event page lists named acts by month as
+// "- 5/1 – Act Name", with explicit "No live music" dates. The season
+// year must be explicit in the page or its year-bearing event slug;
+// without one, no dates are inferred. Past-season entries are dropped,
+// so the finished 2026 page yields zero future shows in December 2026
+// instead of being rolled into 2027.
+function extractGreenwayCanteenEvents(html, pageUrl) {
+  const lines = htmlToLines(html);
+  const pageText = lines.join("\n");
+  if (!/live music at the greenway canteen/i.test(pageText)) return [];
+
+  const yearMatch =
+    pageText.match(/\brepeating until\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},?\s+(20\d{2})\b/i) ||
+    pageText.match(/\b(?:March|April|May|June|July|August|September|October|November)\s+\d{1,2}\s*[-–—]\s*(?:March|April|May|June|July|August|September|October|November)\s+\d{1,2},?\s+(20\d{2})\b/i) ||
+    String(pageUrl).match(/greenway-canteen-(20\d{2})\b/i);
+  if (!yearMatch) return [];
+  const year = parseInt(yearMatch[1], 10);
+
+  const timeMatch = pageText.match(/\b(\d{1,2}):(\d{2})\s*pm\s*[-–—]\s*\d{1,2}:\d{2}\s*pm\b/i);
+  const time = timeMatch ? `${parseInt(timeMatch[1], 10)}:${timeMatch[2]} PM` : "6:00 PM";
+  const entryRe = /^[-•]?\s*(\d{1,2})\/(\d{1,2})(?:\/(20\d{2}))?\s*(?::|[-–—])\s+(.+)$/;
+  const events = [];
+  const seen = new Set();
+
+  for (const line of lines) {
+    const m = line.match(entryRe);
+    if (!m) continue;
+    const month = parseInt(m[1], 10);
+    const day = parseInt(m[2], 10);
+    if (month < 1 || month > 12 || day < 1 || day > 31) continue;
+    let act = m[4].replace(/\*/g, "").trim();
+    if (/^no live music\b/i.test(act)) continue;
+    if (/coming soon|to be announced|^tba\b/i.test(act)) continue;
+    let genre = null;
+    const genreMatch = act.match(/^(.*?)\s*\(([^()]*)\)\s*$/);
+    if (genreMatch && genreMatch[1].trim() && genreMatch[2].trim()) {
+      act = genreMatch[1].trim();
+      genre = genreMatch[2].trim();
+    }
+    const entryYear = m[3] ? parseInt(m[3], 10) : year;
+    const date = `${entryYear}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+    if (date < todayIso() || EXCLUDED_RE.test(act)) continue;
+    const key = `${date}|${normalizeAct(act)}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    events.push({
+      act, date, time,
+      url: pageUrl,
+      // Entrance is free for members, but non-members pay daily
+      // admission, so this must not be labeled simply "Free".
+      price: null,
+      description: null,
+      genre,
+    });
+  }
+  return events;
+}
+
+// Fresh Air Hour is also at the Greenway Canteen (first Thursday
+// monthly, except June/July). It is included only as a secondary
+// Canteen source and only when a named-act lineup is published; the
+// generic recurring-event JSON-LD is never turned into shows. The
+// official page says non-members attend at no cost, so named Fresh
+// Air Hour acts may honestly carry price "Free".
+function extractFreshAirHourEvents(html, pageUrl) {
+  const lines = htmlToLines(html);
+  const pageText = lines.join("\n");
+  if (!/fresh air hour/i.test(pageText)) return [];
+  const headingAt = lines.findIndex((line) => /live music lineup/i.test(line));
+  if (headingAt === -1 || /lineup coming soon/i.test(lines[headingAt])) return [];
+
+  const yearMatch =
+    String(pageUrl).match(/fresh-air-hour-(20\d{2})\b/i) ||
+    pageText.match(/\b(?:January|February|March|April|May|August|September|October|November|December)\s+\d{1,2},?\s+(20\d{2})\b/i);
+  if (!yearMatch) return [];
+  const year = parseInt(yearMatch[1], 10);
+
+  const events = [];
+  const seen = new Set();
+  const numericRe = /^[-•]?\s*(\d{1,2})\/(\d{1,2})(?:\/(20\d{2}))?\s*(?::|[-–—])\s+(.+)$/;
+  const namedRe = /^[-•]?\s*(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})(?:st|nd|rd|th)?(?:,?\s+(20\d{2}))?\s*(?::|[-–—])\s+(.+)$/i;
+
+  for (const line of lines.slice(headingAt + 1)) {
+    if (/^(venue|greenway canteen at lake haigler entrance|phone)\b/i.test(line)) break;
+    let month;
+    let day;
+    let entryYear = year;
+    let act;
+    const numeric = line.match(numericRe);
+    const named = line.match(namedRe);
+    if (numeric) {
+      month = parseInt(numeric[1], 10);
+      day = parseInt(numeric[2], 10);
+      if (numeric[3]) entryYear = parseInt(numeric[3], 10);
+      act = numeric[4];
+    } else if (named) {
+      month = MONTHS[named[1].toLowerCase()];
+      day = parseInt(named[2], 10);
+      if (named[3]) entryYear = parseInt(named[3], 10);
+      act = named[4];
+    } else {
+      continue;
+    }
+    act = act.replace(/\*/g, "").trim();
+    if (!month || /^no live music\b/i.test(act)) continue;
+    if (/coming soon|to be announced|^tba\b/i.test(act)) continue;
+    let genre = null;
+    const genreMatch = act.match(/^(.*?)\s*\(([^()]*)\)\s*$/);
+    if (genreMatch && genreMatch[1].trim() && genreMatch[2].trim()) {
+      act = genreMatch[1].trim();
+      genre = genreMatch[2].trim();
+    }
+    const date = `${entryYear}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+    if (date < todayIso() || EXCLUDED_RE.test(act)) continue;
+    const key = `${date}|${normalizeAct(act)}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    events.push({
+      act, date, time: "5:30 PM",
+      url: pageUrl,
+      price: "Free",
+      description: null,
+      genre,
+    });
+  }
+  return events;
+}
+
+// Symphony Park — Charlotte Symphony Summer Pops page.
+// The page can keep listing a finished season under "Past Concerts"
+// (June 2026, with no year on each date line), and the park's renovation
+// means a future season must not be assumed. This adapter therefore:
+//   * ignores everything from the Past Concerts heading onward;
+//   * requires an explicit year (on the date line or in a Summer Pops
+//     season heading) instead of inferring one;
+//   * drops any date that is already past.
+// If a future season is published in the same title/date format, its
+// dated concerts are collected; otherwise the venue stays unparsed and
+// its existing listings are kept.
+function extractSymphonyParkEvents(html, pageUrl) {
+  const pastAt = html.search(/>\s*Past Concerts\s*</i);
+  const currentHtml = pastAt === -1 ? html : html.slice(0, pastAt);
+  const lines = htmlToLines(currentHtml);
+  const pageText = lines.join("\n");
+  const seasonYearMatch =
+    pageText.match(/\b(20\d{2})\s+Summer Pops\b/i) ||
+    pageText.match(/\bSummer Pops\s+(20\d{2})\b/i);
+  const seasonYear = seasonYearMatch ? parseInt(seasonYearMatch[1], 10) : null;
+
+  const dateRe = /^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),?\s+(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})(?:,?\s+(20\d{2}))?\s*(?:\||[-–—])\s*(\d{1,2}):(\d{2})\s*([AP]M)\b/i;
+  const events = [];
+  const seen = new Set();
+  for (let i = 0; i < lines.length; i++) {
+    const m = lines[i].match(dateRe);
+    if (!m) continue;
+    const year = m[3] ? parseInt(m[3], 10) : seasonYear;
+    if (!year) continue;
+    const date = isoDate(year, m[1], m[2]);
+    if (!date || date < todayIso()) continue;
+
+    // The concert title is the nearest preceding heading-like line.
+    let title = null;
+    for (let j = i - 1; j >= Math.max(0, i - 3); j--) {
+      const candidate = lines[j].trim();
+      if (!candidate) continue;
+      if (/^(presented by|summer pops|past concerts|upcoming concerts|concerts)$/i.test(candidate)) continue;
+      if (/fill your summer|pack a basket|join us on sundays/i.test(candidate)) continue;
+      title = candidate;
+      break;
+    }
+    if (!title || /coming soon|to be announced|^tba\b/i.test(title)) continue;
+
+    const act = /^charlotte symphony\b/i.test(title)
+      ? title
+      : `Charlotte Symphony: ${title}`;
+    if (EXCLUDED_RE.test(act)) continue;
+    const time = `${parseInt(m[4], 10)}:${m[5]} ${m[6].toUpperCase()}`;
+
+    // A short sourced description may follow the venue line. Only a
+    // substantial paragraph is used; otherwise the description stays
+    // null rather than borrowing generic series copy.
+    let description = null;
+    for (let j = i + 1; j < Math.min(lines.length, i + 5); j++) {
+      if (/symphony park|southpark mall/i.test(lines[j])) continue;
+      if (lines[j].length > 80) {
+        description = truncateDescription(lines[j]);
+        break;
+      }
+    }
+
+    const key = `${date}|${normalizeAct(act)}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    events.push({
+      act, date, time,
+      url: pageUrl,
+      price: null,
+      description,
+      genre: null,
+    });
+  }
+  return events;
+}
+
+// For the seasonal-series venues, generic JSON-LD must not create
+// series-level or past listings. Named future acts from structured data
+// may supplement the adapters, deduplicated against them.
+function namedFutureSeriesEvents(events) {
+  const today = todayIso();
+  return events.filter((event) =>
+    event.date >= today &&
+    !/^(rooted rhythm|summer concert series|summer pops|live music at the greenway canteen|fresh air hour)\b/i.test(event.act) &&
+    !/lineup coming soon/i.test(event.act));
+}
+
+function dedupeEvents(events) {
+  const seen = new Set();
+  return events.filter((event) => {
+    const title = event.act.replace(/^Charlotte Symphony:\s*/i, "");
+    const key = `${event.date}|${normalizeAct(title)}`;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
 // Best description for an act from an event page's HTML.
 function extractDescription(html, act) {
   // 1) JSON-LD description of a matching event.
@@ -451,11 +834,95 @@ function mergeShows(existing, found, venueName) {
 /* per-venue check                                                     */
 /* ------------------------------------------------------------------ */
 
+async function checkGreenwayCanteen(venue) {
+  const result = { venue: venue.name, status: "unparsed", found: 0, added: 0, updated: 0, error: null };
+  let events = [];
+  let primaryError = null;
+  let fetchedAny = false;
+
+  try {
+    const html = await fetchText(venue.events_url);
+    fetchedAny = true;
+    events = extractGreenwayCanteenEvents(html, venue.events_url);
+  } catch (err) {
+    primaryError = String(err.message || err);
+  }
+
+  // The Canteen event slug is year-bearing. When the stored season has
+  // ended and produced no future acts, check whether the next season
+  // has been published under the following year's slug. A candidate is
+  // used only if it fetches successfully and parses as the Canteen
+  // lineup; a 404 simply means that season is not published yet.
+  if (events.length === 0) {
+    const slugYearMatch = String(venue.events_url).match(/greenway-canteen-(20\d{2})\b/i);
+    if (slugYearMatch) {
+      const slugYear = parseInt(slugYearMatch[1], 10);
+      const currentYear = parseInt(todayIso().slice(0, 4), 10);
+      const candidateYears = [...new Set([slugYear + 1, currentYear, currentYear + 1])]
+        .filter((year) => year > slugYear)
+        .sort((a, b) => a - b);
+      for (const year of candidateYears) {
+        const candidateUrl = venue.events_url.replace(
+          /greenway-canteen-20\d{2}/i,
+          `greenway-canteen-${year}`,
+        );
+        try {
+          const html = await fetchText(candidateUrl);
+          fetchedAny = true;
+          const candidateEvents = extractGreenwayCanteenEvents(html, candidateUrl);
+          if (candidateEvents.length) {
+            events = candidateEvents;
+            break;
+          }
+        } catch {
+          // Next season not published yet, or temporarily unreachable.
+        }
+      }
+    }
+  }
+
+  // Fresh Air Hour shares the Canteen location. Check its official
+  // recurring-event page as a secondary source, but collect only a
+  // named-act lineup. Failure here does not erase Canteen results.
+  const today = todayIso();
+  const currentYear = parseInt(today.slice(0, 4), 10);
+  const currentMonth = parseInt(today.slice(5, 7), 10);
+  const freshAirYears = currentMonth >= 11
+    ? [currentYear + 1, currentYear]
+    : [currentYear, currentYear + 1];
+  for (const year of freshAirYears) {
+    const freshAirUrl = `https://www.ascgreenway.org/event/fresh-air-hour-${year}/all/`;
+    try {
+      const html = await fetchText(freshAirUrl);
+      fetchedAny = true;
+      const freshAirEvents = extractFreshAirHourEvents(html, freshAirUrl);
+      if (freshAirEvents.length) {
+        events = dedupeEvents([...events, ...freshAirEvents]);
+        break;
+      }
+    } catch {
+      // That year's Fresh Air Hour page is not published/reachable.
+    }
+  }
+
+  if (events.length) {
+    result.status = "ok";
+    result.found = events.length;
+  } else if (!fetchedAny && primaryError) {
+    result.status = "failed";
+    result.error = primaryError;
+  }
+  return { result, events };
+}
+
 async function checkVenue(venue) {
   const result = { venue: venue.name, status: "unparsed", found: 0, added: 0, updated: 0, error: null };
   if (!venue.events_url) {
     result.status = "no-url";
     return { result, events: [] };
+  }
+  if (/greenway canteen/i.test(venue.name)) {
+    return checkGreenwayCanteen(venue);
   }
   let html;
   try {
@@ -468,6 +935,13 @@ async function checkVenue(venue) {
 
   let events = extractJsonLdEvents(html, venue.events_url);
 
+  if (venue.name === "TD Amp Ballantyne") {
+    events = events.map((event) => ({
+      ...event,
+      url: tdAmpTicketUrl(html, event.act) || event.url,
+    }));
+  }
+
   // Snug Harbor's homepage uses block markup instead of JSON-LD.
   if (venue.name === "Snug Harbor") {
     events = events.concat(extractSnugEvents(html, venue.name));
@@ -478,8 +952,28 @@ async function checkVenue(venue) {
     events = events.concat(extractVisuliteEvents(html, venue.events_url));
   }
 
-  // Collection page: follow links to individual event pages.
-  if (events.length === 0) {
+  // Seasonal series pages need their guards: generic structured data
+  // must not turn a coming-soon series or a finished season into dated
+  // shows. Named future acts may supplement each adapter.
+  if (/^Anne Springs Close Greenway(?: \((?:Summer Concert Series|Comporium Amphitheater)\))?$/.test(venue.name)) {
+    events = dedupeEvents([
+      ...extractAnneSpringsEvents(html, venue.events_url),
+      ...namedFutureSeriesEvents(events),
+    ]);
+  }
+  if (venue.name === "Symphony Park") {
+    events = dedupeEvents([
+      ...extractSymphonyParkEvents(html, venue.events_url),
+      ...namedFutureSeriesEvents(events),
+    ]);
+  }
+
+  // Collection page: follow links to individual event pages. The
+  // seasonal-series venues are excluded here so a generic series event
+  // page cannot bypass their adapters' guards.
+  const seasonalSeriesVenue =
+    /^Anne Springs Close Greenway\b/.test(venue.name) || venue.name === "Symphony Park";
+  if (events.length === 0 && !seasonalSeriesVenue) {
     const links = extractEventLinks(html, venue.events_url);
     if (links.length) {
       const pages = await Promise.allSettled(links.map((u) => fetchText(u)));
@@ -625,15 +1119,18 @@ export async function runRefresh(opts = {}) {
 }
 
 // Combine one chunk's report with the previous combined report: keep the
-// latest per-venue entry of every chunk, replace this chunk's entries,
-// and sum added/updated/enriched across chunks. Each per-venue entry is
-// tagged with its chunk, and chunkRuns records when each chunk last ran,
-// so a stale chunk is visible in the file.
+// latest entry for every venue, replace the entries this run checked,
+// and sum added/updated/enriched across chunks. Replacing by venue (not
+// only by chunk) keeps the report correct when adding a venue shifts
+// round-robin chunk assignments. Each per-venue entry is tagged with
+// its chunk, and chunkRuns records when each chunk last ran, so a stale
+// chunk is visible in the file.
 function mergeChunkReport(previous, report) {
   const prev = previous && Array.isArray(previous.perVenue)
     ? previous
     : { perVenue: [], enrichedByChunk: {}, chunkRuns: {} };
-  const perVenue = prev.perVenue.filter((e) => e.chunk !== report.chunk);
+  const currentVenues = new Set(report.perVenue.map((e) => e.venue));
+  const perVenue = prev.perVenue.filter((e) => !currentVenues.has(e.venue));
   for (const e of report.perVenue) perVenue.push({ ...e, chunk: report.chunk });
   perVenue.sort((a, b) => a.venue.localeCompare(b.venue));
   const enrichedByChunk = { ...(prev.enrichedByChunk || {}), [report.chunk]: report.enriched };
@@ -654,7 +1151,13 @@ function mergeChunkReport(previous, report) {
 /* ------------------------------------------------------------------ */
 
 // Pure helpers are exported for testing and for the platform wrappers.
-export { extractJsonLdEvents, extractVisuliteEvents, extractSnugEvents, extractDescription, mergeShows, selectChunk, rotatingChunk };
+export {
+  extractJsonLdEvents, extractVisuliteEvents, extractSnugEvents,
+  extractAnneSpringsEvents, extractGreenwayCanteenEvents,
+  extractFreshAirHourEvents, extractSymphonyParkEvents, easternDateTime,
+  tdAmpTicketUrl,
+  extractDescription, mergeShows, selectChunk, rotatingChunk,
+};
 
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url));
 if (isMain) {

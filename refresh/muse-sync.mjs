@@ -3,7 +3,7 @@
  * Charlotte Live Music — Muse Sync (hosting package).
  *
  * Merges the Muse app's authoritative listing data into the hosted data
- * files. The Muse app's daily refresh covers all 33 venues — including
+ * files. The Muse app's daily refresh covers all 37 venues — including
  * the ones the GitHub Actions refresh cannot read (Middle C Jazz, whose
  * events page is a ticket FAQ with no calendar, and the 10 venues with no
  * usable events URL) — and it is the only refresh that can remove a

@@ -227,7 +227,7 @@
   "droppedPast": 9,
   "errors": [],
   "finishedAt": "2026-12-11T18:17:34.699Z",
-  "totalShows": 274,
+  "totalShows": 276,
   "enrichedByChunk": {
     "2": 0,
     "3": 1,
@@ -237,5 +237,44 @@
     "2": "2026-12-11T13:22:45.161Z",
     "3": "2026-12-11T18:17:15.965Z",
     "4": "2026-12-10T19:39:35.151Z"
+  },
+  "manualVenueAdditions": {
+    "addedAt": "2026-12-11T20:09:35.903Z",
+    "venues": [
+      "Anne Springs Close Greenway (Summer Concert Series)",
+      "Anne Springs Close Greenway (Greenway Canteen)",
+      "Symphony Park",
+      "TD Amp Ballantyne"
+    ],
+    "showsAdded": 2,
+    "targetedChecks": [
+      {
+        "venue": "TD Amp Ballantyne",
+        "status": "ok",
+        "found": 2,
+        "added": 2
+      },
+      {
+        "venue": "Anne Springs Close Greenway (Summer Concert Series)",
+        "status": "unparsed",
+        "found": 0,
+        "added": 0
+      },
+      {
+        "venue": "Anne Springs Close Greenway (Greenway Canteen)",
+        "status": "unparsed",
+        "found": 0,
+        "added": 0,
+        "note": "Official page still lists finished 2026 season; no verified 2027 Canteen lineup yet. Fresh Air Hour lineup also coming soon."
+      },
+      {
+        "venue": "Symphony Park",
+        "status": "failed",
+        "found": 0,
+        "added": 0,
+        "error": "HTTP 403"
+      }
+    ],
+    "note": "Manual venue addition/correction based on the Dec 11, 2026 repo data; prior Dec 11 zip superseded before upload. lastRefreshedAt remains the last repo refresh, not a full refresh run."
   }
 }

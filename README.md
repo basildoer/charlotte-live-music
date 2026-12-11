@@ -14,12 +14,15 @@ A static site plus a scheduled listing refresh:
   instantly from the bundled listings, checks freshness in the background,
   and swaps fresh listings in when they arrive.
 - **The data** (`data/shows.json`, `data/venues.json`, `data/meta.json`) is
-  the live listing set pulled from the Muse app on Dec 9, 2026: **252 shows
-  across 33 venues/breweries, Dec 9, 2026 – Feb 7, 2027**, last refreshed
-  2026-12-09T13:08:33Z. The local seed files in the parent folder
-  (`shows.json` / `venues.json`, 246 shows, Dec 8 – Feb 6) are stale; the
-  differences are mostly the app's title normalization plus one day's
-  rollover (Dec 8 shows dropped, a Feb 7 show added).
+  based on the public repo's Dec 11, 2026 refresh, with TD Amp Ballantyne,
+  Anne Springs Close Greenway (Summer Concert Series and Greenway
+  Canteen as separate locations) and Symphony Park added/corrected the
+  same day: **276 shows across 37 venues/breweries,
+  Dec 11, 2026 – Jul 25, 2027**.
+  The last repo refresh in `meta.json` is 2026-12-11T18:17:34.699Z; the
+  venue addition itself was targeted, not a full refresh. The local seed
+  files in the parent folder (`shows.json` / `venues.json`, 246 shows,
+  Dec 8 – Feb 6) are stale.
 - **The refresh** runs two ways that cover each other's gaps (see
   "Refresh architecture" below): a GitHub Actions workflow
   (`.github/workflows/refresh.yml`) runs `refresh/refresh.mjs` daily and
@@ -33,9 +36,8 @@ A static site plus a scheduled listing refresh:
 - Views: **Tonight / Tomorrow / This weekend / All dates**, plus a **Venues**
   directory. Search filters acts and venues; filter chips: All / Breweries /
   Venues / Free only.
-- **Free only** means the listing says "free", or the venue is The Evening
-  Muse (which publishes every show free — see its venue note). A missing
-  price is *not* treated as free.
+- **Free only** trusts the listing price: a show counts as free only when
+  its price says so. A missing price is *not* treated as free.
 - Tap an act name for a detail card: date/time, venue + address, genre and
   price when the venue states them, ticket/details link, and a short
   description with its source link when one is on file. When no reliable
@@ -48,11 +50,10 @@ A static site plus a scheduled listing refresh:
   refresh is the backstop, and the Refresh button triggers an on-demand
   check. On plain static hosting with no functions, the button re-reads the
   data files and reports freshness instead.
-- Descriptions on file now: **5 of 252 shows** (Bria Skonberg ×2, Nathan
-  Angelo, Bop Theory Jazz Jam, The Great Outdoors and Redbud). Each was
-  taken from the venue's own event page or its published listing page and
-  stored with the source URL. The rest are filled in over time by the
-  refresh script's enrichment step — never invented.
+- Descriptions on file in the Dec 11, 2026 data: **29 of 276 shows**.
+  Each was taken from a venue or act source and stored with its source
+  URL. The rest are filled in over time by the refresh script's
+  enrichment step — never invented.
 
 ## Preview locally
 
@@ -149,15 +150,15 @@ Two refreshes cover each other's gaps. Neither is the whole story alone.
 
 **GitHub Actions — the workhorse.** `.github/workflows/refresh.yml`
 runs `refresh/refresh.mjs` once a day (12:00 UTC ≈ 7 AM ET) and commits
-the updated data files; the host redeploys on push. It covers the 23
-venues the script can parse. Because Actions has no 60-second function
+the updated data files; the host redeploys on push. It checks the 27
+venues with an events URL on file. Because Actions has no 60-second function
 limit, the run is a full one — no chunking, no Pro plan. It uses the
 workflow's built-in `GITHUB_TOKEN`, so no secret has to be configured
 for it.
 
 **Muse Sync — the gap-filler.** `refresh/muse-sync.mjs` merges the Muse
 app's authoritative data into the same files. The Muse app's refresh
-covers all 33 venues and is the only one that can read Middle C Jazz
+covers all 37 venues and is the only one that can read Middle C Jazz
 (FAQ page, no calendar) and the 10 venues with no usable events URL,
 remove a cancelled show, or enrich a description from a source the
 script cannot parse. Run it after the Muse app's daily refresh; see
@@ -268,11 +269,22 @@ not the agent the Muse app uses. It extracts listings from:
 4. **Visulite Theatre adapter** — its homepage (`https://visulite.com/`,
    URL and layout verified Dec 9, 2026) lists one `.show-id` block per
    show with headliner, supports, date, doors/show times and prices.
-5. **Everything else → "unparsed".** The venue is flagged in
+5. **Seasonal-series adapters** — Anne Springs Close Greenway's two
+   locations are read separately: Comporium Amphitheater only for an
+   explicit named-act Rooted Rhythm lineup, and Greenway Canteen only
+   for its explicit Friday/Saturday month/date lineup (plus a named
+   Fresh Air Hour lineup at the same Canteen when published). Coming-
+   soon and finished-season pages yield no shows, and explicit "No live
+   music" dates are excluded. Symphony Park is read only for future,
+   explicitly dated Summer Pops concerts outside its Past Concerts
+   section, so a finished season is never resurrected. TD Amp
+   Ballantyne's UTC JSON-LD timestamps are converted to Eastern time,
+   and movie nights / other non-music events are excluded.
+6. **Everything else → "unparsed".** The venue is flagged in
    `data/refresh-report.json` and its existing listings are kept untouched.
    That includes Middle C Jazz (FAQ page, no calendar), Squarespace sites
    (The Milestone), SpotOn/SpotApps sites (Birdsong Brewing), and venues
-   with no events URL on file (10 of 33 — Petra's and Visulite now have
+   with no events URL on file (10 of 37 — Petra's and Visulite now have
    verified URLs). Those venues need either a dedicated adapter or the
    agent-driven check the Muse app performs. The report makes the gap
    visible every run.
@@ -289,6 +301,16 @@ Other honest limits:
 - **Free Range Brewing's events page returned HTTP 404** when checked
   Dec 9, 2026 (`https://freerangebrewing.com/events`). Its listings are
   kept as-is; check whether the URL moved before relying on it.
+- **Anne Springs Close Greenway / Symphony Park:** Anne Springs'
+  Comporium page checked Dec 11, 2026 says the 2027 Rooted Rhythm
+  lineup is coming soon, and its Greenway Canteen page still lists the
+  finished 2026 Friday/Saturday season with no verified 2027 lineup
+  yet, so both locations correctly yield no dated shows yet. Fresh Air
+  Hour at the Canteen is likewise lineup-coming-soon. Symphony Park's
+  official Summer Pops page returned HTTP 403 to the refresh script the
+  same day and otherwise lists only past June 2026 concerts; the venue
+  stays in the directory with no shows until future dated concerts are
+  published and reachable.
 - **Anti-bot protection** (Ticketmaster, some Eventbrite pages) can block
   server-side fetches with a 403 or a challenge page. The script treats
   that as a failed check, keeps the old listings, and flags it. The Muse

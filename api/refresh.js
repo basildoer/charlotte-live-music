@@ -6,7 +6,7 @@
  * as a GitHub Actions workflow (see .github/workflows/refresh.yml), which
  * has no function time limit and covers every venue in one run. This
  * endpoint only tops up listings when a visitor asks for them, so each
- * invocation refreshes ONE chunk (8-9 venues) to fit Vercel's Hobby
+ * invocation refreshes ONE chunk (9–10 venues) to fit Vercel's Hobby
  * 60-second function limit.
  *
  * Chunk selection: ?chunk=1..4, the REFRESH_CHUNK env var, or — for

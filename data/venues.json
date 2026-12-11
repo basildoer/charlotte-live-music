@@ -16,6 +16,22 @@
     "showCount": 15
   },
   {
+    "name": "Anne Springs Close Greenway (Summer Concert Series)",
+    "address": "Comporium Amphitheater, Dairy Barn Entrance, 291 Dairy Barn Lane, Fort Mill, SC 29715",
+    "kind": "venue",
+    "events_url": "https://www.ascgreenway.org/events/signature-events/summer-concert-series/",
+    "note": "Rooted Rhythm Concert Series at Comporium Amphitheater runs Thursday evenings May 20–July 8, 2027, 6–9 PM. Official page checked Dec 11, 2026 says the 2027 lineup is coming soon, so no dated shows are listed yet. Admission $17 adult, $8 youth, free for Greenway members; refresh checks the official series page for named acts. Anne Springs also has Friday/Saturday live music at the Greenway Canteen, listed separately because it is a different entrance and address.",
+    "showCount": 0
+  },
+  {
+    "name": "Anne Springs Close Greenway (Greenway Canteen)",
+    "address": "Greenway Canteen at Lake Haigler Entrance, 2570 Lake Haigler Drive, Fort Mill, SC 29715",
+    "kind": "venue",
+    "events_url": "https://www.ascgreenway.org/event/live-music-at-the-greenway-canteen-2026/all/",
+    "note": "Live Music at the Greenway Canteen brings local singers/songwriters Friday and Saturday evenings 6–9 PM from March through early November. Official page checked Dec 11, 2026 lists the finished 2026 season (Mar 13–Nov 7) and no verified 2027 lineup yet, so no dated shows are listed; refresh checks the official Canteen page and the following season page when published. Entrance is free for members; non-members pay daily admission. Fresh Air Hour at the same Canteen also has live music on the first Thursday monthly except June/July, 5:30–8 PM, with its lineup coming soon.",
+    "showCount": 0
+  },
+  {
     "name": "Birdsong Brewing",
     "address": "1016 N Davidson St, Charlotte, NC 28206",
     "kind": "brewery",
@@ -174,6 +190,22 @@
     "events_url": null,
     "note": "Wanderlog lists Sycamore Brewing as permanently closed; no live-music listings found for the window.",
     "showCount": 0
+  },
+  {
+    "name": "Symphony Park",
+    "address": "4400 Sharon Rd, Charlotte, NC 28211 (SouthPark Mall)",
+    "kind": "venue",
+    "events_url": "https://www.charlottesymphony.org/summer-pops/",
+    "note": "Charlotte Symphony Summer Pops home at TowneBank Symphony Park, SouthPark Mall. Official page checked Dec 11, 2026 lists only past June 2026 concerts and no upcoming dates; park renovation is planned/underway, so no Summer 2027 series is assumed. Refresh checks the official Summer Pops page and will add future dated concerts if published.",
+    "showCount": 0
+  },
+  {
+    "name": "TD Amp Ballantyne",
+    "address": "11115 Upper Avenue, Charlotte, NC 28277",
+    "kind": "venue",
+    "events_url": "https://tdampballantyne.com/calendar",
+    "note": "Outdoor amphitheater at The Bowl at Ballantyne. Official calendar checked Dec 11, 2026; listed concerts are imported with Eastern dates/times, and non-music events such as movie nights are excluded.",
+    "showCount": 2
   },
   {
     "name": "The Evening Muse",
