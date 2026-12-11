@@ -13,7 +13,7 @@
     "kind": "venue",
     "events_url": "http://amossouthend.com/",
     "note": "Own site read Dec 9 with full Dec-Jan listings. Landslide, Witchpit, The Warped Band, KINGS X, Feeling 22 and Excitable are listed on the site without dates, so they are not included; Feb 5 Dead Letter Office date is from Bandsintown. Dec 30 Whiskey Glasses Nashville (Bandsintown only) omitted because the venue's own December list does not include it.",
-    "showCount": 16
+    "showCount": 15
   },
   {
     "name": "Birdsong Brewing",
@@ -53,7 +53,7 @@
     "kind": "venue",
     "events_url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
     "note": "No own events page found; listings via venue Instagram/Facebook and Eventbrite. Standing weekly pattern: Wed Bop Theory Jazz Jam 8-11 PM ($10), Thu Dueling Pianos 8-11 PM, Sun Any Given Sunday 7-10 PM, Fri/Sat sets 7 & 9:30 PM with acts announced week by week (no Fri/Sat acts known in window). Dec 24 Dueling Pianos replaced by Jazz & Cocktails per venue listing; Dec 22 has both Velvet Verses and Winter Jazz Wonderland listed.",
-    "showCount": 28
+    "showCount": 27
   },
   {
     "name": "Free Range Brewing",
@@ -69,7 +69,7 @@
     "kind": "venue",
     "events_url": "https://www.blumenthalarts.org/offers/",
     "note": "Blumenthal Arts venue; events taken from blumenthalarts.org listings. Multi-performance runs (Cirque de Noel Dec 11-13, Holiday Pops Dec 18-20, Heart of The Blues Jan 22-23) have no per-show times published, so time is null except the Dec 19 11 AM family show and Jan 23 11 AM Blues on Parade. The Hip Hop Nutcracker (dance), Nutcracker ballet and comedy shows excluded.",
-    "showCount": 13
+    "showCount": 12
   },
   {
     "name": "Lore Brewing",
@@ -85,7 +85,7 @@
     "kind": "venue",
     "events_url": "https://middlecjazz.com/events/",
     "note": "Venue events page is a ticket FAQ with no dated calendar (calendar link did not resolve), so dates/times are from AXS/Bandsintown/Gametime listings corroborated across sources; venue homepage confirms the Bria Skonberg, Kim & Kayla Waters and Mindi Abair bookings. No venue-listed prices found, so prices are null. Dec 31 NYE act is Voltage Brothers per Uptown Charlotte guide.",
-    "showCount": 27
+    "showCount": 26
   },
   {
     "name": "Neighborhood Theatre",
@@ -93,7 +93,7 @@
     "kind": "venue",
     "events_url": null,
     "note": "Own homepage read Dec 8-9; exact events URL not retained in this session. Dec 13 Denny Love is from Ticketmaster/aggregators (not on venue homepage). Emo Night Karaoke Jan 23 excluded (karaoke, not live music).",
-    "showCount": 14
+    "showCount": 13
   },
   {
     "name": "NoDa Brewing Company",
@@ -133,7 +133,7 @@
     "kind": "venue",
     "events_url": "https://petrasbar.com/",
     "note": "Own events page read Dec 8-9 (December calendar plus Jan 1-2); exact events URL not retained. Karaoke nights, Tiny Dances, burlesque/dance parties and the Hazy Sunday DJ day party excluded. Page only lists through Jan 2, 2027. Events URL verified Dec 9, 2026: the homepage serves The Events Calendar listings with JSON-LD.",
-    "showCount": 14
+    "showCount": 13
   },
   {
     "name": "Replay Brewing",
@@ -181,7 +181,7 @@
     "kind": "venue",
     "events_url": "https://www.eventbrite.com/cc/december-2026-4856679?aff=odclrlmcfto",
     "note": "Venue homepage links to Eventbrite month collections (Dec 2026, Jan 2027, Feb 2027); collections mix free and ticketed shows. Dec 8 James Bruner show was CANCELED and excluded; Dec 20 aMUSEd comedy and Dec 25 HAPPY HOLIDAYS (no act) excluded.",
-    "showCount": 40
+    "showCount": 39
   },
   {
     "name": "The Fillmore Charlotte",
