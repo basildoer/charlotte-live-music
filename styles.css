@@ -31,10 +31,12 @@ body {
   max-width: 880px;
   margin: 0 auto;
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
-  align-items: flex-start;
-  gap: 12px;
+  align-items: center;
+  gap: 8px 12px;
 }
+.header-inner .tagline { flex-basis: 100%; }
 
 .site-header h1 {
   margin: 0;
@@ -335,7 +337,7 @@ main {
 .brand-logo{border-radius:14px;flex:none}
 .btn{display:inline-flex;align-items:center;gap:6px}
 
-.city-picker{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px;font-size:.9rem}
+.city-picker{max-width:880px;margin-left:auto;margin-right:auto;display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px;font-size:.9rem}
 .city-picker select{padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:transparent;color:inherit;font:inherit}
 .city-picker option{color:#211d19}
 .city-note{opacity:.75}
