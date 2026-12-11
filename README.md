@@ -1,4 +1,4 @@
-# Charlotte Live Music — public-hosting package
+# Songporch — public-hosting package (live music tonight in Charlotte)
 
 **Prep only.** Nothing here is deployed, no accounts were created, no domain
 was bought, and no money was spent. This is the deployable form of the

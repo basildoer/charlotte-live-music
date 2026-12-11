@@ -1,4 +1,4 @@
-/* Charlotte Live Music — static build.
+/* Songporch — static build (live music tonight in Charlotte).
  *
  * Behavior mirrors the live app:
  * - Opens instantly from cached/bundled listings.
@@ -21,7 +21,7 @@
   var FAV_KEY = "clm-favorite-venues-v1";
   var POLL_MS = 15000;
   var POLL_MAX = 20;
-  var SHARE_URL = "https://charlotte-live-music.vercel.app";
+  var SHARE_URL = "https://songporch.app";
 
   // Favorite venues persist on the device, no account needed.
   function loadFavorites() {
@@ -393,14 +393,14 @@
       : state.view === "tomorrow" ? "tomorrow"
       : state.view === "tonight" ? "tonight" : "coming up";
     return {
-      title: "Charlotte Live Music",
-      text: "Live music in Charlotte " + when + " — every venue and brewery in one list:"
+      title: "Songporch — Live Music Tonight in Charlotte",
+      text: "Songporch: live music in Charlotte " + when + " — every venue and brewery in one list:"
     };
   }
 
   function showShareContent(show) {
     return {
-      title: show.act + " — Charlotte Live Music",
+      title: show.act + " — Songporch",
       text: show.act + " at " + show.venue + ", " + fmtDateLong(show.date) +
         (show.time ? " at " + show.time : "") + ". Details:"
     };
