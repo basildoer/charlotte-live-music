@@ -330,3 +330,7 @@ main {
   margin-right: 14px;
 }
 .modal .detail-links .share-btn:hover { background: var(--accent-soft); }
+
+.brand{display:flex;gap:14px;align-items:center}
+.brand-logo{border-radius:14px;flex:none}
+.btn{display:inline-flex;align-items:center;gap:6px}

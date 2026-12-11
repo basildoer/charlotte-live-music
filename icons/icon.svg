@@ -1,7 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="96" fill="#211d19"/>
-  <g fill="#f5efe6">
-    <path d="M320 96v229.3a96 96 0 1 1-48-82.7V160l-96 24v170.7a96 96 0 1 1-48-82.7V152l192-48z"/>
+  <rect width="512" height="512" rx="96" fill="#1b2a6b"/>
+  <path d="M76 210 L256 92 L436 210 Z" fill="#f7e3b0"/>
+  <rect x="116" y="210" width="30" height="190" fill="#f7e3b0"/>
+  <rect x="366" y="210" width="30" height="190" fill="#f7e3b0"/>
+  <rect x="96" y="400" width="320" height="30" fill="#f7e3b0"/>
+  <line x1="256" y1="210" x2="256" y2="238" stroke="#f0a832" stroke-width="6"/>
+  <path d="M238 238 h36 l6 14 v34 h-48 v-34 Z" fill="#f0a832"/>
+  <rect x="250" y="256" width="12" height="24" rx="6" fill="#1b2a6b"/>
+  <g fill="#f0a832">
+    <ellipse cx="205" cy="368" rx="52" ry="40"/>
+    <ellipse cx="248" cy="360" rx="36" ry="32"/>
+    <rect x="272" y="352" width="82" height="14" rx="7" transform="rotate(4 272 352)"/>
+    <rect x="348" y="350" width="30" height="20" rx="6" transform="rotate(4 348 350)"/>
   </g>
-  <text x="256" y="452" font-family="Georgia, serif" font-size="44" fill="#f5efe6" text-anchor="middle">CLT LIVE</text>
+  <circle cx="238" cy="364" r="13" fill="#1b2a6b"/>
 </svg>

@@ -1,1 +1,24 @@
-{"background_color": "#211d19", "description": "Songporch \u2014 live music tonight in Charlotte. Every venue and brewery in one list, pulled from the venues' own pages and updated daily.", "display": "standalone", "icons": [{"purpose": "any", "sizes": "any", "src": "/icons/icon.svg", "type": "image/svg+xml"}], "name": "Songporch \u2014 Live Music Tonight in Charlotte", "scope": "/", "short_name": "Songporch", "start_url": "/", "theme_color": "#211d19"}
+{
+  "background_color": "#211d19",
+  "description": "Songporch \u2014 live music tonight in Charlotte. Every venue and brewery in one list, pulled from the venues' own pages and updated daily.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "/icons/icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "any",
+      "src": "/icons/icon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "name": "Songporch \u2014 Live Music Tonight in Charlotte",
+  "scope": "/",
+  "short_name": "Songporch",
+  "start_url": "/",
+  "theme_color": "#211d19"
+}

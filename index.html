@@ -10,6 +10,8 @@
 <meta property="og:url" content="https://songporch.app">
 <meta property="og:type" content="website">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="/icons/icon.svg">
+<link rel="apple-touch-icon" href="/icons/icon.svg">
 <link rel="stylesheet" href="styles.css">
 <script>
   /* Deploy-time config. Set refreshEndpoint to null on plain static hosting
@@ -24,12 +26,15 @@
 <body>
 <header class="site-header">
   <div class="header-inner">
-    <div>
+    <div class="brand">
+      <img class="brand-logo" src="/icons/icon.svg" alt="" width="56" height="56">
+      <div>
       <h1>Songporch</h1>
       <p class="tagline">Live music tonight in Charlotte — every venue &amp; brewery, pulled from the venues&rsquo; own pages.</p>
+      </div>
     </div>
     <div class="header-actions">
-      <button id="shareBtn" class="btn" type="button">Share</button>
+      <button id="shareBtn" class="btn" type="button"><svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13"/><path d="m7 8 5-5 5 5"/><path d="M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg> Share</button>
       <button id="refreshBtn" class="btn" type="button">Refresh</button>
     </div>
   </div>
