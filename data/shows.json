@@ -319,6 +319,17 @@
     "descriptionSourceUrl": "https://www.eventbrite.com/e/susto-solo-show-reserved-seats-sro-second-show-added-tickets-2003861150644"
   },
   {
+    "act": "SUSTO Solo Show (Reserved Seats & SRO) - Show #2 - SOLD OUT",
+    "date": "2026-12-12",
+    "time": "9:30 PM",
+    "venue": "The Evening Muse",
+    "genre": null,
+    "price": null,
+    "url": "https://www.eventbrite.com/e/susto-solo-show-reserved-seats-sro-show-2-sold-out-tickets-2003861150644",
+    "description": "SUSTO Solo Show (Reserved Seats & SRO)",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/susto-solo-show-reserved-seats-sro-show-2-sold-out-tickets-2003861150644"
+  },
+  {
     "act": "Charlotte Symphony: Cirque de Noel",
     "date": "2026-12-13",
     "time": null,
@@ -1085,8 +1096,8 @@
     "genre": null,
     "price": "$20.00 advanced / $25.00 day of show",
     "url": "https://visulite.com/",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "with FACULTY LOUNGE (formerly Pdaddies) Thursday, December 17, 2026 at Visulite Theatre Doors open at 07:00 PM / Show starts at 08:00 PM",
+    "descriptionSourceUrl": "https://visulite.com/"
   },
   {
     "act": "Bop Theory Jazz Jam",
@@ -1096,8 +1107,8 @@
     "genre": "Jazz",
     "price": "$10 cover",
     "url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "Get ready to groove and jam with some smooth jazz vibes at our Bop Theory Jazz Jam event!",
+    "descriptionSourceUrl": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse"
   },
   {
     "act": "THE HOLDOUTS & MOOSE KICK",
