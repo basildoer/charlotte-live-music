@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-11T13:21:22.247Z",
+  "startedAt": "2026-12-11T13:22:45.161Z",
   "chunk": 2,
   "chunks": 4,
   "venuesChecked": 8,
@@ -224,9 +224,9 @@
   "added": 14,
   "updated": 0,
   "enriched": 0,
-  "droppedPast": 13,
+  "droppedPast": 6,
   "errors": [],
-  "finishedAt": "2026-12-11T13:21:52.580Z",
+  "finishedAt": "2026-12-11T13:23:03.905Z",
   "totalShows": 273,
   "enrichedByChunk": {
     "2": 0,
@@ -234,7 +234,7 @@
     "4": 0
   },
   "chunkRuns": {
-    "2": "2026-12-11T13:21:22.247Z",
+    "2": "2026-12-11T13:22:45.161Z",
     "3": "2026-12-11T02:46:27.364Z",
     "4": "2026-12-10T19:39:35.151Z"
   }
