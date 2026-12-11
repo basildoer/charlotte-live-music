@@ -1,4 +1,4 @@
-/* Songporch — static build (live music tonight in Charlotte).
+/* Songporch — static build (live music tonight).
  *
  * Behavior mirrors the live app:
  * - Opens instantly from cached/bundled listings.
@@ -393,8 +393,8 @@
       : state.view === "tomorrow" ? "tomorrow"
       : state.view === "tonight" ? "tonight" : "coming up";
     return {
-      title: "Songporch — Live Music Tonight in Charlotte",
-      text: "Songporch: live music in Charlotte " + when + " — every venue and brewery in one list:"
+      title: "Songporch — Live Music Tonight",
+      text: "Songporch: live music " + when + " — every venue and brewery in one list:"
     };
   }
 

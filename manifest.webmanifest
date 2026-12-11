@@ -1,6 +1,6 @@
 {
   "background_color": "#211d19",
-  "description": "Songporch \u2014 live music tonight in Charlotte. Every venue and brewery in one list, pulled from the venues' own pages and updated daily.",
+  "description": "Songporch \u2014 live music tonight. Every venue and brewery in one list, pulled from the venues' own pages and updated daily.",
   "display": "standalone",
   "icons": [
     {
@@ -16,7 +16,7 @@
       "type": "image/svg+xml"
     }
   ],
-  "name": "Songporch \u2014 Live Music Tonight in Charlotte",
+  "name": "Songporch \u2014 Live Music Tonight",
   "scope": "/",
   "short_name": "Songporch",
   "start_url": "/",
