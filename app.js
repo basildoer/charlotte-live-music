@@ -21,6 +21,7 @@
   var FAV_KEY = "clm-favorite-venues-v1";
   var POLL_MS = 15000;
   var POLL_MAX = 20;
+  var SHARE_URL = "https://charlotte-live-music.vercel.app";
 
   // Favorite venues persist on the device, no account needed.
   function loadFavorites() {
@@ -336,6 +337,75 @@
     }
   }
 
+
+  /* ---------- sharing ---------- */
+
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        if (document.execCommand("copy")) resolve();
+        else reject(new Error("copy failed"));
+      } catch (e) { reject(e); }
+      document.body.removeChild(ta);
+    });
+  }
+
+  function flashButton(btn, label) {
+    if (!btn) return;
+    var original = btn.textContent;
+    btn.textContent = label;
+    setTimeout(function () { btn.textContent = original; }, 2000);
+  }
+
+  // Web Share API where available (most phones), copy-to-clipboard
+  // fallback everywhere else. A cancelled share sheet is not an error.
+  function shareContent(content, btn) {
+    var payload = { title: content.title, text: content.text, url: SHARE_URL };
+    if (navigator.share && (!navigator.canShare || navigator.canShare(payload))) {
+      return navigator.share(payload).catch(function (err) {
+        if (err && err.name === "AbortError") return;
+        return copyText(content.text + "\n" + SHARE_URL).then(function () {
+          flashButton(btn, "Copied!");
+          updateStatus("Share text copied — paste it anywhere.");
+        });
+      });
+    }
+    return copyText(content.text + "\n" + SHARE_URL).then(function () {
+      flashButton(btn, "Copied!");
+      updateStatus("Share text copied — paste it anywhere.");
+    }).catch(function () {
+      updateStatus("Couldn't copy. The link is " + SHARE_URL);
+    });
+  }
+
+  function appShareContent() {
+    var when = state.view === "weekend" ? "this weekend"
+      : state.view === "tomorrow" ? "tomorrow"
+      : state.view === "tonight" ? "tonight" : "coming up";
+    return {
+      title: "Charlotte Live Music",
+      text: "Live music in Charlotte " + when + " — every venue and brewery in one list:"
+    };
+  }
+
+  function showShareContent(show) {
+    return {
+      title: show.act + " — Charlotte Live Music",
+      text: show.act + " at " + show.venue + ", " + fmtDateLong(show.date) +
+        (show.time ? " at " + show.time : "") + ". Details:"
+    };
+  }
+
   /* ---------- detail card ---------- */
 
   function openDetail(show) {
@@ -365,7 +435,9 @@
     } else if (v.events_url) {
       links += '<a class="detail-cta" href="' + esc(v.events_url) + '" target="_blank" rel="noopener">Venue events page</a>';
     }
-    if (links) body += '<p class="detail-links">' + links + "</p>";
+    links += '<button class="share-btn" type="button" data-share-show-idx="' +
+      state.shows.indexOf(show) + '">Share this show</button>';
+    body += '<p class="detail-links">' + links + "</p>";
     $("modalBody").innerHTML = body;
     $("modalOverlay").hidden = false;
     $("modalClose").focus();
@@ -501,6 +573,12 @@
   });
 
   $("modalBody").addEventListener("click", function (e) {
+    var share = e.target.closest ? e.target.closest(".share-btn") : null;
+    if (share) {
+      var show = state.shows[parseInt(share.getAttribute("data-share-show-idx"), 10)];
+      if (show) shareContent(showShareContent(show), share);
+      return;
+    }
     var fav = e.target.closest ? e.target.closest(".fav-btn") : null;
     if (!fav) return;
     var name = fav.getAttribute("data-fav-venue");
@@ -521,6 +599,9 @@
   });
 
   $("refreshBtn").addEventListener("click", function () { triggerRefresh(true); });
+  $("shareBtn").addEventListener("click", function (e) {
+    shareContent(appShareContent(), e.currentTarget);
+  });
 
   // Boot: paint instantly, then check staleness in the background.
   loadData().then(maybeBackgroundRefresh).catch(function () { /* loadData already reported */ });
@@ -533,6 +614,10 @@
     visibleShows: visibleShows,
     visibleVenues: visibleVenues,
     isFavorite: isFavorite,
-    toggleFavorite: toggleFavorite
+    toggleFavorite: toggleFavorite,
+    shareContent: shareContent,
+    appShareContent: appShareContent,
+    showShareContent: showShareContent,
+    SHARE_URL: SHARE_URL
   };
 })();

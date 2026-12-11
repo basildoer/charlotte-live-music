@@ -17,10 +17,11 @@ A static site plus a scheduled listing refresh:
   based on the public repo's Dec 11, 2026 refresh, with TD Amp Ballantyne,
   Anne Springs Close Greenway (Summer Concert Series and Greenway
   Canteen as separate locations) and Symphony Park added/corrected the
-  same day: **276 shows across 37 venues/breweries,
+  same day, and Club West Brewing replacing the closed Sycamore Brewing:
+  **279 shows across 37 venues/breweries,
   Dec 11, 2026 – Jul 25, 2027**.
-  The last repo refresh in `meta.json` is 2026-12-11T18:17:34.699Z; the
-  venue addition itself was targeted, not a full refresh. The local seed
+  The last repo refresh in `meta.json` is 2026-12-11T20:15:15.187Z; the
+  venue changes themselves were targeted, not a full refresh. The local seed
   files in the parent folder (`shows.json` / `venues.json`, 246 shows,
   Dec 8 – Feb 6) are stale.
 - **The refresh** runs two ways that cover each other's gaps (see
@@ -50,7 +51,7 @@ A static site plus a scheduled listing refresh:
   refresh is the backstop, and the Refresh button triggers an on-demand
   check. On plain static hosting with no functions, the button re-reads the
   data files and reports freshness instead.
-- Descriptions on file in the Dec 11, 2026 data: **29 of 276 shows**.
+- Descriptions on file in the Dec 11, 2026 data: **34 of 279 shows**.
   Each was taken from a venue or act source and stored with its source
   URL. The rest are filled in over time by the refresh script's
   enrichment step — never invented.

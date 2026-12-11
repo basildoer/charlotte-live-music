@@ -56,6 +56,14 @@
     "showCount": 2
   },
   {
+    "name": "Club West Brewing",
+    "address": "2151 Hawkins Street, Charlotte, NC 28203",
+    "kind": "brewery",
+    "events_url": "https://www.clubwestbrew.com/",
+    "note": "Replaced Sycamore Brewing in the former South End taproom (reopened Mar 14, 2026). Club West's own site, checked Dec 11, 2026, promotes live music, specials and events with details on Instagram, but publishes no dated named acts on its own site yet, so no dated shows are listed; refresh checks its site and will add named acts if posted there.",
+    "showCount": 0
+  },
+  {
     "name": "Divine Barrel Brewing",
     "address": "3701 N Davidson St, Charlotte, NC 28205",
     "kind": "brewery",
@@ -182,14 +190,6 @@
     "events_url": "https://charlotte.events/venue/spectrum-center/",
     "note": "Schedule from the venue's Ticketmaster page. Hornets games, tennis and Hot Wheels Monster Trucks excluded; only Trans-Siberian Orchestra and Andrea Bocelli are live music in the window.",
     "showCount": 3
-  },
-  {
-    "name": "Sycamore Brewing",
-    "address": "2161 Hawkins St, Charlotte, NC",
-    "kind": "brewery",
-    "events_url": null,
-    "note": "Wanderlog lists Sycamore Brewing as permanently closed; no live-music listings found for the window.",
-    "showCount": 0
   },
   {
     "name": "Symphony Park",

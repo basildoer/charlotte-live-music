@@ -66,9 +66,11 @@ body {
   white-space: nowrap;
 }
 
+.header-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
 .btn:hover { background: rgba(255, 255, 255, 0.12); }
 .btn:focus-visible, .view-tab:focus-visible, .filter-chip:focus-visible,
-input:focus-visible, .act-btn:focus-visible, .modal-close:focus-visible {
+input:focus-visible, .act-btn:focus-visible, .modal-close:focus-visible,
+.share-btn:focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 2px;
 }
@@ -313,3 +315,18 @@ main {
   font-weight: 600;
   margin-right: 14px;
 }
+
+/* Share button on the detail card: secondary to Get tickets. */
+.modal .detail-links .share-btn {
+  display: inline-block;
+  background: var(--card);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 9px 16px;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 14px;
+}
+.modal .detail-links .share-btn:hover { background: var(--accent-soft); }
