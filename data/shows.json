@@ -44,6 +44,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Czech Your Head Release!",
+    "date": "2026-12-11",
+    "time": "7:00 AM",
+    "venue": "Amor Artis Brewing",
+    "genre": null,
+    "price": null,
+    "url": "https://amorartisbrewing.com/event/czech-your-head-release/",
+    "description": "<p>New release! Czech Your Head is a 5.",
+    "descriptionSourceUrl": "https://amorartisbrewing.com/event/czech-your-head-release/"
+  },
+  {
     "act": "Pyletribe featuring Artimus Pyle",
     "date": "2026-12-11",
     "time": "7:30 PM",
@@ -73,8 +84,8 @@
     "genre": null,
     "price": "$22 DAY OF SHOW (+$5 SURCHARGE FOR UNDER 21)",
     "url": "https://themilestone.club/",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "CLICK HERE TO BUY TICKETS!",
+    "descriptionSourceUrl": "https://themilestone.club/"
   },
   {
     "act": "JAZZVILLAINY – An MF DOOM Tribute Show",
@@ -682,6 +693,17 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Catcher in the Rye Release!",
+    "date": "2026-12-18",
+    "time": "7:00 AM",
+    "venue": "Amor Artis Brewing",
+    "genre": null,
+    "price": null,
+    "url": "https://amorartisbrewing.com/event/catcher-in-the-rye-release/",
+    "description": "<p>New release! Catcher in the Rye is a 6.",
+    "descriptionSourceUrl": "https://amorartisbrewing.com/event/catcher-in-the-rye-release/"
+  },
+  {
     "act": "Karla Davis Holiday Show",
     "date": "2026-12-18",
     "time": "7:00 PM",
@@ -997,8 +1019,8 @@
     "genre": null,
     "price": "$12",
     "url": "https://themilestone.club/",
-    "description": null,
-    "descriptionSourceUrl": null
+    "description": "CLICK HERE TO BUY TICKETS! THE OBSERVERS (Charlotte, North Carolina) facebook / instagram SAINTLOGIC (Charlotte, North Carolina) bandcamp / instagram / youtube / tidal / spotify / apple music B.",
+    "descriptionSourceUrl": "https://themilestone.club/"
   },
   {
     "act": "SAD AND UGLY",
@@ -1054,6 +1076,17 @@
     "url": "https://themilestone.club/",
     "description": null,
     "descriptionSourceUrl": null
+  },
+  {
+    "act": "Lost Weeds Release &#8211; Collab with Rad Brewing!",
+    "date": "2026-12-22",
+    "time": "7:00 AM",
+    "venue": "Amor Artis Brewing",
+    "genre": null,
+    "price": null,
+    "url": "https://amorartisbrewing.com/event/lost-weeds-release-collab-with-rad-brewing/",
+    "description": "<p>New release! Lost Weeds is an 8.",
+    "descriptionSourceUrl": "https://amorartisbrewing.com/event/lost-weeds-release-collab-with-rad-brewing/"
   },
   {
     "act": "Winter Jazz Wonderland: Act 2",
