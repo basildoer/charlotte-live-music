@@ -1,8 +1,8 @@
 {
-  "startedAt": "2026-12-11T20:14:49.167Z",
-  "chunk": 1,
+  "startedAt": "2026-12-11T22:42:47.380Z",
+  "chunk": 3,
   "chunks": 4,
-  "venuesChecked": 10,
+  "venuesChecked": 9,
   "perVenue": [
     {
       "venue": "Amor Artis Brewing",
@@ -23,6 +23,15 @@
       "chunk": 2
     },
     {
+      "venue": "Anne Springs Close Greenway (Summer Concert Series)",
+      "status": "unparsed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 3
+    },
+    {
       "venue": "Birdsong Brewing",
       "status": "unparsed",
       "found": 0,
@@ -39,6 +48,15 @@
       "updated": 0,
       "error": "HTTP 403",
       "chunk": 4
+    },
+    {
+      "venue": "Booth Playhouse",
+      "status": "unparsed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 3
     },
     {
       "venue": "Divine Barrel Brewing",
@@ -65,7 +83,7 @@
       "added": 0,
       "updated": 0,
       "error": "HTTP 404",
-      "chunk": 4
+      "chunk": 3
     },
     {
       "venue": "Lore Brewing",
@@ -92,7 +110,7 @@
       "added": 0,
       "updated": 0,
       "error": null,
-      "chunk": 4
+      "chunk": 3
     },
     {
       "venue": "Olde Mecklenburg Brewery (Ballantyne)",
@@ -119,7 +137,7 @@
       "added": 0,
       "updated": 0,
       "error": "HTTP 403",
-      "chunk": 4
+      "chunk": 3
     },
     {
       "venue": "Replay Brewing",
@@ -146,7 +164,7 @@
       "added": 0,
       "updated": 0,
       "error": null,
-      "chunk": 4
+      "chunk": 3
     },
     {
       "venue": "Sycamore Brewing",
@@ -169,7 +187,7 @@
     {
       "venue": "The Evening Muse",
       "status": "ok",
-      "found": 23,
+      "found": 22,
       "added": 8,
       "updated": 0,
       "error": null,
@@ -269,9 +287,9 @@
   "added": 22,
   "updated": 0,
   "enriched": 3,
-  "droppedPast": 5,
+  "droppedPast": 8,
   "errors": [],
-  "finishedAt": "2026-12-11T20:15:15.187Z",
+  "finishedAt": "2026-12-11T22:43:24.098Z",
   "totalShows": 279,
   "enrichedByChunk": {
     "1": 2,
@@ -282,7 +300,7 @@
   "chunkRuns": {
     "1": "2026-12-11T20:14:49.167Z",
     "2": "2026-12-11T13:22:45.161Z",
-    "3": "2026-12-11T18:17:15.965Z",
+    "3": "2026-12-11T22:42:47.380Z",
     "4": "2026-12-10T19:39:35.151Z"
   }
 }
