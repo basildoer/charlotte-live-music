@@ -3861,18 +3861,30 @@
     },
     "charlotte hornets vs milwaukee bucks": {
       "act": "Charlotte Hornets vs. Milwaukee Bucks",
-      "status": "none",
-      "checkedAt": "2026-12-12T05:19:13.221Z"
+      "status": "found",
+      "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
+      "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
+      "source": "venue",
+      "extractorVersion": 2,
+      "checkedAt": "2026-12-12T11:52:41.538Z"
     },
     "charlotte hornets vs dallas mavericks": {
       "act": "Charlotte Hornets vs. Dallas Mavericks",
-      "status": "none",
-      "checkedAt": "2026-12-12T05:19:18.869Z"
+      "status": "found",
+      "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
+      "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
+      "source": "venue",
+      "extractorVersion": 2,
+      "checkedAt": "2026-12-12T11:52:41.864Z"
     },
     "charlotte hornets vs minnesota timberwolves": {
       "act": "Charlotte Hornets vs. Minnesota Timberwolves",
-      "status": "none",
-      "checkedAt": "2026-12-12T05:19:19.196Z"
+      "status": "found",
+      "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
+      "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
+      "source": "venue",
+      "extractorVersion": 2,
+      "checkedAt": "2026-12-12T11:52:42.190Z"
     },
     "pepe z dance night": {
       "act": "Pepe’z Dance Night",
@@ -3913,6 +3925,37 @@
       "act": "Blade Rave",
       "status": "none",
       "checkedAt": "2026-12-12T08:41:10.009Z"
+    },
+    "cosmic relief w shane mauss with music from matt mcdonald of perpetual groove": {
+      "act": "Cosmic Relief w/ Shane Mauss, with music from Matt McDonald of Perpetual Groove",
+      "status": "none",
+      "checkedAt": "2026-12-12T11:52:49.753Z"
+    },
+    "throwback thursday": {
+      "act": "Throwback Thursday",
+      "status": "none",
+      "checkedAt": "2026-12-12T11:52:50.509Z"
+    },
+    "wwe smackdown": {
+      "act": "WWE: Smackdown",
+      "status": "none",
+      "checkedAt": "2026-12-12T11:52:51.384Z"
+    },
+    "feid": {
+      "act": "Feid",
+      "status": "ambiguous",
+      "note": "Feid, Colombia (single-word name, non-US, uncorroborated)",
+      "checkedAt": "2026-12-12T11:53:13.832Z"
+    },
+    "gracie abrams and grace ives": {
+      "act": "Gracie Abrams & Grace Ives",
+      "status": "none",
+      "checkedAt": "2026-12-12T11:53:19.449Z"
+    },
+    "charlotte hornets vs sacramento kings": {
+      "act": "Charlotte Hornets vs. Sacramento Kings",
+      "status": "none",
+      "checkedAt": "2026-12-12T11:53:25.121Z"
     }
   }
 }
