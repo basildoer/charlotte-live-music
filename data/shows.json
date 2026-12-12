@@ -1,295 +1,7 @@
 [
   {
-    "act": "Czech Your Head Release!",
-    "date": "2026-12-11",
-    "time": "7:00 AM",
-    "venue": "Amor Artis Brewing",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://amorartisbrewing.com/event/czech-your-head-release/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Aaron Woody Wood Trio",
-    "date": "2026-12-11",
-    "time": "4:00 PM",
-    "venue": "Barley's Taproom",
-    "city": "asheville",
-    "genre": null,
-    "price": null,
-    "url": "https://www.barleystaproom.com/new-events-2/2026/12/11/aaron-woody-wood-amp-band",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Izzi Hughes",
-    "date": "2026-12-11",
-    "time": "6:00 PM",
-    "venue": "Bold Rock Mills River",
-    "city": "asheville",
-    "genre": null,
-    "price": null,
-    "url": "https://millsriver.boldrock.com/taproomevents/live-music-iggy-radio-3-6eszn-ngb7z-cy3jy-pydgh-3pj4p-gzdln-x8zxw",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "John Keck Band",
-    "date": "2026-12-11",
-    "time": "6:00 PM",
-    "venue": "French Broad River Brewery",
-    "city": "asheville",
-    "genre": "Rock",
-    "price": "Free",
-    "url": "https://www.frenchbroadbrewery.com/events/john-keck-band/",
-    "description": "John Keck is originally from California, but now lives in Asheville, North Carolina. While living in California, John had a record deal with Epic in the 90s with his band “Hand of Fate. ” John has played with people from the Red Hot Chili Peppers, Pearl Jam and Smashing Pumpkins. His earlier stuff was Alternative Rock. John stopped playing music over 25 years ago, but started writing songs and playing again in 2018. John’s music is influenced by Tom Petty, Led Zepplin, The Rolling Stones, David Bowie, Pink Floyd and The Beatles. His band, John Keck Band is playing in the Asheville area. …",
-    "descriptionSourceUrl": "https://www.frenchbroadbrewery.com/events/john-keck-band/"
-  },
-  {
-    "act": "Sit A Spell | Old Time & Song",
-    "date": "2026-12-11",
-    "time": "6:00 PM",
-    "venue": "Ginger's Revenge",
-    "city": "asheville",
-    "genre": "Old Time",
-    "price": null,
-    "url": "https://gingersrevenge.com/event/copy-sit-a-spell-old-time-song-2026-12-11/",
-    "description": "Come Sit a Spell — a weekly, open jam music traditional music series hosted by Warren Wilson College from 6:00-8:00!",
-    "descriptionSourceUrl": "https://gingersrevenge.com/event/copy-sit-a-spell-old-time-song-2026-12-11/"
-  },
-  {
-    "act": "Woodland Duo",
-    "date": "2026-12-11",
-    "time": "6:00 PM",
-    "venue": "Lore Brewing",
-    "city": "charlotte",
-    "genre": null,
-    "price": "Free",
-    "url": null,
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Mindi Abair's I Can't Wait For Christmas Tour, 2026",
-    "date": "2026-12-11",
-    "time": "6:00 PM",
-    "venue": "Middle C Jazz",
-    "city": "charlotte",
-    "genre": "Jazz",
-    "price": null,
-    "url": "https://middlecjazz.com/event/mindi-abairs-i-cant-wait-for-christmas-tour-2026/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Imperial Possum",
-    "date": "2026-12-11",
-    "time": "7:00 PM",
-    "venue": "Southern Appalachian Brewery",
-    "city": "asheville",
-    "genre": null,
-    "price": null,
-    "url": "https://www.sabrewery.com/event/beers-music-by-imperial-possum-repeat/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Pyletribe featuring Artimus Pyle",
-    "date": "2026-12-11",
-    "time": "7:30 PM",
-    "venue": "The Evening Muse",
-    "city": "charlotte",
-    "genre": null,
-    "price": "$26.68 - $32.26",
-    "url": "https://www.eventbrite.com/e/pyletribe-featuring-artimus-pyle-tickets-2002349777085?aff=odcleoeventsincollection",
-    "description": "With Pyletribe, there is a thick thread of Lynyrd Skynyrd running thru the emsemble atop a keen focus on original melodies and deep dives into the world of percussion and tribal music. Chris Pyle states, “ Pyletribe has been in the making my entire life. I picked up the guitar and started writing songs, and of course, I had to have my Dad on drums. Playing with my Dad, who of course was in one of the Biggest, most Iconic Bands in History has been a Joy! We share a bond musically, which is like breathing to us. We don’t have to think about it .",
-    "descriptionSourceUrl": "https://www.eventbrite.com/e/pyletribe-featuring-artimus-pyle-tickets-2002349777085?aff=odcleoeventsincollection"
-  },
-  {
-    "act": "A Whitney Mongé Holiday",
-    "date": "2026-12-11",
-    "time": "7:30 PM",
-    "venue": "White Horse Black Mountain",
-    "city": "asheville",
-    "genre": null,
-    "price": "Donate What You Can",
-    "url": "https://whitehorseblackmountain.org/product/a-whitney-monge-holiday/",
-    "description": "Celebrate the holidays with Whitney Mongé at White Horse Black Mountain, near Asheville, NC. Enjoy live Americana soul, blues, and folk with special guests.",
-    "descriptionSourceUrl": "https://whitehorseblackmountain.org/product/a-whitney-monge-holiday/"
-  },
-  {
-    "act": "Tomorrow's Problem",
-    "date": "2026-12-11",
-    "time": "8:00 PM",
-    "venue": "Amos' Southend",
-    "city": "charlotte",
-    "genre": null,
-    "price": "GA $15 ADV // $18 DOS + Ticketing Fees",
-    "url": "https://amossouthend.com/event/tomorrows-problem/",
-    "description": "Tomorrow’s Problem is an energetic and upbeat band from Columbia, South Carolina. Formed at the University of South Carolina, the band later moved to Charleston, SC to craft their debut EP.",
-    "descriptionSourceUrl": "https://amossouthend.com/event/tomorrows-problem/"
-  },
-  {
-    "act": "Daniel Donato’s Cosmic Country: Down One Horse (Unplugged & Acoustic) w/s/g Kyser George (Shadowgrass) / Enter the Earth Party",
-    "date": "2026-12-11",
-    "time": "8:00 PM",
-    "venue": "Asheville Music Hall",
-    "city": "asheville",
-    "genre": null,
-    "price": null,
-    "url": "https://ashevillemusichall.com/event/daniel-donatos-cosmic-country-down-one-horse-unplugged-acoustic-w-s-g-kyser-george-shadowgrass-enter-the-earth-party/asheville-music-hall-live-music/",
-    "description": "There are a lot of musical influences and sources that Daniel Donato has drawn on during his career and that inform his latest album, Horizon (Retrace Music), his second all-original album. But within those, Donato has carved out a unique and individualized spot for himself, one that speaks to the deep American music heritage that inspires him — and that he’s pushing towards the future with inspired, intentional vigor.",
-    "descriptionSourceUrl": "https://ashevillemusichall.com/event/daniel-donatos-cosmic-country-down-one-horse-unplugged-acoustic-w-s-g-kyser-george-shadowgrass-enter-the-earth-party/asheville-music-hall-live-music/"
-  },
-  {
-    "act": "FRIENDSHIP + CHARLOTTE CORNFIELD",
-    "date": "2026-12-11",
-    "time": "8:00 PM",
-    "venue": "Neighborhood Theatre",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://www.ticketmaster.com/neighborhood-theatre-tap-room-tickets-charlotte/venue/369952",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Kayla McKinney",
-    "date": "2026-12-11",
-    "time": "8:00 PM",
-    "venue": "Oklawaha Brewing",
-    "city": "asheville",
-    "genre": null,
-    "price": "$5",
-    "url": "https://oklawahabrewing.com/event/kayla-mckinney-live-oklawaha-29/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "JAZZVILLAINY – An MF DOOM Tribute Show",
-    "date": "2026-12-11",
-    "time": "8:00 PM",
-    "venue": "Petra's",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://petrasbar.com/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Chatham County Line: “Winter Wilder” Holiday Tour 2026",
-    "date": "2026-12-11",
-    "time": "8:00 PM",
-    "venue": "The Grey Eagle",
-    "city": "asheville",
-    "genre": null,
-    "price": "$25.60 to $31.84",
-    "url": "https://www.thegreyeagle.com/event/chatham-county-line-winter-wilder-holiday-tour-2026/grey-eagle-music-hall/asheville-north-carolina/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "IN HER OWN WORDS w/ REMATCH, BAD IDOLS & LEAVING FOR ARIZONA",
-    "date": "2026-12-11",
-    "time": "8:00 PM",
-    "venue": "The Milestone",
-    "city": "charlotte",
-    "genre": null,
-    "price": "$22 DAY OF SHOW (+$5 SURCHARGE FOR UNDER 21)",
-    "url": "https://themilestone.club/",
-    "description": "In Her Own Words is a music group from Los Angeles, active since 2010. MusicBrainz tags: emo, pop punk, post-hardcore.",
-    "descriptionSourceUrl": "https://musicbrainz.org/artist/e625b520-f85a-4c16-aa30-febcd08c7359"
-  },
-  {
-    "act": "SOUTHERN CULTURE ON THE SKIDS",
-    "date": "2026-12-11",
-    "time": "8:00 PM",
-    "venue": "Visulite Theatre",
-    "city": "charlotte",
-    "genre": null,
-    "price": "$20.00 advanced / $25.00 day of show",
-    "url": "https://visulite.com/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "The Paper Crowns",
-    "date": "2026-12-11",
-    "time": "8:30 PM",
-    "venue": "Barley's Taproom",
-    "city": "asheville",
-    "genre": "Americana",
-    "price": "Free",
-    "url": "https://www.barleystaproom.com/new-events-2/2026/6/26/spiro-nicolopoulos-blues-apocolypse-3cl99-4r66z",
-    "description": "Catch The Paper Crowns tonight at Barley’s at 8:30PM, bringing their signature blend of Americana, roots, rock and soulful harmonies to downtown Asheville. …",
-    "descriptionSourceUrl": "https://www.barleystaproom.com/new-events-2/2026/6/26/spiro-nicolopoulos-blues-apocolypse-3cl99-4r66z"
-  },
-  {
-    "act": "Mindi Abair's I Can't Wait For Christmas Tour, 2026 (Late Show)",
-    "date": "2026-12-11",
-    "time": "8:30 PM",
-    "venue": "Middle C Jazz",
-    "city": "charlotte",
-    "genre": "Jazz",
-    "price": null,
-    "url": "https://middlecjazz.com/event/mindi-abairs-i-cant-wait-for-christmas-tour-2026-2/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "FLANNELMOUTH",
-    "date": "2026-12-11",
-    "time": "9:00 PM",
-    "venue": "Snug Harbor",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "http://snugrock.com",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Porcelain Parrot / blankstate / Jude Corbin Band / WIEUCA",
-    "date": "2026-12-11",
-    "time": "9:00 PM",
-    "venue": "Static Age Records",
-    "city": "asheville",
-    "genre": "Alternative / indie rock / emo",
-    "price": "$12",
-    "url": "https://www.staticagenc.com/events/porcelain-parrot-blankstate-jude-corbin-band-wieuca",
-    "description": "WIEUCA - psych garage indie punk emo - ATL blankstate - emo - CLT Jude Corbin Band - AVL - alt garage emo Porcelain Parrot Asheville, NC alternative / avant-garde / indie rock by Gray, a musician from Kill Devil Hills, currently based in Asheville, NC. listen Blankstate Charlotte, NC fifth wave emo / indie rock",
-    "descriptionSourceUrl": "https://www.staticagenc.com/events/porcelain-parrot-blankstate-jude-corbin-band-wieuca"
-  },
-  {
-    "act": "Easy Honey with The Wallabies",
-    "date": "2026-12-11",
-    "time": "10:30 PM",
-    "venue": "The Evening Muse",
-    "city": "charlotte",
-    "genre": null,
-    "price": "$23.91 - $26.68",
-    "url": "https://www.eventbrite.com/e/easy-honey-with-the-wallabies-tickets-2002559327857?aff=odcleoeventsincollection",
-    "description": "Easy Honey Easy Honey is a Charleston, SC-based indie rock band that infuses its singer-songwriter folk roots with an original mix of nostalgic East Coast surf rock. The band's story began at The University of the South in Sewanee, Tennessee, where an ordinary freshman year conversation over a punch-filled cooler sparked the formation of Easy Honey. Since then, the chemistry between the band members has become one of their defining strengths, fueling an unmistakable energy and genuine camaraderie that shines both onstage and off. …",
-    "descriptionSourceUrl": "https://www.eventbrite.com/e/easy-honey-with-the-wallabies-tickets-2002559327857?aff=odcleoeventsincollection"
-  },
-  {
-    "act": "Big Shrimp",
-    "date": "2026-12-11",
-    "time": "11:00 PM",
-    "venue": "The One Stop",
-    "city": "asheville",
-    "genre": null,
-    "price": null,
-    "url": "https://ashevillemusichall.com/event/big-shrimp-2/the-one-stop/",
-    "description": "On the studio front, Big Shrimp released its second studio single, “Alcaworkholic,” in March 2026 as the latest preview of the band’s forthcoming debut full-length album set for release in Fall 2026. The band’s momentum continues this August with the launch of Camp Scampi, Big Shrimp’s inaugural music, food, and arts festival in Addison, New York. Headlined by Big Shrimp and Spafford and featuring more than 30 artists across multiple stages, the independently produced festival reflects the community the band has built through relentless touring and an ever-growing national audience.",
-    "descriptionSourceUrl": "https://ashevillemusichall.com/event/big-shrimp-2/the-one-stop/"
-  },
-  {
     "act": "Charlotte Symphony: Cirque de Noel",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": null,
     "venue": "Knight Theater",
     "city": "charlotte",
@@ -600,6 +312,18 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Time Sawyer LIVE @ Oklawaha!",
+    "date": "2026-12-12",
+    "time": "8:00 PM",
+    "venue": "Oklawaha Brewing",
+    "city": "asheville",
+    "genre": null,
+    "price": "$7",
+    "url": "https://oklawahabrewing.com/event/time-sawyer-live-oklawaha-2/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Sirius.B",
     "date": "2026-12-12",
     "time": "8:30 PM",
@@ -673,7 +397,7 @@
   },
   {
     "act": "Charlotte Symphony: Cirque de Noel",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "time": null,
     "venue": "Knight Theater",
     "city": "charlotte",
@@ -682,18 +406,6 @@
     "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-cirque-de-noel-4",
     "description": null,
     "descriptionSourceUrl": null
-  },
-  {
-    "act": "COUNTRY BRUNCH w/ Hearts Gone South",
-    "date": "2026-12-13",
-    "time": "11:00 AM",
-    "venue": "The Grey Eagle",
-    "city": "asheville",
-    "genre": null,
-    "price": "Free",
-    "url": "https://www.thegreyeagle.com/event/country-brunch-w-hearts-gone-south-3/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
-    "description": "Hearts Gone South Original classic-style country and honky tonk full of heart and soul, laced with wit and woe. Bringing fire and feeling to the age-old stories of heart break, love,and victory for the underdog.",
-    "descriptionSourceUrl": "https://www.thegreyeagle.com/event/country-brunch-w-hearts-gone-south-3/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/"
   },
   {
     "act": "Brian Ashley Jones & Melanie Jean",
@@ -706,6 +418,18 @@
     "url": "https://www.sabrewery.com/event/brian-ashley-jones-melanie-jean-1-4pm/",
     "description": "Based in Nashville, TN, Brian Ashley Jones and Melanie Jean are an Americana songwriting duo (Roots Country and Blues) who specialize in vocal harmony, lead guitar and bass guitar. Originally from Upstate South Carolina and a longtime resident of East Nashville, TN, Brian is a soulful singer, acclaimed guitarist, and versatile touring songwriter whose guitar-driven Blues and Country tunes have been featured in film, television and radio and have been recorded by Greg Humphries, Hudson K, Donna Hopkins, Diane Michel, Christian Elvestad, Doug Jones and other performing artists. …",
     "descriptionSourceUrl": "https://www.sabrewery.com/event/brian-ashley-jones-melanie-jean-1-4pm/"
+  },
+  {
+    "act": "COUNTRY BRUNCH w/ Hearts Gone South",
+    "date": "2026-12-13",
+    "time": "11:00 AM",
+    "venue": "The Grey Eagle",
+    "city": "asheville",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.thegreyeagle.com/event/country-brunch-w-hearts-gone-south-3/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
+    "description": "Hearts Gone South Original classic-style country and honky tonk full of heart and soul, laced with wit and woe. Bringing fire and feeling to the age-old stories of heart break, love,and victory for the underdog.",
+    "descriptionSourceUrl": "https://www.thegreyeagle.com/event/country-brunch-w-hearts-gone-south-3/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/"
   },
   {
     "act": "SCHOOL OF ROCK CHARLOTTE Fall 2026 Final Show",
@@ -769,6 +493,18 @@
   },
   {
     "act": "Dan Clare Duo",
+    "date": "2026-12-13",
+    "time": "4:00 PM",
+    "venue": "Oklawaha Brewing",
+    "city": "asheville",
+    "genre": null,
+    "price": null,
+    "url": "https://oklawahabrewing.com/event/dan-clare-duo-live-oklawaha-7/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Dan Clare Duo LIVE @ Oklawaha!",
     "date": "2026-12-13",
     "time": "4:00 PM",
     "venue": "Oklawaha Brewing",
@@ -936,18 +672,6 @@
     "descriptionSourceUrl": "https://en.wikipedia.org/wiki/Thievery_Corporation"
   },
   {
-    "act": "Charlotte Symphony: Cirque de Noel",
-    "date": "2026-12-13",
-    "time": null,
-    "venue": "Knight Theater",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-cirque-de-noel-4",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Alex Bazemore & Friends",
     "date": "2026-12-14",
     "time": "6:00 PM",
@@ -970,6 +694,18 @@
     "url": "https://www.frenchbroadbrewery.com/events/that-time-of-the-month-women-artists-showcase-hosted-by-melissa-mckinney-and-gill-francis-7/",
     "description": "Gill Francis & Melissa McKinney are hosting \"That Time of the Month,\" a series focused on the Talented Female Singer/Songwriters of Asheville. This series will take place the second Monday of each month, and each show will feature a new artist. The ladies will share their songs, the stories behind them, and the artists that inspired them! \"That Time of the Month,\" is intended to shine a light on many of the amazing Female Singer/Songwriters living in Asheville. Each month will feature a new artist. …",
     "descriptionSourceUrl": "https://www.frenchbroadbrewery.com/events/that-time-of-the-month-women-artists-showcase-hosted-by-melissa-mckinney-and-gill-francis-7/"
+  },
+  {
+    "act": "Charlotte Hornets vs. Toronto Raptors",
+    "date": "2026-12-14",
+    "time": "7:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$4 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
+    "descriptionSourceUrl": "https://charlotte.events/venue/spectrum-center/"
   },
   {
     "act": "Tosco Music Holiday Party",
@@ -1140,6 +876,18 @@
     "descriptionSourceUrl": "https://www.staticagenc.com/events/suroor-sambuca"
   },
   {
+    "act": "Homemade Spaceship (Peel After Show)",
+    "date": "2026-12-16",
+    "time": "11:30 PM",
+    "venue": "Asheville Music Hall",
+    "city": "asheville",
+    "genre": null,
+    "price": null,
+    "url": "https://ashevillemusichall.com/event/homemade-spaceship-peel-after-show/asheville-music-hall-live-music/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "A Charlie Brown Christmas - Featuring Lovell Bradford and Tyra Scott",
     "date": "2026-12-16",
     "time": "6:00 PM",
@@ -1210,6 +958,18 @@
     "url": "https://www.thegreyeagle.com/event/golden-folk-sessions-23/grey-eagle-music-hall/asheville-north-carolina/",
     "description": "Golden Folk Sessions (formerly Open Folk AVL) offers an intimate, carefully curated listening experience that celebrates the art of original music. Each event showcases six handpicked artists, performing three-song sets in a quiet, seated environment where the music takes center stage. To add a sense of surprise and discovery, the lineup is revealed only when the show begins. Running from 7–9 PM, these early shows create the perfect evening for music lovers who value live performances and a good night’s rest.",
     "descriptionSourceUrl": "https://www.thegreyeagle.com/event/golden-folk-sessions-23/grey-eagle-music-hall/asheville-north-carolina/"
+  },
+  {
+    "act": "Charlotte Hornets vs. Los Angeles Clippers",
+    "date": "2026-12-16",
+    "time": "7:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$4 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
+    "descriptionSourceUrl": "https://charlotte.events/venue/spectrum-center/"
   },
   {
     "act": "ILUKA - The Wings Tour with PEGGY",
@@ -1294,18 +1054,6 @@
     "url": "https://themilestone.club/",
     "description": "Brotality is a music group from United States, active since 2016. MusicBrainz tags: djent, groove metal.",
     "descriptionSourceUrl": "https://musicbrainz.org/artist/bc30f760-3043-48d0-81cf-5b7665eecece"
-  },
-  {
-    "act": "Homemade Spaceship (Peel After Show)",
-    "date": "2026-12-16",
-    "time": "11:30 PM",
-    "venue": "Asheville Music Hall",
-    "city": "asheville",
-    "genre": null,
-    "price": null,
-    "url": "https://ashevillemusichall.com/event/homemade-spaceship-peel-after-show/asheville-music-hall-live-music/",
-    "description": null,
-    "descriptionSourceUrl": null
   },
   {
     "act": "Jerry's Dead Thursdays",
@@ -1452,14 +1200,26 @@
     "descriptionSourceUrl": "https://www.staticagenc.com/events/holy-locust-johanna-rose"
   },
   {
-    "act": "Catcher in the Rye Release!",
+    "act": "Charlotte Symphony: Holiday Pops",
     "date": "2026-12-18",
-    "time": "7:00 AM",
-    "venue": "Amor Artis Brewing",
+    "time": null,
+    "venue": "Knight Theater",
     "city": "charlotte",
     "genre": null,
     "price": null,
-    "url": "https://amorartisbrewing.com/event/catcher-in-the-rye-release/",
+    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-2",
+    "description": "The spirit of the holiday season comes alive with the timeless magic of traditional carols and festive cheer -- including a visit from Santa and friends. Joy fills the hall as warm memories of Christmases past ring clear with favorites like \"The Twelve Days of Christmas,\" \"We Wish You a Merry Christmas,\" and many more.",
+    "descriptionSourceUrl": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-2"
+  },
+  {
+    "act": "Hannah Ramsey’s Holiday House Blend",
+    "date": "2026-12-18",
+    "time": "10:00 PM",
+    "venue": "The One Stop",
+    "city": "asheville",
+    "genre": null,
+    "price": null,
+    "url": "https://ashevillemusichall.com/event/hannah-ramseys-holiday-house-blend/the-one-stop/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -1524,6 +1284,18 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Catcher in the Rye Release!",
+    "date": "2026-12-18",
+    "time": "7:00 AM",
+    "venue": "Amor Artis Brewing",
+    "city": "charlotte",
+    "genre": null,
+    "price": null,
+    "url": "https://amorartisbrewing.com/event/catcher-in-the-rye-release/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Dorsey and Joe – Memphis to Montreal",
     "date": "2026-12-18",
     "time": "7:00 PM",
@@ -1570,6 +1342,18 @@
     "url": "https://www.eventbrite.com/e/karla-davis-holiday-show-sold-out-tickets-2004954095672",
     "description": "Karla is a BMI artist/writer and currently sponsored by Country Outfitter, Takamine Guitars, Bedell Guitars and Tonewood Amp. To keep up with Karla, visit her website www. karladavismusic. com. …",
     "descriptionSourceUrl": "https://www.eventbrite.com/e/karla-davis-holiday-show-sold-out-tickets-2004954095672"
+  },
+  {
+    "act": "Charlotte Hornets vs. Oklahoma City Thunder",
+    "date": "2026-12-18",
+    "time": "7:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$5 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
+    "descriptionSourceUrl": "https://charlotte.events/venue/spectrum-center/"
   },
   {
     "act": "AJ Ghent and His Singing Guitar",
@@ -1642,6 +1426,18 @@
     "url": "https://visulite.com/",
     "description": null,
     "descriptionSourceUrl": null
+  },
+  {
+    "act": "Ugly Christmas Sweater Party with Ten Toe Turbo!",
+    "date": "2026-12-18",
+    "time": "8:00 PM",
+    "venue": "Oklawaha Brewing",
+    "city": "asheville",
+    "genre": null,
+    "price": null,
+    "url": "https://oklawahabrewing.com/event/ugly-christmas-sweater-party-with-ten-toe-turbo/",
+    "description": "Wear your ugliest christmas sweater and join the fun! Music starts @8pm! \\n",
+    "descriptionSourceUrl": "https://oklawahabrewing.com/event/ugly-christmas-sweater-party-with-ten-toe-turbo/"
   },
   {
     "act": "Guardians of the Jukebox",
@@ -1728,20 +1524,8 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Hannah Ramsey’s Holiday House Blend",
-    "date": "2026-12-18",
-    "time": "10:00 PM",
-    "venue": "The One Stop",
-    "city": "asheville",
-    "genre": null,
-    "price": null,
-    "url": "https://ashevillemusichall.com/event/hannah-ramseys-holiday-house-blend/the-one-stop/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Charlotte Symphony: Holiday Pops",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "time": null,
     "venue": "Knight Theater",
     "city": "charlotte",
@@ -1750,6 +1534,30 @@
     "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-2",
     "description": "The spirit of the holiday season comes alive with the timeless magic of traditional carols and festive cheer -- including a visit from Santa and friends. Joy fills the hall as warm memories of Christmases past ring clear with favorites like \"The Twelve Days of Christmas,\" \"We Wish You a Merry Christmas,\" and many more.",
     "descriptionSourceUrl": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-2"
+  },
+  {
+    "act": "GIRL POP with Karma + Ivory Layne",
+    "date": "2026-12-19",
+    "time": null,
+    "venue": "Snug Harbor",
+    "city": "charlotte",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1291821?performanceId=11870610",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Seven Teller",
+    "date": "2026-12-19",
+    "time": "10:00 PM",
+    "venue": "The One Stop",
+    "city": "asheville",
+    "genre": null,
+    "price": null,
+    "url": "https://ashevillemusichall.com/event/seven-teller-7/the-one-stop/",
+    "description": "Seven Teller is the art-rock brainchild of Baltimore musician and songwriter Sam Cochran, who started the project in 2020. A blend of post-punk, dance, and psych-rock music nourishes the band’s unique, immersive sound. During live performances, the group improvises between songs by adding psychedelic textures on top of fun, upbeat rhythms. Their devoted fanbase, called “Teller Family,” travels hours to concerts, so the band tries to make each night feel more spontaneous and special than the last. …",
+    "descriptionSourceUrl": "https://ashevillemusichall.com/event/seven-teller-7/the-one-stop/"
   },
   {
     "act": "Charlotte Symphony: Holiday Pops Family",
@@ -1858,6 +1666,18 @@
     "url": "https://residentculturebrewing.com/",
     "description": null,
     "descriptionSourceUrl": null
+  },
+  {
+    "act": "Charlotte Hornets vs. Portland Trail Blazers",
+    "date": "2026-12-19",
+    "time": "6:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$3 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
+    "descriptionSourceUrl": "https://charlotte.events/venue/spectrum-center/"
   },
   {
     "act": "Forever This Way",
@@ -2004,6 +1824,18 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Club Rewind LIVE @ Oklawaha!",
+    "date": "2026-12-19",
+    "time": "8:00 PM",
+    "venue": "Oklawaha Brewing",
+    "city": "asheville",
+    "genre": null,
+    "price": null,
+    "url": "https://oklawahabrewing.com/event/club-rewind-live-oklawaha/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Abe Reid & The Spikedrivers",
     "date": "2026-12-19",
     "time": "8:30 PM",
@@ -2028,20 +1860,8 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Seven Teller",
-    "date": "2026-12-19",
-    "time": "10:00 PM",
-    "venue": "The One Stop",
-    "city": "asheville",
-    "genre": null,
-    "price": null,
-    "url": "https://ashevillemusichall.com/event/seven-teller-7/the-one-stop/",
-    "description": "Seven Teller is the art-rock brainchild of Baltimore musician and songwriter Sam Cochran, who started the project in 2020. A blend of post-punk, dance, and psych-rock music nourishes the band’s unique, immersive sound. During live performances, the group improvises between songs by adding psychedelic textures on top of fun, upbeat rhythms. Their devoted fanbase, called “Teller Family,” travels hours to concerts, so the band tries to make each night feel more spontaneous and special than the last. …",
-    "descriptionSourceUrl": "https://ashevillemusichall.com/event/seven-teller-7/the-one-stop/"
-  },
-  {
     "act": "Charlotte Symphony: Holiday Pops",
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "time": null,
     "venue": "Knight Theater",
     "city": "charlotte",
@@ -2050,18 +1870,6 @@
     "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-2",
     "description": "The spirit of the holiday season comes alive with the timeless magic of traditional carols and festive cheer -- including a visit from Santa and friends. Joy fills the hall as warm memories of Christmases past ring clear with favorites like \"The Twelve Days of Christmas,\" \"We Wish You a Merry Christmas,\" and many more.",
     "descriptionSourceUrl": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-2"
-  },
-  {
-    "act": "GIRL POP with Karma + Ivory Layne",
-    "date": "2026-12-19",
-    "time": null,
-    "venue": "Snug Harbor",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://ci.ovationtix.com/36423/production/1291821?performanceId=11870610",
-    "description": null,
-    "descriptionSourceUrl": null
   },
   {
     "act": "Hendo Jam Brunch w/ Highway 52",
@@ -2232,16 +2040,16 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Charlotte Symphony: Holiday Pops",
-    "date": "2026-12-20",
+    "act": "SAD AND UGLY",
+    "date": "2026-12-21",
     "time": null,
-    "venue": "Knight Theater",
+    "venue": "Snug Harbor",
     "city": "charlotte",
     "genre": null,
     "price": null,
-    "url": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-2",
-    "description": "The spirit of the holiday season comes alive with the timeless magic of traditional carols and festive cheer -- including a visit from Santa and friends. Joy fills the hall as warm memories of Christmases past ring clear with favorites like \"The Twelve Days of Christmas,\" \"We Wish You a Merry Christmas,\" and many more.",
-    "descriptionSourceUrl": "https://www.blumenthalarts.org/events/detail/charlotte-symphony-pops-2"
+    "url": "https://ci.ovationtix.com/36423/production/1298824?performanceId=11897936",
+    "description": null,
+    "descriptionSourceUrl": null
   },
   {
     "act": "Alex Bazemore & Friends",
@@ -2280,6 +2088,18 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Charlotte Hornets vs. Philadelphia 76ers",
+    "date": "2026-12-21",
+    "time": "7:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$68 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
+    "descriptionSourceUrl": "https://charlotte.events/venue/spectrum-center/"
+  },
+  {
     "act": "The Bill Hanna Legacy Jazz Session",
     "date": "2026-12-21",
     "time": "7:30 PM",
@@ -2316,26 +2136,14 @@
     "descriptionSourceUrl": "https://whitehorseblackmountain.org/product/local-live-with-jay-brown-12-14/"
   },
   {
-    "act": "SAD AND UGLY",
-    "date": "2026-12-21",
-    "time": null,
-    "venue": "Snug Harbor",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://ci.ovationtix.com/36423/production/1298824?performanceId=11897936",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Lost Weeds Release &#8211; Collab with Rad Brewing!",
+    "act": "Trailer with AS-33, Plancha & G-Virus",
     "date": "2026-12-22",
-    "time": "7:00 AM",
-    "venue": "Amor Artis Brewing",
+    "time": null,
+    "venue": "The Milestone",
     "city": "charlotte",
     "genre": null,
     "price": null,
-    "url": "https://amorartisbrewing.com/event/lost-weeds-release-collab-with-rad-brewing/",
+    "url": "https://themilestone.club/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2350,6 +2158,18 @@
     "url": "https://www.thegreyeagle.com/event/traditional-irish-music-session-holiday-edition-w-cailen-campbell/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "description": "Free Event Traditional Irish Music Session Holiday Edition w/ Cailen Campbell All experienced melody players versed in the tradition are welcome to join the jam. This is an unplugged Acoustic Jam",
     "descriptionSourceUrl": "https://www.thegreyeagle.com/event/traditional-irish-music-session-holiday-edition-w-cailen-campbell/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/"
+  },
+  {
+    "act": "Lost Weeds Release &#8211; Collab with Rad Brewing!",
+    "date": "2026-12-22",
+    "time": "7:00 AM",
+    "venue": "Amor Artis Brewing",
+    "city": "charlotte",
+    "genre": null,
+    "price": null,
+    "url": "https://amorartisbrewing.com/event/lost-weeds-release-collab-with-rad-brewing/",
+    "description": null,
+    "descriptionSourceUrl": null
   },
   {
     "act": "Winter Jazz Wonderland: Act 2",
@@ -2412,14 +2232,14 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Trailer with AS-33, Plancha & G-Virus",
-    "date": "2026-12-22",
-    "time": null,
-    "venue": "The Milestone",
-    "city": "charlotte",
+    "act": "Second Sons of Arda",
+    "date": "2026-12-23",
+    "time": "10:00 PM",
+    "venue": "The One Stop",
+    "city": "asheville",
     "genre": null,
     "price": null,
-    "url": "https://themilestone.club/",
+    "url": "https://ashevillemusichall.com/event/second-sons-of-arda/the-one-stop/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -2508,18 +2328,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Second Sons of Arda",
-    "date": "2026-12-23",
-    "time": "10:00 PM",
-    "venue": "The One Stop",
-    "city": "asheville",
-    "genre": null,
-    "price": null,
-    "url": "https://ashevillemusichall.com/event/second-sons-of-arda/the-one-stop/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "Jerry's Dead Thursdays",
     "date": "2026-12-24",
     "time": "6:00 PM",
@@ -2566,6 +2374,30 @@
     "url": "https://www.eventbrite.com/e/happy-holidays-tickets-2005826401763",
     "description": null,
     "descriptionSourceUrl": null
+  },
+  {
+    "act": "OFF THE WALL",
+    "date": "2026-12-26",
+    "time": null,
+    "venue": "Snug Harbor",
+    "city": "charlotte",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1294409?performanceId=11881263",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Mojo Mountain",
+    "date": "2026-12-26",
+    "time": "10:00 PM",
+    "venue": "The One Stop",
+    "city": "asheville",
+    "genre": null,
+    "price": null,
+    "url": "https://ashevillemusichall.com/event/mojo-mountain-4/the-one-stop/",
+    "description": "Mojo Mountain has been playing their wide variety of music for over 3 years. A blend of originals, covers and jams, with genres including blues, country, rock and jamband. Come out to The One Stop and celebrate the holidays with us!",
+    "descriptionSourceUrl": "https://ashevillemusichall.com/event/mojo-mountain-4/the-one-stop/"
   },
   {
     "act": "Jazz Brunch",
@@ -2664,30 +2496,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Mojo Mountain",
-    "date": "2026-12-26",
-    "time": "10:00 PM",
-    "venue": "The One Stop",
-    "city": "asheville",
-    "genre": null,
-    "price": null,
-    "url": "https://ashevillemusichall.com/event/mojo-mountain-4/the-one-stop/",
-    "description": "Mojo Mountain has been playing their wide variety of music for over 3 years. A blend of originals, covers and jams, with genres including blues, country, rock and jamband. Come out to The One Stop and celebrate the holidays with us!",
-    "descriptionSourceUrl": "https://ashevillemusichall.com/event/mojo-mountain-4/the-one-stop/"
-  },
-  {
-    "act": "OFF THE WALL",
-    "date": "2026-12-26",
-    "time": null,
-    "venue": "Snug Harbor",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://ci.ovationtix.com/36423/production/1294409?performanceId=11881263",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
     "act": "The Infamous Holman Sisters",
     "date": "2026-12-27",
     "time": "2:00 PM",
@@ -2725,6 +2533,18 @@
   },
   {
     "act": "Highway 52",
+    "date": "2026-12-27",
+    "time": "3:00 PM",
+    "venue": "Oklawaha Brewing",
+    "city": "asheville",
+    "genre": null,
+    "price": null,
+    "url": "https://oklawahabrewing.com/event/highway-52-live-oklawaha-3/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Highway 52 &#8211; LIVE @ Oklawaha!",
     "date": "2026-12-27",
     "time": "3:00 PM",
     "venue": "Oklawaha Brewing",
@@ -2892,6 +2712,18 @@
     "descriptionSourceUrl": "https://whitehorseblackmountain.org/product/jazz-showcase-with-dr-bill-bares-12-29/"
   },
   {
+    "act": "Charlotte Hornets vs. Orlando Magic",
+    "date": "2026-12-29",
+    "time": "7:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$7 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
+    "descriptionSourceUrl": "https://charlotte.events/venue/spectrum-center/"
+  },
+  {
     "act": "Sam on Someday",
     "date": "2026-12-29",
     "time": "7:30 PM",
@@ -2914,6 +2746,18 @@
     "url": "https://www.thegreyeagle.com/event/stevie-tombstone-dylan-walshe-and-jade-moore/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/",
     "description": "Dylan Walshe , originally from Dublin, Ireland, embarked on a journey that took his solo acoustic performances from the bustling streets of London, across Europe, eventually leading him to settle in Nashville, Tennessee. Now residing in the serene southern highlands of Black Mountain, in western North Carolina, Dylan has carved a niche for himself in the music world, headlining tours across the United States, Europe & the UK. He has shared the stage with numerous musical pioneers & has toured as the opener for a diverse range of artists including Flogging Molly, The White Buffalo & Avatar. …",
     "descriptionSourceUrl": "https://www.thegreyeagle.com/event/stevie-tombstone-dylan-walshe-and-jade-moore/special-events-at-the-grey-eagle-music-hall/asheville-north-carolina/"
+  },
+  {
+    "act": "Kid Blast and The Blasters",
+    "date": "2026-12-30",
+    "time": "10:00 PM",
+    "venue": "The One Stop",
+    "city": "asheville",
+    "genre": null,
+    "price": null,
+    "url": "https://ashevillemusichall.com/event/kid-blast-and-the-blasters/the-one-stop/",
+    "description": "Kid Blast and the Blasters is the electric/ grass fusion brainchild of local Asheville jamgrass/ jam band guitarist Alex Bazemore. Ancient Astronaut theorists say, the band is on a cryptic journey to explore the psychedelic frontiers of a far away planet called “grassphoria- land of the lost jam and hidden grass” Led by their leader “Kid Blast” (alter ego of Alex Bazemore), the Blasters are sure to uncover the land of the jam and the hidden mysteries that await. Be sure to witness the discovery live @ashevillemusichall_onestop WEDNESDAY 12/30 10 – 1 AM The band of voyagers consist of",
+    "descriptionSourceUrl": "https://ashevillemusichall.com/event/kid-blast-and-the-blasters/the-one-stop/"
   },
   {
     "act": "Jason DeCristofaro's Weekly Jazz Night",
@@ -3012,18 +2856,6 @@
     "descriptionSourceUrl": "https://en.wikipedia.org/wiki/Mountain_Grass_Unit"
   },
   {
-    "act": "Kid Blast and The Blasters",
-    "date": "2026-12-30",
-    "time": "10:00 PM",
-    "venue": "The One Stop",
-    "city": "asheville",
-    "genre": null,
-    "price": null,
-    "url": "https://ashevillemusichall.com/event/kid-blast-and-the-blasters/the-one-stop/",
-    "description": "Kid Blast and the Blasters is the electric/ grass fusion brainchild of local Asheville jamgrass/ jam band guitarist Alex Bazemore. Ancient Astronaut theorists say, the band is on a cryptic journey to explore the psychedelic frontiers of a far away planet called “grassphoria- land of the lost jam and hidden grass” Led by their leader “Kid Blast” (alter ego of Alex Bazemore), the Blasters are sure to uncover the land of the jam and the hidden mysteries that await. Be sure to witness the discovery live @ashevillemusichall_onestop WEDNESDAY 12/30 10 – 1 AM The band of voyagers consist of",
-    "descriptionSourceUrl": "https://ashevillemusichall.com/event/kid-blast-and-the-blasters/the-one-stop/"
-  },
-  {
     "act": "Billy Jonas Band “Welcome the New Year!” Family Concert",
     "date": "2026-12-31",
     "time": "1:00 PM",
@@ -3034,6 +2866,42 @@
     "url": "https://www.thegreyeagle.com/event/billy-jonas-band-welcome-the-new-year-family-concert-3/grey-eagle-music-hall/asheville-north-carolina/",
     "description": "Bring the family, and welcome THE NEW YEAR with a 1pm afternoon show on December 31st! The Billy Jonas Band loves to engage and delight both young and adult audiences. Whether performing for adults, families, school groups, faith communities, or a mix, they strive for a musical excellence that inspires, entertains, and moves people literally and figuratively. With \"wild-winded word magic\" (Dirty Linen Magazine), homemade \"industrial re-percussion\" instruments, exquisite 3 and 4-part vocal harmonies, plus guitar and bass, they love to create community through song and story. …",
     "descriptionSourceUrl": "https://www.thegreyeagle.com/event/billy-jonas-band-welcome-the-new-year-family-concert-3/grey-eagle-music-hall/asheville-north-carolina/"
+  },
+  {
+    "act": "Charlotte Hornets vs. San Antonio Spurs",
+    "date": "2026-12-31",
+    "time": "1:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$29 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
+    "descriptionSourceUrl": "https://charlotte.events/venue/spectrum-center/"
+  },
+  {
+    "act": "New Year's Eve Celebration with Voltage Brothers (Late Show)",
+    "date": "2026-12-31",
+    "time": "10:00 PM",
+    "venue": "Middle C Jazz",
+    "city": "charlotte",
+    "genre": null,
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Domocile Night 1",
+    "date": "2026-12-31",
+    "time": "10:00 PM",
+    "venue": "The One Stop",
+    "city": "asheville",
+    "genre": null,
+    "price": null,
+    "url": "https://ashevillemusichall.com/event/domocile-night-1/the-one-stop/",
+    "description": "Domocile (Domo) is a high-energy jamtronic quartet, hailing from Wilmington, NC (Chase Farnitano - Guitar/Ableton, Wolf Lampke - Keys, Brandon Bales - Bass, Will Walter - Drums). Inspired by acts such as STS9, Papadosio, and The New Deal, Domo fuses live-house, DnB, jam and funk to create an epic dance party. Known for their mesmerizing live performances, Domo has supported high-octane jam acts such as Papadosio, Big Something, Spafford, Octave Cat and Jimkata, and played late-night sets at festivals including Shakori Hills, Casual Campout and Mantrabash. …",
+    "descriptionSourceUrl": "https://ashevillemusichall.com/event/domocile-night-1/the-one-stop/"
   },
   {
     "act": "Jerry's Dead Thursdays",
@@ -3216,28 +3084,16 @@
     "descriptionSourceUrl": "https://oklawahabrewing.com/event/new-years-eve-with-abbey-elmore-band/"
   },
   {
-    "act": "New Year's Eve Celebration with Voltage Brothers (Late Show)",
+    "act": "New Year&#8217;s Eve with Abbey Elmore Band!!",
     "date": "2026-12-31",
-    "time": "10:00 PM",
-    "venue": "Middle C Jazz",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://middlecjazz.com/events/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Domocile Night 1",
-    "date": "2026-12-31",
-    "time": "10:00 PM",
-    "venue": "The One Stop",
+    "time": "9:30 PM",
+    "venue": "Oklawaha Brewing",
     "city": "asheville",
     "genre": null,
-    "price": null,
-    "url": "https://ashevillemusichall.com/event/domocile-night-1/the-one-stop/",
-    "description": "Domocile (Domo) is a high-energy jamtronic quartet, hailing from Wilmington, NC (Chase Farnitano - Guitar/Ableton, Wolf Lampke - Keys, Brandon Bales - Bass, Will Walter - Drums). Inspired by acts such as STS9, Papadosio, and The New Deal, Domo fuses live-house, DnB, jam and funk to create an epic dance party. Known for their mesmerizing live performances, Domo has supported high-octane jam acts such as Papadosio, Big Something, Spafford, Octave Cat and Jimkata, and played late-night sets at festivals including Shakori Hills, Casual Campout and Mantrabash. …",
-    "descriptionSourceUrl": "https://ashevillemusichall.com/event/domocile-night-1/the-one-stop/"
+    "price": "$15",
+    "url": "https://oklawahabrewing.com/event/new-years-eve-with-abbey-elmore-band/",
+    "description": "Ring in the new year with Abbey Elmore Band! Music starts @9:30! $15 cover! Balloon drop and champagne toast @ midnight! \\n",
+    "descriptionSourceUrl": "https://oklawahabrewing.com/event/new-years-eve-with-abbey-elmore-band/"
   },
   {
     "act": "Phuncle Sam (Daytime Show)",
@@ -3250,6 +3106,18 @@
     "url": "https://pisgahbrewing.com/event/phuncle-sam-daytime-show/taproom-stage/black-mountain-north-carolina/",
     "description": null,
     "descriptionSourceUrl": null
+  },
+  {
+    "act": "Domocile Night 2",
+    "date": "2027-01-01",
+    "time": "10:00 PM",
+    "venue": "The One Stop",
+    "city": "asheville",
+    "genre": null,
+    "price": null,
+    "url": "https://ashevillemusichall.com/event/domocile-night-2/the-one-stop/",
+    "description": "Domocile (Domo) is a high-energy jamtronic quartet, hailing from Wilmington, NC (Chase Farnitano - Guitar/Ableton, Wolf Lampke - Keys, Brandon Bales - Bass, Will Walter - Drums). Inspired by acts such as STS9, Papadosio, and The New Deal, Domo fuses live-house, DnB, jam and funk to create an epic dance party. Known for their mesmerizing live performances, Domo has supported high-octane jam acts such as Papadosio, Big Something, Spafford, Octave Cat and Jimkata, and played late-night sets at festivals including Shakori Hills, Casual Campout and Mantrabash. …",
+    "descriptionSourceUrl": "https://ashevillemusichall.com/event/domocile-night-2/the-one-stop/"
   },
   {
     "act": "Ra'shad The Blues Kid",
@@ -3300,16 +3168,28 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Domocile Night 2",
-    "date": "2027-01-01",
-    "time": "10:00 PM",
-    "venue": "The One Stop",
-    "city": "asheville",
+    "act": "Terence Young",
+    "date": "2027-01-02",
+    "time": null,
+    "venue": "Middle C Jazz",
+    "city": "charlotte",
     "genre": null,
     "price": null,
-    "url": "https://ashevillemusichall.com/event/domocile-night-2/the-one-stop/",
-    "description": "Domocile (Domo) is a high-energy jamtronic quartet, hailing from Wilmington, NC (Chase Farnitano - Guitar/Ableton, Wolf Lampke - Keys, Brandon Bales - Bass, Will Walter - Drums). Inspired by acts such as STS9, Papadosio, and The New Deal, Domo fuses live-house, DnB, jam and funk to create an epic dance party. Known for their mesmerizing live performances, Domo has supported high-octane jam acts such as Papadosio, Big Something, Spafford, Octave Cat and Jimkata, and played late-night sets at festivals including Shakori Hills, Casual Campout and Mantrabash. …",
-    "descriptionSourceUrl": "https://ashevillemusichall.com/event/domocile-night-2/the-one-stop/"
+    "url": "https://middlecjazz.com/events/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Charlotte Hornets vs. Cleveland Cavaliers",
+    "date": "2027-01-02",
+    "time": "1:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$9 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
+    "descriptionSourceUrl": "https://charlotte.events/venue/spectrum-center/"
   },
   {
     "act": "Jazz Brunch",
@@ -3408,14 +3288,14 @@
     "descriptionSourceUrl": "https://musicbrainz.org/artist/5d23d7c7-cb9f-414d-8ae9-38c5a5166909"
   },
   {
-    "act": "Terence Young",
-    "date": "2027-01-02",
+    "act": "This Island Earth with Sowing, FFO: Chillin, Blush & Lawn Enforcement",
+    "date": "2027-01-03",
     "time": null,
-    "venue": "Middle C Jazz",
+    "venue": "The Milestone",
     "city": "charlotte",
     "genre": null,
     "price": null,
-    "url": "https://middlecjazz.com/events/",
+    "url": "https://themilestone.club/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -3452,18 +3332,6 @@
     "genre": null,
     "price": null,
     "url": "http://eightyeightsclt.com/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "This Island Earth with Sowing, FFO: Chillin, Blush & Lawn Enforcement",
-    "date": "2027-01-03",
-    "time": null,
-    "venue": "The Milestone",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://themilestone.club/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -3526,6 +3394,18 @@
     "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
     "description": null,
     "descriptionSourceUrl": null
+  },
+  {
+    "act": "Charlotte Hornets vs. Atlanta Hawks",
+    "date": "2027-01-05",
+    "time": "7:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$4 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
+    "descriptionSourceUrl": "https://charlotte.events/venue/spectrum-center/"
   },
   {
     "act": "Saylor Brothers Jamgrass Wednesdays",
@@ -3612,6 +3492,18 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Charlotte Hornets vs. Denver Nuggets",
+    "date": "2027-01-07",
+    "time": "7:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$5 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
+    "descriptionSourceUrl": "https://charlotte.events/venue/spectrum-center/"
+  },
+  {
     "act": "Dueling Pianos",
     "date": "2027-01-07",
     "time": "8:00 PM",
@@ -3620,6 +3512,18 @@
     "genre": null,
     "price": "$10 cover",
     "url": "http://eightyeightsclt.com/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "JAVA BAND",
+    "date": "2027-01-08",
+    "time": null,
+    "venue": "Middle C Jazz",
+    "city": "charlotte",
+    "genre": null,
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -3720,16 +3624,16 @@
     "descriptionSourceUrl": "https://www.staticagenc.com/events/perfect-nails-noise-nomads-brett-naucke-chad-beattie"
   },
   {
-    "act": "JAVA BAND",
-    "date": "2027-01-08",
-    "time": null,
-    "venue": "Middle C Jazz",
-    "city": "charlotte",
+    "act": "Pressley Laton",
+    "date": "2027-01-09",
+    "time": "10:00 PM",
+    "venue": "The One Stop",
+    "city": "asheville",
     "genre": null,
     "price": null,
-    "url": "https://middlecjazz.com/events/",
-    "description": null,
-    "descriptionSourceUrl": null
+    "url": "https://ashevillemusichall.com/event/pressley-laton/the-one-stop/",
+    "description": "Winner of the 2026 MerleFest Band Contest, Pressley Laton is an alternative-country and roots-rock artist based in the Blue Ridge Mountain town of Boone, North Carolina. She crafts character-driven songs filled with nuanced observations and irreverent humor about small-town living and the peculiarities of existence. Combining colorful lyricism with a sound rooted in country, Southern rock, and blues, Laton and her band have performed at festivals including MerleFest, AVL Sounds Fest, Boonerang Music & Arts Festival, and Confluence Music Fest. …",
+    "descriptionSourceUrl": "https://ashevillemusichall.com/event/pressley-laton/the-one-stop/"
   },
   {
     "act": "Jazz Brunch",
@@ -3742,6 +3646,18 @@
     "url": "https://www.frenchbroadbrewery.com/events/jazz-brunch-3-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-2026-08-01-2026-08-08-2026-08-02-2027-01-09/",
     "description": "Saturdays just got a whole lot more exciting here in the taproom! We’ll have an extra special brunch menu, craft beer, mimosas, and of course, beer-mosas, all alongside jazz music from the talented jazz fusion trio, “Four Peanuts”.",
     "descriptionSourceUrl": "https://www.frenchbroadbrewery.com/events/jazz-brunch-3-2026-05-02-2026-05-09-2026-05-16-2026-05-23-2026-05-30-2026-06-06-2026-06-13-2026-06-20-2026-06-27-2026-07-04-2026-07-11-2026-07-18-2026-07-25-2026-08-01-2026-08-08-2026-08-05-2026-12-12/"
+  },
+  {
+    "act": "Hot Wheels Monster Trucks Live Color Bash",
+    "date": "2027-01-09",
+    "time": "12:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$46 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": null,
+    "descriptionSourceUrl": null
   },
   {
     "act": "Live Music Saturday",
@@ -3840,16 +3756,16 @@
     "descriptionSourceUrl": "https://www.staticagenc.com/events/halogi-weight-shift-fleeting-forms"
   },
   {
-    "act": "Pressley Laton",
-    "date": "2027-01-09",
-    "time": "10:00 PM",
-    "venue": "The One Stop",
-    "city": "asheville",
+    "act": "Hot Wheels Monster Trucks Live Color Bash",
+    "date": "2027-01-10",
+    "time": "2:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
     "genre": null,
-    "price": null,
-    "url": "https://ashevillemusichall.com/event/pressley-laton/the-one-stop/",
-    "description": "Winner of the 2026 MerleFest Band Contest, Pressley Laton is an alternative-country and roots-rock artist based in the Blue Ridge Mountain town of Boone, North Carolina. She crafts character-driven songs filled with nuanced observations and irreverent humor about small-town living and the peculiarities of existence. Combining colorful lyricism with a sound rooted in country, Southern rock, and blues, Laton and her band have performed at festivals including MerleFest, AVL Sounds Fest, Boonerang Music & Arts Festival, and Confluence Music Fest. …",
-    "descriptionSourceUrl": "https://ashevillemusichall.com/event/pressley-laton/the-one-stop/"
+    "price": "$46 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": null,
+    "descriptionSourceUrl": null
   },
   {
     "act": "Reggae Sunday with Chalwa",
@@ -4116,6 +4032,18 @@
     "descriptionSourceUrl": "https://www.staticagenc.com/events/hirs-collective-otay-oni-consumer-culture"
   },
   {
+    "act": "Emma Nissen",
+    "date": "2027-01-15",
+    "time": null,
+    "venue": "Middle C Jazz",
+    "city": "charlotte",
+    "genre": null,
+    "price": null,
+    "url": "https://middlecjazz.com/events/",
+    "description": "Emma Nissen is a musician from Utah. MusicBrainz tags: contemporary jazz, jazz.",
+    "descriptionSourceUrl": "https://musicbrainz.org/artist/9f084f8c-b94a-42bc-9237-7573f26f4695"
+  },
+  {
     "act": "BOOZEWA",
     "date": "2027-01-15",
     "time": "7:00 PM",
@@ -4236,16 +4164,16 @@
     "descriptionSourceUrl": "https://www.staticagenc.com/events/mcawesome-penny-loafer-blithe"
   },
   {
-    "act": "Emma Nissen",
-    "date": "2027-01-15",
+    "act": "ENTER THE CHAMBER with Breaking Cypher, Open Hip-Hop Style Cypher",
+    "date": "2027-01-16",
     "time": null,
-    "venue": "Middle C Jazz",
+    "venue": "Snug Harbor",
     "city": "charlotte",
     "genre": null,
     "price": null,
-    "url": "https://middlecjazz.com/events/",
-    "description": "Emma Nissen is a musician from Utah. MusicBrainz tags: contemporary jazz, jazz.",
-    "descriptionSourceUrl": "https://musicbrainz.org/artist/9f084f8c-b94a-42bc-9237-7573f26f4695"
+    "url": "https://ci.ovationtix.com/36423/production/1296087?performanceId=11888916",
+    "description": null,
+    "descriptionSourceUrl": null
   },
   {
     "act": "Jazz Brunch",
@@ -4340,18 +4268,6 @@
     "genre": "Experimental pop",
     "price": "$10",
     "url": "https://www.staticagenc.com/events/people-who-care-dials-dials-dials-workplace",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "ENTER THE CHAMBER with Breaking Cypher, Open Hip-Hop Style Cypher",
-    "date": "2027-01-16",
-    "time": null,
-    "venue": "Snug Harbor",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://ci.ovationtix.com/36423/production/1296087?performanceId=11888916",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -4604,6 +4520,18 @@
     "genre": null,
     "price": null,
     "url": "https://themilestone.club/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Charlotte Hornets vs. Houston Rockets",
+    "date": "2027-01-22",
+    "time": "7:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$7 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -4932,6 +4860,18 @@
     "descriptionSourceUrl": "https://www.frenchbroadbrewery.com/events/alex-bazemore-friends-2-2026-02-23-2026-03-02-2026-03-09-2026-03-16-2026-03-23-2026-03-30-2026-04-06-2026-04-13-2026-04-20-2026-04-27-2026-05-04-2026-05-11-2026-05-18-2026-05-25-2026-06-07-2026-12-14/"
   },
   {
+    "act": "Charlotte Hornets vs. Orlando Magic",
+    "date": "2027-01-25",
+    "time": "7:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$4 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
+    "descriptionSourceUrl": "https://charlotte.events/venue/spectrum-center/"
+  },
+  {
     "act": "Find Your Muse Open MIC featuring Slow Parade",
     "date": "2027-01-25",
     "time": "7:30 PM",
@@ -5124,6 +5064,18 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "The Retrograde - Come Around Again Tour with Von Attica",
+    "date": "2027-01-29",
+    "time": "10:30 PM",
+    "venue": "The Evening Muse",
+    "city": "charlotte",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Wolves in the Throne Room",
     "date": "2027-01-29",
     "time": "7:00 PM",
@@ -5240,18 +5192,6 @@
     "genre": null,
     "price": null,
     "url": "https://ashevillemusichall.com/event/chicago-farmer-and-ed-jurdi/asheville-music-hall-live-music/",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "The Retrograde - Come Around Again Tour with Von Attica",
-    "date": "2027-01-29",
-    "time": "10:30 PM",
-    "venue": "The Evening Muse",
-    "city": "charlotte",
-    "genre": null,
-    "price": "Free",
-    "url": "https://www.eventbrite.com/cc/january-2027-4868964/",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -5448,6 +5388,18 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Charlotte Hornets vs. Los Angeles Lakers",
+    "date": "2027-01-31",
+    "time": "7:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$29 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "An Evening with Willi Carlisle - Golden Dragon Buffet Tour (SOLD OUT)",
     "date": "2027-01-31",
     "time": "7:30 PM",
@@ -5616,6 +5568,18 @@
     "descriptionSourceUrl": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse"
   },
   {
+    "act": "Jon Stickley Trio",
+    "date": "2027-02-04",
+    "time": "11:30 PM",
+    "venue": "Asheville Music Hall",
+    "city": "asheville",
+    "genre": null,
+    "price": null,
+    "url": "https://ashevillemusichall.com/event/jon-stickley-trio/asheville-music-hall-live-music/",
+    "description": "Jon Stickley Trio is a genre-defying and cinematic instrumental trio whose deep grooves, innovative flatpicking and sultry-spacy violin moves the listener’s head, heart, and feet. “It’s not your father’s acoustic-guitar music, Instead Stickley’s Martin churns out a mixture of bluegrass, Chuck Berry, metal, prog, grunge, and assorted other genres—all thoroughly integrated into a personal style,” -Guitar Player Magazine. …",
+    "descriptionSourceUrl": "https://ashevillemusichall.com/event/jon-stickley-trio/asheville-music-hall-live-music/"
+  },
+  {
     "act": "Jerry's Dead Thursdays",
     "date": "2027-02-04",
     "time": "6:00 PM",
@@ -5650,6 +5614,18 @@
     "url": "https://www.harrahscherokeecenterasheville.com/events/2027-billy-strings-1/",
     "description": "Billy Strings' Winter 2027 Tour is coming to the ExploreAsheville. com Arena at Harrah's Cherokee Center - Asheville on Feb 4-6 and 8-9.",
     "descriptionSourceUrl": "https://www.harrahscherokeecenterasheville.com/events/2027-billy-strings-1/"
+  },
+  {
+    "act": "Charlotte Hornets vs. Boston Celtics",
+    "date": "2027-02-04",
+    "time": "7:30 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$12 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": null,
+    "descriptionSourceUrl": null
   },
   {
     "act": "Dueling Pianos",
@@ -5700,16 +5676,40 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Jon Stickley Trio",
-    "date": "2027-02-04",
-    "time": "11:30 PM",
-    "venue": "Asheville Music Hall",
+    "act": "Lua Flora with Ramblewood",
+    "date": "2027-02-05",
+    "time": "10:30 PM",
+    "venue": "The Evening Muse",
+    "city": "charlotte",
+    "genre": null,
+    "price": "Free",
+    "url": "https://www.eventbrite.com/cc/february-2027-4884070?aff=odclrlmcfto",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "65 North Pickers - Billy Strings After Party",
+    "date": "2027-02-05",
+    "time": "11:00 PM",
+    "venue": "Eulogy",
     "city": "asheville",
     "genre": null,
-    "price": null,
-    "url": "https://ashevillemusichall.com/event/jon-stickley-trio/asheville-music-hall-live-music/",
-    "description": "Jon Stickley Trio is a genre-defying and cinematic instrumental trio whose deep grooves, innovative flatpicking and sultry-spacy violin moves the listener’s head, heart, and feet. “It’s not your father’s acoustic-guitar music, Instead Stickley’s Martin churns out a mixture of bluegrass, Chuck Berry, metal, prog, grunge, and assorted other genres—all thoroughly integrated into a personal style,” -Guitar Player Magazine. …",
-    "descriptionSourceUrl": "https://ashevillemusichall.com/event/jon-stickley-trio/asheville-music-hall-live-music/"
+    "price": "$25.35",
+    "url": "https://dice.fm/event/6ab46598697fd600010261dd",
+    "description": "65 North Pickers are a high-energy, bluegrass, quartet that fuses the drive of traditional bluegrass with the exploratory spirit of jam band improvisation. Made up of Jake (mandolin), Nate (banjo), Quinton (guitar), and Tali (bass) – they are renowned for their lightning-fast picking and impressive spontaneity. Their performances feature incredible original compositions that merge bluegrass with the nostalgic vibes of classic festival music, where the essence of the Grateful Dead meets the psychedelic flair of Jimi Hendrix. …",
+    "descriptionSourceUrl": "https://dice.fm/event/6ab46598697fd600010261dd"
+  },
+  {
+    "act": "Charlotte Hornets vs. Golden State Warriors",
+    "date": "2027-02-05",
+    "time": "7:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$54 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": null,
+    "descriptionSourceUrl": null
   },
   {
     "act": "Michigander w/ Young Ritual",
@@ -5808,8 +5808,20 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Lua Flora with Ramblewood",
-    "date": "2027-02-05",
+    "act": "Radish",
+    "date": "2027-02-06",
+    "time": "10:00 PM",
+    "venue": "The One Stop",
+    "city": "asheville",
+    "genre": null,
+    "price": null,
+    "url": "https://ashevillemusichall.com/event/radish-2/the-one-stop/",
+    "description": "Radish is a self-proclaimed “bluegrass-ish” string band from Baltimore. They are known to blur the lines of traditional bluegrass with a repertoire that spans from old-school to contemporary, and a knack for throwing avant-garde improvisation in the mix. With a line-up including Chris Ackerman (bass), Sam Allen (banjo), Sam Cochran (guitar), Wyatt Graham (mandolin), and Matthew Zuckerman (dobro); their wide array of influences creates a unique and versatile ensemble. Their debut self-titled album is out now everywhere you can stream music. …",
+    "descriptionSourceUrl": "https://ashevillemusichall.com/event/radish-2/the-one-stop/"
+  },
+  {
+    "act": "Bakalao Stars with Rastacoustic",
+    "date": "2027-02-06",
     "time": "10:30 PM",
     "venue": "The Evening Muse",
     "city": "charlotte",
@@ -5820,16 +5832,16 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "65 North Pickers - Billy Strings After Party",
-    "date": "2027-02-05",
+    "act": "Spackler’s BentGrass: A rare super group.  Billy After Party",
+    "date": "2027-02-06",
     "time": "11:00 PM",
-    "venue": "Eulogy",
+    "venue": "Asheville Music Hall",
     "city": "asheville",
     "genre": null,
-    "price": "$25.35",
-    "url": "https://dice.fm/event/6ab46598697fd600010261dd",
-    "description": "65 North Pickers are a high-energy, bluegrass, quartet that fuses the drive of traditional bluegrass with the exploratory spirit of jam band improvisation. Made up of Jake (mandolin), Nate (banjo), Quinton (guitar), and Tali (bass) – they are renowned for their lightning-fast picking and impressive spontaneity. Their performances feature incredible original compositions that merge bluegrass with the nostalgic vibes of classic festival music, where the essence of the Grateful Dead meets the psychedelic flair of Jimi Hendrix. …",
-    "descriptionSourceUrl": "https://dice.fm/event/6ab46598697fd600010261dd"
+    "price": null,
+    "url": "https://ashevillemusichall.com/event/spacklers-bentgrass-a-rare-super-group-billy-after-party/asheville-music-hall-live-music/",
+    "description": "Rare super group here! “Spackler’s BentGrass”, while mostly being a great name, is also a vessel for musicians/friends who can turn the name and concept into a living entity. The concept and entity being fun! The name is derived from Bill Murray’s beloved character, Carl Spackler, the squirrelly greenskeeper in Caddyshack. He made his own kinda grass, you know.",
+    "descriptionSourceUrl": "https://ashevillemusichall.com/event/spacklers-bentgrass-a-rare-super-group-billy-after-party/asheville-music-hall-live-music/"
   },
   {
     "act": "Jazz Brunch",
@@ -5976,40 +5988,16 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "Radish",
-    "date": "2027-02-06",
+    "act": "Keith Allen Circus",
+    "date": "2027-02-07",
     "time": "10:00 PM",
     "venue": "The One Stop",
     "city": "asheville",
     "genre": null,
     "price": null,
-    "url": "https://ashevillemusichall.com/event/radish-2/the-one-stop/",
-    "description": "Radish is a self-proclaimed “bluegrass-ish” string band from Baltimore. They are known to blur the lines of traditional bluegrass with a repertoire that spans from old-school to contemporary, and a knack for throwing avant-garde improvisation in the mix. With a line-up including Chris Ackerman (bass), Sam Allen (banjo), Sam Cochran (guitar), Wyatt Graham (mandolin), and Matthew Zuckerman (dobro); their wide array of influences creates a unique and versatile ensemble. Their debut self-titled album is out now everywhere you can stream music. …",
-    "descriptionSourceUrl": "https://ashevillemusichall.com/event/radish-2/the-one-stop/"
-  },
-  {
-    "act": "Bakalao Stars with Rastacoustic",
-    "date": "2027-02-06",
-    "time": "10:30 PM",
-    "venue": "The Evening Muse",
-    "city": "charlotte",
-    "genre": null,
-    "price": "Free",
-    "url": "https://www.eventbrite.com/cc/february-2027-4884070?aff=odclrlmcfto",
-    "description": null,
-    "descriptionSourceUrl": null
-  },
-  {
-    "act": "Spackler’s BentGrass: A rare super group.  Billy After Party",
-    "date": "2027-02-06",
-    "time": "11:00 PM",
-    "venue": "Asheville Music Hall",
-    "city": "asheville",
-    "genre": null,
-    "price": null,
-    "url": "https://ashevillemusichall.com/event/spacklers-bentgrass-a-rare-super-group-billy-after-party/asheville-music-hall-live-music/",
-    "description": "Rare super group here! “Spackler’s BentGrass”, while mostly being a great name, is also a vessel for musicians/friends who can turn the name and concept into a living entity. The concept and entity being fun! The name is derived from Bill Murray’s beloved character, Carl Spackler, the squirrelly greenskeeper in Caddyshack. He made his own kinda grass, you know.",
-    "descriptionSourceUrl": "https://ashevillemusichall.com/event/spacklers-bentgrass-a-rare-super-group-billy-after-party/asheville-music-hall-live-music/"
+    "url": "https://ashevillemusichall.com/event/keith-allen-circus-2/the-one-stop/",
+    "description": "The Keith Allen Circus is exactly what it sounds like. A high flying, death defying, trapeze act of sound led by multi-instrumentalist, vocalist and ringmaster, Keith Allen, with Kevin Purcell (Drums/Keyboards), Jonathon Sale (Bass), and Bradley Turner (Guitar) The original music blends styles of dark rock and jam (Pink Floyd & Widespread Panic), and catchy psychedelic electro-pop (Gorillaz & Tame Impala) with Keith's own unique compositional and improvisational style, developed from 20 years playing with The Mantras. …",
+    "descriptionSourceUrl": "https://ashevillemusichall.com/event/keith-allen-circus-2/the-one-stop/"
   },
   {
     "act": "Reggae Sunday with Chalwa",
@@ -6108,16 +6096,16 @@
     "descriptionSourceUrl": "https://theorangepeel.net/event/zoso-the-ultimate-led-zeppelin-experience-5/the-orange-peel/asheville-north-carolina/"
   },
   {
-    "act": "Keith Allen Circus",
-    "date": "2027-02-07",
-    "time": "10:00 PM",
-    "venue": "The One Stop",
+    "act": "The Captain Midnight Band",
+    "date": "2027-02-08",
+    "time": "11:30 PM",
+    "venue": "Asheville Music Hall",
     "city": "asheville",
     "genre": null,
     "price": null,
-    "url": "https://ashevillemusichall.com/event/keith-allen-circus-2/the-one-stop/",
-    "description": "The Keith Allen Circus is exactly what it sounds like. A high flying, death defying, trapeze act of sound led by multi-instrumentalist, vocalist and ringmaster, Keith Allen, with Kevin Purcell (Drums/Keyboards), Jonathon Sale (Bass), and Bradley Turner (Guitar) The original music blends styles of dark rock and jam (Pink Floyd & Widespread Panic), and catchy psychedelic electro-pop (Gorillaz & Tame Impala) with Keith's own unique compositional and improvisational style, developed from 20 years playing with The Mantras. …",
-    "descriptionSourceUrl": "https://ashevillemusichall.com/event/keith-allen-circus-2/the-one-stop/"
+    "url": "https://ashevillemusichall.com/event/the-captain-midnight-band/asheville-music-hall-live-music/",
+    "description": "The Captain Midnight Band is the world’s foremost purveyor of “Waterbed Rock & Roll” - a unique hybrid of Jam/Rock/R&B with a heavy emphasis on showmanship and humor. Formed in New Orleans and based in Nashville, the band pays homage to both music meccas, straddling the line between polished and greasy, slick and slippery, with an unrelenting commitment to dazzling the earholes and eyeballs of everyone in the vicinity of their vibration. …",
+    "descriptionSourceUrl": "https://ashevillemusichall.com/event/the-captain-midnight-band/asheville-music-hall-live-music/"
   },
   {
     "act": "Alex Bazemore & Friends",
@@ -6156,30 +6144,6 @@
     "descriptionSourceUrl": null
   },
   {
-    "act": "The Captain Midnight Band",
-    "date": "2027-02-08",
-    "time": "11:30 PM",
-    "venue": "Asheville Music Hall",
-    "city": "asheville",
-    "genre": null,
-    "price": null,
-    "url": "https://ashevillemusichall.com/event/the-captain-midnight-band/asheville-music-hall-live-music/",
-    "description": "The Captain Midnight Band is the world’s foremost purveyor of “Waterbed Rock & Roll” - a unique hybrid of Jam/Rock/R&B with a heavy emphasis on showmanship and humor. Formed in New Orleans and based in Nashville, the band pays homage to both music meccas, straddling the line between polished and greasy, slick and slippery, with an unrelenting commitment to dazzling the earholes and eyeballs of everyone in the vicinity of their vibration. …",
-    "descriptionSourceUrl": "https://ashevillemusichall.com/event/the-captain-midnight-band/asheville-music-hall-live-music/"
-  },
-  {
-    "act": "Billy Strings",
-    "date": "2027-02-09",
-    "time": "7:30 PM",
-    "venue": "Harrah's Cherokee Center",
-    "city": "asheville",
-    "genre": null,
-    "price": null,
-    "url": "https://www.harrahscherokeecenterasheville.com/events/2027-billy-strings-5/",
-    "description": "Billy Strings' Winter 2027 Tour is coming to the ExploreAsheville. com Arena at Harrah's Cherokee Center - Asheville on Feb 4-6 and 8-9.",
-    "descriptionSourceUrl": "https://www.harrahscherokeecenterasheville.com/events/2027-billy-strings-1/"
-  },
-  {
     "act": "Sunnyside StringBand",
     "date": "2027-02-09",
     "time": "10:00 PM",
@@ -6202,6 +6166,18 @@
     "url": "https://ashevillemusichall.com/event/airshow-2/asheville-music-hall-live-music/",
     "description": "Airshow is a high-flying, Nashville-based jam band featuring a unique contrast of familiar acoustic and mind-bending electric sounds that transports listeners from a campfire picking-party to the outer reaches of the multiverse. Formed by longtime friends Cody Chelius (Mandolin / Vocals) and Steve Gallagher (Guitar / Vocals), the group’s lineup was completed with the addition of Bill Baker (Bass/ Vocals) and Alphonso Wesby (Drums/ Vocals). …",
     "descriptionSourceUrl": "https://ashevillemusichall.com/event/airshow-2/asheville-music-hall-live-music/"
+  },
+  {
+    "act": "Billy Strings",
+    "date": "2027-02-09",
+    "time": "7:30 PM",
+    "venue": "Harrah's Cherokee Center",
+    "city": "asheville",
+    "genre": null,
+    "price": null,
+    "url": "https://www.harrahscherokeecenterasheville.com/events/2027-billy-strings-5/",
+    "description": "Billy Strings' Winter 2027 Tour is coming to the ExploreAsheville. com Arena at Harrah's Cherokee Center - Asheville on Feb 4-6 and 8-9.",
+    "descriptionSourceUrl": "https://www.harrahscherokeecenterasheville.com/events/2027-billy-strings-1/"
   },
   {
     "act": "Saylor Brothers Jamgrass Wednesdays",
@@ -6252,16 +6228,16 @@
     "descriptionSourceUrl": "https://www.frenchbroadbrewery.com/events/jerrys-dead-thursdays-3-2026-05-07-2026-05-14-2026-05-21-2026-05-28-2026-06-04-2026-06-11-2026-06-18-2026-06-25-2026-07-02-2026-07-09-2026-07-16-2026-07-23-2026-07-30-2026-08-06-2026-08-10-2026-12-17/"
   },
   {
-    "act": "49 Winchester with Pony Bradshaw",
-    "date": "2027-02-12",
-    "time": "8:00 PM",
-    "venue": "The Orange Peel",
-    "city": "asheville",
+    "act": "Charlotte Hornets vs. Milwaukee Bucks",
+    "date": "2027-02-11",
+    "time": "7:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
     "genre": null,
-    "price": null,
-    "url": "https://theorangepeel.net/event/49-winchester-2/the-orange-peel/asheville-north-carolina/",
-    "description": "49 Winchester are an American country rock band consisting of Isaac Gibson, Bus Shelton, Chase Chafin, Noah Patrick, Tim Hall, and Justin Louthian.",
-    "descriptionSourceUrl": "https://en.wikipedia.org/wiki/49_Winchester"
+    "price": "$14 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": null,
+    "descriptionSourceUrl": null
   },
   {
     "act": "THE MARCH VIOLETS with Dusty Gannon, The Agonal Gasps, Feyleux",
@@ -6274,6 +6250,42 @@
     "url": "https://ci.ovationtix.com/36423/production/1296125?performanceId=11889047",
     "description": "The March Violets is a music group from United Kingdom, active since 1981. MusicBrainz tags: gothic rock, goth, goth rock.",
     "descriptionSourceUrl": "https://musicbrainz.org/artist/0d217f85-f007-4643-a543-047949661d10"
+  },
+  {
+    "act": "49 Winchester with Pony Bradshaw",
+    "date": "2027-02-12",
+    "time": "8:00 PM",
+    "venue": "The Orange Peel",
+    "city": "asheville",
+    "genre": null,
+    "price": null,
+    "url": "https://theorangepeel.net/event/49-winchester-2/the-orange-peel/asheville-north-carolina/",
+    "description": "49 Winchester are an American country rock band consisting of Isaac Gibson, Bus Shelton, Chase Chafin, Noah Patrick, Tim Hall, and Justin Louthian.",
+    "descriptionSourceUrl": "https://en.wikipedia.org/wiki/49_Winchester"
+  },
+  {
+    "act": "The Steppers",
+    "date": "2027-02-13",
+    "time": "10:00 PM",
+    "venue": "The One Stop",
+    "city": "asheville",
+    "genre": null,
+    "price": null,
+    "url": "https://ashevillemusichall.com/event/the-steppers-4/the-one-stop/",
+    "description": "The Steppers are a fast-picking, hard-driving, mind-bending psychedelic string band from Oklahoma City, OK. Blending bluegrass roots with the freewheeling energy of improvisational rock, funk, and folk, the trio of Theran Lantz (mandolin & vocals), Jake Tobey (guitar & vocals), and Zach Bozeman (bass & vocals) have built a sound that gleefully ignores genre lines while honoring the traditions that inspired them. …",
+    "descriptionSourceUrl": "https://ashevillemusichall.com/event/the-steppers-4/the-one-stop/"
+  },
+  {
+    "act": "Charlotte Hornets vs. Dallas Mavericks",
+    "date": "2027-02-13",
+    "time": "3:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$20 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": null,
+    "descriptionSourceUrl": null
   },
   {
     "act": "Deutsch & Thorn - Album Release Tour",
@@ -6348,16 +6360,16 @@
     "descriptionSourceUrl": "https://ashevillemusichall.com/event/the-wilder-blue/asheville-music-hall-live-music/"
   },
   {
-    "act": "The Steppers",
-    "date": "2027-02-13",
-    "time": "10:00 PM",
-    "venue": "The One Stop",
-    "city": "asheville",
+    "act": "Charlotte Hornets vs. Minnesota Timberwolves",
+    "date": "2027-02-15",
+    "time": "12:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
     "genre": null,
-    "price": null,
-    "url": "https://ashevillemusichall.com/event/the-steppers-4/the-one-stop/",
-    "description": "The Steppers are a fast-picking, hard-driving, mind-bending psychedelic string band from Oklahoma City, OK. Blending bluegrass roots with the freewheeling energy of improvisational rock, funk, and folk, the trio of Theran Lantz (mandolin & vocals), Jake Tobey (guitar & vocals), and Zach Bozeman (bass & vocals) have built a sound that gleefully ignores genre lines while honoring the traditions that inspired them. …",
-    "descriptionSourceUrl": "https://ashevillemusichall.com/event/the-steppers-4/the-one-stop/"
+    "price": "$20 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": null,
+    "descriptionSourceUrl": null
   },
   {
     "act": "RAYNES with TBA",
@@ -6384,6 +6396,18 @@
     "descriptionSourceUrl": "https://www.thegreyeagle.com/event/duane-betts-palmetto-motel/grey-eagle-music-hall/asheville-north-carolina/"
   },
   {
+    "act": "Charlotte Hornets vs. Toronto Raptors",
+    "date": "2027-02-17",
+    "time": "7:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$4 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
+    "descriptionSourceUrl": "https://charlotte.events/venue/spectrum-center/"
+  },
+  {
     "act": "Nick & Brew (Album Release)",
     "date": "2027-02-18",
     "time": "7:00 PM",
@@ -6408,6 +6432,30 @@
     "descriptionSourceUrl": "https://visulite.com/shows/details/showID/11133"
   },
   {
+    "act": "DUUNES with Vision Arcade, Outside Dog",
+    "date": "2027-02-19",
+    "time": null,
+    "venue": "Snug Harbor",
+    "city": "charlotte",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1294817?performanceId=11883127",
+    "description": "DUUNES is a musician from New York, active since 1998. MusicBrainz tags: alternative rock, indie rock, pop rock.",
+    "descriptionSourceUrl": "https://musicbrainz.org/artist/79b74183-3d20-441d-9c9e-cc46a933499a"
+  },
+  {
+    "act": "WWE: Smackdown",
+    "date": "2027-02-19",
+    "time": "7:30 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$49 - $319",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Amelia Day with bedrumor",
     "date": "2027-02-19",
     "time": "8:00 PM",
@@ -6430,18 +6478,6 @@
     "url": "https://visulite.com/shows/details/showID/11116",
     "description": "In the course of their 36 year history, Jupiter Coyote has played over five thousand shows, traveled everywhere and done just about everything a touring band can do. The innovative group has independently sold close to a million CDs, tens of thousands of downloads, and who knows how many bootlegs they cut loose to fans for free. JC is brand name, and a pioneering cornerstone in the jam band scene. They have been called the new twist in southern rock and they deliver it with a relaxed, worldly view. …",
     "descriptionSourceUrl": "https://visulite.com/shows/details/showID/11116"
-  },
-  {
-    "act": "DUUNES with Vision Arcade, Outside Dog",
-    "date": "2027-02-19",
-    "time": null,
-    "venue": "Snug Harbor",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://ci.ovationtix.com/36423/production/1294817?performanceId=11883127",
-    "description": "DUUNES is a musician from New York, active since 1998. MusicBrainz tags: alternative rock, indie rock, pop rock.",
-    "descriptionSourceUrl": "https://musicbrainz.org/artist/79b74183-3d20-441d-9c9e-cc46a933499a"
   },
   {
     "act": "Punch Brothers & Jeff Tweedy - PB&J Winter 2027 Tour",
@@ -6492,6 +6528,18 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Feid",
+    "date": "2027-02-20",
+    "time": "8:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$79 - $455",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "HerShe, Noetika, Soakk, Spirit Animal, and Pretty Feral",
     "date": "2027-02-20",
     "time": "9:00 PM",
@@ -6528,6 +6576,18 @@
     "descriptionSourceUrl": "https://en.wikipedia.org/wiki/Vacations_(band)"
   },
   {
+    "act": "SEAN DIAZ with Tiny City, Family Video",
+    "date": "2027-02-23",
+    "time": null,
+    "venue": "Snug Harbor",
+    "city": "charlotte",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1296249?performanceId=11889433",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Golden Folk Sessions",
     "date": "2027-02-23",
     "time": "7:00 PM",
@@ -6540,14 +6600,14 @@
     "descriptionSourceUrl": "https://www.thegreyeagle.com/event/golden-folk-sessions-23/grey-eagle-music-hall/asheville-north-carolina/"
   },
   {
-    "act": "SEAN DIAZ with Tiny City, Family Video",
-    "date": "2027-02-23",
+    "act": "ISTA with Dolly Creamer",
+    "date": "2027-02-24",
     "time": null,
     "venue": "Snug Harbor",
     "city": "charlotte",
     "genre": null,
     "price": null,
-    "url": "https://ci.ovationtix.com/36423/production/1296249?performanceId=11889433",
+    "url": "https://ci.ovationtix.com/36423/production/1296251?performanceId=11889435",
     "description": null,
     "descriptionSourceUrl": null
   },
@@ -6574,18 +6634,6 @@
     "url": "https://dice.fm/event/6aebc253d01f2300015265f2",
     "description": "The Body & Cel Genesis Tension, contradiction, curiosity, animosity and aAection; these are all as essential to the collaboration between The Body and Cel Genesis as are the drummers, the sounds of Trance music, of Distortion and of Electronica. Sonics delivered by voice, that carry the weight of experience and emotion, whose meaning bends to the vocalist’s intent. The idea to collaborate and make Whole Wide World was hatched on tour, with few parameters other than to use friendship, humility and each artist distinct processes to create music. …",
     "descriptionSourceUrl": "https://dice.fm/event/6aebc253d01f2300015265f2"
-  },
-  {
-    "act": "ISTA with Dolly Creamer",
-    "date": "2027-02-24",
-    "time": null,
-    "venue": "Snug Harbor",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://ci.ovationtix.com/36423/production/1296251?performanceId=11889435",
-    "description": null,
-    "descriptionSourceUrl": null
   },
   {
     "act": "EFFIN with AYCH",
@@ -6624,6 +6672,18 @@
     "descriptionSourceUrl": null
   },
   {
+    "act": "Gracie Abrams & Grace Ives",
+    "date": "2027-02-26",
+    "time": "8:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$46 - $387",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Andrew Scotchie: ‘Everyday Victories’ Album Release Show w/ Datrian Johnson + McKinney",
     "date": "2027-02-27",
     "time": "8:00 PM",
@@ -6658,6 +6718,30 @@
     "url": "https://visulite.com/shows/details/showID/11117",
     "description": "In 2024, Ashes & Arrows released their debut album, Chapter One: The Long Road North. The project marked a major step forward for the band, showcasing their signature blend of heartfelt songwriting and soaring harmonies. Their growing fanbase has followed them on tour across the U.S., where their heartfelt performances continue to leave lasting impressions. Their latest release, The Pointful Journey marks the next chapter in their evolving sound. With new music on the way and a clear creative vision, the band continues to push forward, rooted in honest songwriting and driven by connection.",
     "descriptionSourceUrl": "https://visulite.com/shows/details/showID/11117"
+  },
+  {
+    "act": "Gracie Abrams & Grace Ives",
+    "date": "2027-02-27",
+    "time": "8:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$60 - $387",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
+    "act": "Charlotte Hornets vs. Sacramento Kings",
+    "date": "2027-02-28",
+    "time": "7:00 PM",
+    "venue": "Spectrum Center",
+    "city": "charlotte",
+    "genre": null,
+    "price": "$5 - $273",
+    "url": "https://charlotte.events/venue/spectrum-center/",
+    "description": null,
+    "descriptionSourceUrl": null
   },
   {
     "act": "Remember Sports & Gladie",
@@ -6888,6 +6972,18 @@
     "descriptionSourceUrl": "https://en.wikipedia.org/wiki/Donna_the_Buffalo"
   },
   {
+    "act": "BANFF CENTRE MOUNTAIN FILM FESTIVAL",
+    "date": "2027-03-14",
+    "time": null,
+    "venue": "Visulite Theatre",
+    "city": "charlotte",
+    "genre": null,
+    "price": null,
+    "url": "https://visulite.com/shows/details/showID/11146",
+    "description": "In 1976 a tight-knit group of climbers and outdoor enthusiasts conceived The Banff Festival of Mountaineering Films. This one-day gathering eventually became “nine epic days”, and blossomed into the renowned international Festival it is today. Over 30 years ago, Banff Centre Mountain Film Festival began an outreach program to bring the Festival to other communities. This has become known as Banff Centre Mountain Film Festival World Tour. Like the first Festival in Banff, the Tour began small – three cities across Canada. …",
+    "descriptionSourceUrl": "https://visulite.com/shows/details/showID/11146"
+  },
+  {
     "act": "Sungazer with Button Masher",
     "date": "2027-03-14",
     "time": "8:00 PM",
@@ -6910,18 +7006,6 @@
     "url": "https://revivalavl.com/calendar",
     "description": "Paul Mark Cauthen (born 1985/1986) is an American singer-songwriter from East Texas. He started his music career in an Americana/indie folk rock duo called Sons of Fathers, before turning solo.",
     "descriptionSourceUrl": "https://en.wikipedia.org/wiki/Paul_Cauthen"
-  },
-  {
-    "act": "BANFF CENTRE MOUNTAIN FILM FESTIVAL",
-    "date": "2027-03-14",
-    "time": null,
-    "venue": "Visulite Theatre",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://visulite.com/shows/details/showID/11146",
-    "description": "In 1976 a tight-knit group of climbers and outdoor enthusiasts conceived The Banff Festival of Mountaineering Films. This one-day gathering eventually became “nine epic days”, and blossomed into the renowned international Festival it is today. Over 30 years ago, Banff Centre Mountain Film Festival began an outreach program to bring the Festival to other communities. This has become known as Banff Centre Mountain Film Festival World Tour. Like the first Festival in Banff, the Tour began small – three cities across Canada. …",
-    "descriptionSourceUrl": "https://visulite.com/shows/details/showID/11146"
   },
   {
     "act": "Golden Folk Sessions",
@@ -6972,6 +7056,18 @@
     "descriptionSourceUrl": "https://visulite.com/shows/details/showID/11109"
   },
   {
+    "act": "DONEFOR with ALYK, Laniidae",
+    "date": "2027-03-19",
+    "time": null,
+    "venue": "Snug Harbor",
+    "city": "charlotte",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1298506?performanceId=11897041",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Rose City Band w/ Glyders",
     "date": "2027-03-19",
     "time": "8:00 PM",
@@ -7018,18 +7114,6 @@
     "url": "https://ashevillemusichall.com/event/hot-like-mars-2/asheville-music-hall-live-music/",
     "description": "In November 2026, Hot Like Mars released its sophomore studio album, Worth The Wait, mixed by GRAMMY-winning engineer Michael H. Brauer (Coldplay, John Mayer). Celebrated with a sold-out hometown album release show and featured by JamBase and Grateful Web, the nine-track collection represents the band’s most accomplished studio effort to date, bringing its explosive live chemistry into sharper focus through infectious melodies, rich vocal harmonies, and deeply personal songwriting.",
     "descriptionSourceUrl": "https://ashevillemusichall.com/event/hot-like-mars-2/asheville-music-hall-live-music/"
-  },
-  {
-    "act": "DONEFOR with ALYK, Laniidae",
-    "date": "2027-03-19",
-    "time": null,
-    "venue": "Snug Harbor",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://ci.ovationtix.com/36423/production/1298506?performanceId=11897041",
-    "description": null,
-    "descriptionSourceUrl": null
   },
   {
     "act": "Mike Love (solo) – Music Is The Cure Tour",
@@ -7080,6 +7164,18 @@
     "descriptionSourceUrl": "https://en.wikipedia.org/wiki/Interpol_(band)"
   },
   {
+    "act": "VLAD HOLIDAY with Modern Cult",
+    "date": "2027-03-24",
+    "time": null,
+    "venue": "Snug Harbor",
+    "city": "charlotte",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1293562?performanceId=11878129",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Extermination Dismemberment w/ Organectomy, Vomit Forth & Necroticgorebeast",
     "date": "2027-03-24",
     "time": "7:00 PM",
@@ -7102,18 +7198,6 @@
     "url": "https://visulite.com/shows/details/showID/11092",
     "description": "Robert Jon & The Wreck bring their signature blend of Southern rock, blues, soul, and classic rock to the stage with a high-energy live show built on searing guitar work, soulful harmonies, deep grooves, and the undeniable chemistry of five musicians who have spent years on the road together. …",
     "descriptionSourceUrl": "https://visulite.com/shows/details/showID/11092"
-  },
-  {
-    "act": "VLAD HOLIDAY with Modern Cult",
-    "date": "2027-03-24",
-    "time": null,
-    "venue": "Snug Harbor",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://ci.ovationtix.com/36423/production/1293562?performanceId=11878129",
-    "description": null,
-    "descriptionSourceUrl": null
   },
   {
     "act": "DUG",
@@ -7452,6 +7536,18 @@
     "descriptionSourceUrl": "https://visulite.com/shows/details/showID/11114"
   },
   {
+    "act": "BABES IN CANYON with Camp Bedford, Smokey Brights",
+    "date": "2027-04-23",
+    "time": null,
+    "venue": "Snug Harbor",
+    "city": "charlotte",
+    "genre": null,
+    "price": null,
+    "url": "https://ci.ovationtix.com/36423/production/1295500?performanceId=11886259",
+    "description": null,
+    "descriptionSourceUrl": null
+  },
+  {
     "act": "Bôa with Starcleaner Reunion",
     "date": "2027-04-23",
     "time": "8:00 PM",
@@ -7474,18 +7570,6 @@
     "url": "https://visulite.com/shows/details/showID/11136",
     "description": "King Buffalo is the trio of vocalist/guitarist Sean McVay, bassist Dan Reynolds, and drummer Scott Donaldson. Since forming in 2013, the self-proclaimed “heavy psych” band has made its name via 5 Full-lengths, 4EPs, and tours with Clutch, Uncle Acid and the Deadbeats, All Them Witches, The Sword, and Elder.",
     "descriptionSourceUrl": "https://visulite.com/shows/details/showID/11136"
-  },
-  {
-    "act": "BABES IN CANYON with Camp Bedford, Smokey Brights",
-    "date": "2027-04-23",
-    "time": null,
-    "venue": "Snug Harbor",
-    "city": "charlotte",
-    "genre": null,
-    "price": null,
-    "url": "https://ci.ovationtix.com/36423/production/1295500?performanceId=11886259",
-    "description": null,
-    "descriptionSourceUrl": null
   },
   {
     "act": "Fruit Bats",
