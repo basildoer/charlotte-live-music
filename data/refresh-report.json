@@ -1,8 +1,8 @@
 {
-  "startedAt": "2026-12-12T05:17:55.804Z",
-  "chunk": 6,
+  "startedAt": "2026-12-12T08:38:21.400Z",
+  "chunk": 3,
   "chunks": 6,
-  "venuesChecked": 9,
+  "venuesChecked": 10,
   "perVenue": [
     {
       "venue": "Amor Artis Brewing",
@@ -24,6 +24,15 @@
     },
     {
       "venue": "Anne Springs Close Greenway (Summer Concert Series)",
+      "status": "unparsed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 3
+    },
+    {
+      "venue": "Asheville Yards Amphitheater",
       "status": "unparsed",
       "found": 0,
       "added": 0,
@@ -65,7 +74,7 @@
       "added": 6,
       "updated": 0,
       "error": null,
-      "chunk": 2
+      "chunk": 3
     },
     {
       "venue": "Eighty Eights",
@@ -92,6 +101,15 @@
       "added": 0,
       "updated": 0,
       "error": "HTTP 404",
+      "chunk": 3
+    },
+    {
+      "venue": "Harrah's Cherokee Center",
+      "status": "unparsed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
       "chunk": 3
     },
     {
@@ -173,7 +191,7 @@
       "added": 0,
       "updated": 0,
       "error": null,
-      "chunk": 2
+      "chunk": 3
     },
     {
       "venue": "Resident Culture Brewing",
@@ -183,6 +201,15 @@
       "updated": 0,
       "error": null,
       "chunk": 2
+    },
+    {
+      "venue": "Revival Asheville",
+      "status": "ok",
+      "found": 20,
+      "added": 2,
+      "updated": 0,
+      "error": null,
+      "chunk": 3
     },
     {
       "venue": "Snug Harbor",
@@ -241,7 +268,7 @@
     {
       "venue": "The Evening Muse",
       "status": "ok",
-      "found": 22,
+      "found": 17,
       "added": 8,
       "updated": 0,
       "error": null,
@@ -264,6 +291,15 @@
       "updated": 0,
       "error": null,
       "chunk": 1
+    },
+    {
+      "venue": "The One Stop",
+      "status": "ok",
+      "found": 41,
+      "added": 5,
+      "updated": 0,
+      "error": null,
+      "chunk": 3
     },
     {
       "venue": "The Underground",
@@ -294,12 +330,12 @@
     },
     {
       "venue": "Triple C Brewing",
-      "status": "unparsed",
-      "found": 0,
-      "added": 0,
+      "status": "ok",
+      "found": 6,
+      "added": 6,
       "updated": 0,
       "error": null,
-      "chunk": 1
+      "chunk": 3
     },
     {
       "venue": "U.S. National Whitewater Center",
@@ -338,10 +374,10 @@
       "chunk": 1
     }
   ],
-  "added": 23,
+  "added": 36,
   "updated": 0,
   "enriched": 7,
-  "droppedPast": 1,
+  "droppedPast": 14,
   "errors": [],
   "descriptionBackfill": {
     "checked": 8,
@@ -349,13 +385,13 @@
     "musicbrainz": 0,
     "none": 8,
     "ambiguous": 0,
-    "skippedCached": 194,
+    "skippedCached": 141,
     "filledShows": 0,
     "rejected": []
   },
   "clearedJunkDescriptions": 0,
-  "finishedAt": "2026-12-12T05:19:19.198Z",
-  "totalShows": 652,
+  "finishedAt": "2026-12-12T08:39:25.516Z",
+  "totalShows": 665,
   "enrichedByChunk": {
     "1": 2,
     "2": 0,
@@ -366,7 +402,7 @@
   "chunkRuns": {
     "1": "2026-12-11T20:14:49.167Z",
     "2": "2026-12-12T01:59:05.504Z",
-    "3": "2026-12-12T02:06:32.726Z",
+    "3": "2026-12-12T08:38:21.400Z",
     "4": "2026-12-10T19:39:35.151Z",
     "6": "2026-12-12T05:17:55.804Z"
   }
