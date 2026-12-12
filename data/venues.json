@@ -23,7 +23,7 @@
     "address": "Comporium Amphitheater, Dairy Barn Entrance, 291 Dairy Barn Lane, Fort Mill, SC 29715",
     "kind": "venue",
     "events_url": "https://www.ascgreenway.org/events/signature-events/summer-concert-series/",
-    "note": "Rooted Rhythm Concert Series at Comporium Amphitheater runs Thursday evenings May 20–July 8, 2027, 6–9 PM. Official page checked Dec 11, 2026 says the 2027 lineup is coming soon, so no dated shows are listed yet. Admission $17 adult, $8 youth, free for Greenway members; refresh checks the official series page for named acts. Anne Springs also has Friday/Saturday live music at the Greenway Canteen, listed separately because it is a different entrance and address.",
+    "note": "Rooted Rhythm Concert Series at Comporium Amphitheater runs Thursday evenings May 20\u2013July 8, 2027, 6\u20139 PM. Official page checked Dec 11, 2026 says the 2027 lineup is coming soon, so no dated shows are listed yet. Admission $17 adult, $8 youth, free for Greenway members; refresh checks the official series page for named acts. Anne Springs also has Friday/Saturday live music at the Greenway Canteen, listed separately because it is a different entrance and address.",
     "showCount": 0
   },
   {
@@ -32,7 +32,7 @@
     "address": "Greenway Canteen at Lake Haigler Entrance, 2570 Lake Haigler Drive, Fort Mill, SC 29715",
     "kind": "venue",
     "events_url": "https://www.ascgreenway.org/event/live-music-at-the-greenway-canteen-2026/all/",
-    "note": "Live Music at the Greenway Canteen brings local singers/songwriters Friday and Saturday evenings 6–9 PM from March through early November. Official page checked Dec 11, 2026 lists the finished 2026 season (Mar 13–Nov 7) and no verified 2027 lineup yet, so no dated shows are listed; refresh checks the official Canteen page and the following season page when published. Entrance is free for members; non-members pay daily admission. Fresh Air Hour at the same Canteen also has live music on the first Thursday monthly except June/July, 5:30–8 PM, with its lineup coming soon.",
+    "note": "Live Music at the Greenway Canteen brings local singers/songwriters Friday and Saturday evenings 6\u20139 PM from March through early November. Official page checked Dec 11, 2026 lists the finished 2026 season (Mar 13\u2013Nov 7) and no verified 2027 lineup yet, so no dated shows are listed; refresh checks the official Canteen page and the following season page when published. Entrance is free for members; non-members pay daily admission. Fresh Air Hour at the same Canteen also has live music on the first Thursday monthly except June/July, 5:30\u20138 PM, with its lineup coming soon.",
     "showCount": 0
   },
   {
@@ -302,7 +302,7 @@
     "address": "5000 Whitewater Center Parkway, Charlotte, NC 28214",
     "kind": "venue",
     "events_url": "https://whitewater.org/events-races/river-jam/",
-    "note": "Home of River Jam, the Center's free outdoor concert series: over 80 shows on Thursday, Friday and Saturday nights, May through September, plus music at its festivals. Concerts are free; parking is $13 per vehicle. The season is out of the current winter window, so no dated shows are listed yet — the daily refresh will pick up the River Jam lineup from the Center's own River Jam page once the next season is posted.",
+    "note": "Home of River Jam, the Center's free outdoor concert series: over 80 shows on Thursday, Friday and Saturday nights, May through September, plus music at its festivals. Concerts are free; parking is $13 per vehicle. The season is out of the current winter window, so no dated shows are listed yet \u2014 the daily refresh will pick up the River Jam lineup from the Center's own River Jam page once the next season is posted.",
     "showCount": 0
   },
   {
@@ -347,7 +347,7 @@
     "address": "75 Coxe Ave, Asheville, NC 28801",
     "kind": "venue",
     "events_url": "https://ashevilleyards.com/calendar",
-    "note": "Source checked Dec 11, 2026 (venue calendar + its /api/collections?slug=events feed). Directory-only for this window: all 33 dated listings Dec 11, 2026-Jan 18, 2027 are AVL Skating Rink ice-rink sessions (excluded as non-music); next concert in feed is May 2, 2027, outside window. No winter concerts listed.",
+    "note": "Seasonal outdoor venue \u2014 no winter concerts listed (ice rink season). Concerts return in spring; check their calendar at the link.",
     "showCount": 0
   },
   {
@@ -419,7 +419,7 @@
     "address": "12 Old Charlotte Hwy, Asheville, NC",
     "kind": "brewery",
     "events_url": "https://highlandbrewing.com/calendar/category/live-music/list/?hide_subsequent_recurrences=1",
-    "note": "Directory-only: source checked Dec 11, 2026 but venue site returned 403 Forbidden to curl on homepage, calendar, feed, iCal and Tribe wp-json routes; no verifiable dated shows gathered. Needs live-browser check.",
+    "note": "Listed in the directory, but we can't pull their shows yet \u2014 their website blocks our automated checks. Check their calendar at the link for live music dates.",
     "showCount": 0
   },
   {
@@ -437,7 +437,7 @@
     "address": "10 Patton Ave / 520 Haywood Rd, Asheville, NC",
     "kind": "brewery",
     "events_url": "https://oneworldbrewing.com",
-    "note": "Directory-only: source checked Dec 11, 2026 but venue site returned Cloudflare 403 'Just a moment' challenge to curl on homepage, /events/, sitemap and Tribe wp-json routes; Downtown vs West split not identifiable and no verifiable dated shows gathered. Needs live-browser check.",
+    "note": "Listed in the directory, but we can't pull their shows yet \u2014 their website blocks our automated checks. Check their site at the link for live music dates.",
     "showCount": 0
   },
   {
@@ -464,7 +464,7 @@
     "address": "100 Sierra Nevada Way, Mills River, NC",
     "kind": "brewery",
     "events_url": "https://sierranevada.com/",
-    "note": "Source attempted Dec 11, 2026: sierranevada.com returned Cloudflare 403 'Just a moment' challenge to curl for homepage and Mills River paths, so no dated listings could be verified from the venue's own page. Directory-only pending a browser check; do not treat as no-music. Mills River location only (not Chico).",
+    "note": "Listed in the directory, but we can't pull their shows yet \u2014 their website blocks our automated checks. Check their site at the link for live music dates.",
     "showCount": 0
   },
   {
