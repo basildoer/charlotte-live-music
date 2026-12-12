@@ -86,6 +86,7 @@ import { fileURLToPath } from "node:url";
 import {
   cleanDescription, extractDescriptionFromHtml, backfillDescriptions,
   applyDescriptionCache, recordVenueDescription, emptyDescriptionCache,
+  normalizeActName, DESCRIPTION_EXTRACTOR_VERSION,
 } from "./descriptions.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -222,7 +223,7 @@ function easternDateTime(start) {
 
 function truncateDescription(text, act = "") {
   // Quality gate lives in descriptions.mjs: boilerplate/logistics/junk
-  // becomes null, real bios are capped at ~300 chars on a sentence break.
+  // becomes null, real bios are capped at ~600 chars on a sentence break.
   return cleanDescription(text, act);
 }
 
@@ -1139,19 +1140,41 @@ async function enrichDescriptions(shows, limit, venueNames = null, cache = null)
   const seen = new Set();
   for (const s of shows) {
     if (s.description || !s.url || (venueNames && !venueNames.has(s.venue))) continue;
-    const key = s.act.toLowerCase();
+    const key = normalizeActName(s.act);
     if (seen.has(key)) continue;
     seen.add(key);
-    targets.push(s);
+    targets.push({ act: s.act, url: s.url });
+  }
+  // Then re-check venue-sourced descriptions extracted by an older
+  // extractor version, so stored fragments/junk self-heal over a few
+  // runs (same per-run fetch bound; missing descriptions go first).
+  if (cache) {
+    for (const s of shows) {
+      if (!s.description || (venueNames && !venueNames.has(s.venue))) continue;
+      const key = normalizeActName(s.act);
+      if (seen.has(key)) continue;
+      const entry = cache.entries[key];
+      if (entry?.status === "found" && entry.source === "venue" &&
+          (entry.extractorVersion || 1) < DESCRIPTION_EXTRACTOR_VERSION &&
+          entry.sourceUrl) {
+        seen.add(key);
+        targets.push({ act: s.act, url: entry.sourceUrl });
+      }
+    }
   }
   let enriched = 0;
-  for (const show of targets.slice(0, limit)) {
+  for (const target of targets.slice(0, limit)) {
     try {
-      const html = await fetchText(show.url);
-      const desc = extractDescription(html, show.act);
-      if (desc) {
-        if (cache) enriched += recordVenueDescription(shows, cache, show.act, desc, show.url);
-        else { show.description = desc; show.descriptionSourceUrl = show.url; enriched++; }
+      const html = await fetchText(target.url);
+      const desc = extractDescription(html, target.act);
+      if (desc && cache) {
+        enriched += recordVenueDescription(shows, cache, target.act, desc, target.url);
+      } else if (desc) {
+        for (const s of shows) {
+          if (!s.description && normalizeActName(s.act) === normalizeActName(target.act)) {
+            s.description = desc; s.descriptionSourceUrl = target.url; enriched++;
+          }
+        }
       }
     } catch { /* leave null; backfill sources get their turn */ }
     await sleep(300);
@@ -1183,9 +1206,11 @@ export async function runRefresh(opts = {}) {
   let clearedJunk = 0;
   for (const show of shows) {
     if (!show.description) continue;
-    const cleaned = cleanDescription(show.description, show.act);
-    if (!cleaned) { show.description = null; show.descriptionSourceUrl = null; clearedJunk++; }
-    else show.description = cleaned;
+    // Gate only clears junk; surviving text is kept verbatim (the
+    // gate admits candidates, it does not rewrite admitted bios).
+    if (!cleanDescription(show.description, show.act)) {
+      show.description = null; show.descriptionSourceUrl = null; clearedJunk++;
+    }
   }
   applyDescriptionCache(shows, descCache);
 

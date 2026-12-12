@@ -11,8 +11,14 @@
  */
 
 const UA = "Songporch/1.0 (https://songporch.app; live-music listings refresh)";
-const DESCRIPTION_MAX_CHARS = 300;
+const DESCRIPTION_MAX_CHARS = 600;
 const NEGATIVE_CACHE_DAYS = 30;
+// Bump when extraction changes materially: venue-sourced cache entries
+// from an older extractor are re-checked (bounded per refresh run) so
+// stored fragments self-heal instead of living forever in the cache.
+// v2 (Dec 11 2026): start at the bio's first sentence (strip leading
+// logistics sharing that sentence), ~600-char cap, ellipsis if cut.
+export const DESCRIPTION_EXTRACTOR_VERSION = 2;
 
 export function sleep(ms) { return new Promise((r) => setTimeout(r, ms)); }
 
@@ -95,29 +101,120 @@ export function isBackfillableAct(act) {
 /* description quality gate                                            */
 /* ------------------------------------------------------------------ */
 
-const BOILERPLATE_RE = /\b(buy official tickets|find event and ticket information|share this event|donate what you can|nonprofit venue|standing room only|all ages|at the door|online fees|plus fees|doors:?\s*\d|show:?\s*\d|tickets?:\s*\$|click here|buy tickets|tickets? (?:are|on sale|available)|on sale(?: now| friday| soon)?|find tickets|seat map|doors (?:open|at)|show (?:starts|at)|box office|authorized (?:ticket )?sources?|only authorized|age (?:limit|restriction)|must be \d+|21\+|18\+|all ages|facebook|instagram|bandcamp|youtube|spotify|follow (?:us|them)|join us|don'?t miss|get ready|mark your calendar|save the date|limited (?:seats|tickets)|selling fast|free (?:entry|admission)|no cover|cover charge|food truck|drink special|happy hour|new release|beer release|collab(?:oration)? with|% abv|ipa\b|stout\b|lager\b|pilsner\b)\b/i;
+const BOILERPLATE_RE = /\b(presents(?=\s*:)|meal package|not a concert ticket|special entry|vip (?:package|upgrade)|you are here|get tickets|directions (?:&|and) parking|presented by|seating chart|venue information|event information|buy official tickets|find event and ticket information|share this event|donate what you can|nonprofit venue|standing room only|all ages|at the door|online fees|plus fees|doors:?\s*\d|show:?\s*\d|tickets?:\s*\$|click here|buy tickets|tickets? (?:are|on sale|available)|on sale(?: now| friday| soon)?|find tickets|seat map|doors (?:open|at)|show (?:starts|at)|box office|authorized (?:ticket )?sources?|only authorized|age (?:limit|restriction)|must be \d+|21\+|18\+|all ages|facebook|instagram|bandcamp|youtube|spotify|follow (?:us|them)|join us|don'?t miss|get ready|mark your calendar|save the date|limited (?:seats|tickets)|selling fast|free (?:entry|admission)|no cover|cover charge|food truck|drink special|happy hour|new release|beer release|collab(?:oration)? with|% abv|ipa\b|stout\b|lager\b|pilsner\b)\b/i;
 const LOGISTICS_RE = /\b(?:doors|showtime|show time|starts at|begins at|tickets? \$|admission|\$\d|seating|standing room|reserved seats)\b/i;
-const MUSIC_RE = /\b(band|singer|songwriter|musician|vocalist|guitarist|bassist|drummer|fiddler|banjo|mandolin|pianist|saxophonist|trumpet|jazz|bluegrass|americana|folk|rock|country|blues|soul|funk|indie|punk|metal|hip.?hop|rapper|orchestra|symphony|ensemble|quartet|trio|duo|choir|album|songs?|music|melod\w+|harmon\w+|acoustic|electric|touring|recorded|released|formed|based in|hailing from|known for)\b/i;
+const MUSIC_RE = /\b(bands?|singers?|songwriters?|songwriting|musicians?|vocalists?|guitarists?|bassists?|drummers?|fiddlers?|banjo|mandolin|pianists?|saxophonists?|trumpet|jazz\w*|bluegrass|americana|folk|rock|country|blues|soul|funk|indie|punk|metal|hip.?hop|rappers?|orchestras?|symphony|ensembles?|quartets?|trios?|duos?|choirs?|albums?|songs?|carols?|anthems?|hymns?|music\w*|melod\w+|harmon\w+|acoustic|electric|touring|recorded|released|formed|based in|hailing from|known for)\b/i;
 
 function sentenceSplit(text) {
   // Protect initials/abbreviations ("a.k.a.", "J. R.") from sentence cuts.
   const guarded = text.replace(/\b(?:[A-Za-z]\.){2,}/g, (m) => m.replace(/\./g, "\u0001"))
     .replace(/\b([A-Z])\.(?=\s+[A-Z])/g, "$1\u0001");
-  return (guarded.match(/[^.!?]+[.!?]+["')\]]?\s*/g) || [guarded])
+  // Include a trailing fragment with no terminator (cut-off bios end
+  // mid-sentence or with "…"); dropping it loses real text.
+  return (guarded.match(/[^.!?]+(?:[.!?]+["')\]]?\s*|$)/g) || [guarded])
     .map((s) => s.replace(/\u0001/g, ".").trim()).filter(Boolean);
 }
 
-function capDescription(text) {
-  let t = text.replace(/\s+/g, " ").trim();
+function capDescription(text, { truncated = false } = {}) {
+  const hadEllipsis = /(?:…|\.\.\.)\s*$/.test(text.trim());
+  truncated = truncated || hadEllipsis;
+  const t = text.replace(/\s+/g, " ").trim().replace(/\s*(?:…|\.\.\.)$/, "");
   const sentences = sentenceSplit(t);
-  if (sentences.length > 2) t = sentences.slice(0, 2).join(" ");
-  if (t.length > DESCRIPTION_MAX_CHARS) {
-    const cut = t.slice(0, DESCRIPTION_MAX_CHARS);
-    const lastSentence = Math.max(cut.lastIndexOf(". "), cut.lastIndexOf("! "), cut.lastIndexOf("? "));
-    if (lastSentence > 120) t = cut.slice(0, lastSentence + 1);
-    else t = cut.replace(/\s+\S*$/, "").trimEnd() + "…";
+  let out = "";
+  let used = 0;
+  for (const s of sentences) {
+    const next = out ? `${out} ${s}` : s;
+    if (next.length > DESCRIPTION_MAX_CHARS) break;
+    out = next;
+    used++;
+  }
+  if (!out) {
+    // First sentence alone exceeds the cap: cut on a word boundary.
+    return t.slice(0, DESCRIPTION_MAX_CHARS).replace(/\s+\S*$/, "").trimEnd() + "…";
+  }
+  // Ellipsis whenever source text was left behind, so a cut bio never
+  // reads as if it ended there; the full text is at the source link.
+  if (truncated || used < sentences.length) out += " …";
+  return out;
+}
+
+const FRAGMENT_START_RE = /^(while|when|after|before|originally|formerly|previously|since then|in addition|also|and|but|so|then|now|today|currently)\b/i;
+const LOGISTICS_PREFIX_RE = /\b(?:mon|tue|wed|thu|fri|sat|sun)(?:day)?\b|\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+\d|\b\d{1,2}(?::\d{2})?\s*(?:am|pm)\b|\bfree (?:show|entry|admission)\b|\ball ages\b|\bpet[- ]friendly\b|\bdoors\b|\btickets?\b|\bfood\b|\bdrinks?\b|\bon[- ]site\b|\bcover\b|\$\d/i;
+
+function escapeRegExp(s) { return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+
+/**
+ * Venue meta/JSON-LD descriptions often glue logistics onto the bio's
+ * first sentence ("Friday | Dec 11 | 6-9pm Free Show | All Ages |
+ * Drinks + Food On-site John Keck is originally from California…").
+ * Discarding that whole sentence leaves a mid-bio fragment, so instead
+ * slice from where the bio itself starts: the act's name (or a pronoun
+ * subject) followed by a bio verb, when what precedes it is logistics.
+ */
+export function stripLeadingLogistics(text, act) {
+  let t = String(text || "").trim();
+  // "… Presented By: X Event Description The spirit of…" — bio follows
+  // the marker.
+  const marker = t.slice(0, 240).match(/\bEvent Description\s+/i);
+  if (marker && marker.index > 0 && LOGISTICS_PREFIX_RE.test(t.slice(0, marker.index))) {
+    t = t.slice(marker.index + marker[0].length).trim();
+  }
+  // Venue badges glued onto the bio ("ALL AGESSTANDING ROOM ONLY
+  // YARN You might expect…", "SEATED SHOW LIMITED PREMIUM SEATS …").
+  t = t.replace(/^(?:ALL AGES\s*)?(?:(?:STANDING(?:\/DANCING)? ROOM ONLY|SEATED SHOW|LIMITED PREMIUM SEATS|RESERVED SEATS|SRO|21\+|18\+|FREE SHOW)\s*)+/i, "").trim();
+  t = t.replace(/^[\s|•·]*(?:show\s+\d{1,2}(?::\d{2})?\s*(?:am|pm)\s*)?/i, "").trim();
+  const candidate = actCandidates(act)[0] || String(act || "");
+  const words = candidate.split(/\s+/).filter(Boolean);
+  const nameForms = [];
+  for (let n = words.length; n >= 1; n--) {
+    const form = words.slice(0, n).join(" ");
+    if (form.length >= 3) nameForms.push(form);
+  }
+  const subjects = [...nameForms.filter((f) => f.includes(" ") || f.length >= 4),
+    "The band", "They", "He", "She"];
+  let best = null;
+  for (const subject of subjects) {
+    const re = new RegExp(`\\b${escapeRegExp(subject)}\\s+(?:is|are|was|were|has|have|brings|plays|performs|returns|formed)\\b`, "i");
+    const m = t.slice(0, 400).match(re);
+    if (m && m.index > 0 && (best === null || m.index < best)) best = m.index;
+  }
+  if (best !== null && best <= 220) {
+    const prefix = t.slice(0, best);
+    // Only slice when the prefix is one logistics run glued onto the
+    // bio's first sentence — never across a sentence boundary, which
+    // would mean the bio already started earlier ("…while he was…").
+    const gluedLogistics = !/[.!?]\s+[A-Z]/.test(prefix) && !/[.!?]["')\]]?\s*$/.test(prefix) &&
+      (LOGISTICS_PREFIX_RE.test(prefix) || BOILERPLATE_RE.test(prefix) || prefix.includes("|"));
+    if (gluedLogistics) return t.slice(best).trim();
+  }
+  // Separator-delimited logistics segments before the bio proper.
+  const segments = t.split(/\s*[|•·]\s*/);
+  if (segments.length > 1) {
+    let i = 0;
+    while (i < segments.length - 1 &&
+      (LOGISTICS_PREFIX_RE.test(segments[i]) || BOILERPLATE_RE.test(segments[i])) &&
+      !MUSIC_RE.test(segments[i].replace(LOGISTICS_PREFIX_RE, ""))) i++;
+    if (i > 0) return stripLeadingLogistics(segments.slice(i).join(" | "), act);
   }
   return t;
+}
+
+/**
+ * Salvage the bio part of a sentence contaminated with boilerplate:
+ * strip a logistics prefix, or cut a trailing promo clause. Returns
+ * null when nothing clean and sentence-like remains.
+ */
+function salvageSentence(sentence, act) {
+  let s = stripLeadingLogistics(sentence, act);
+  if (!BOILERPLATE_RE.test(s) && !LOGISTICS_RE.test(s)) return s.length >= 40 ? s : null;
+  const m = s.match(BOILERPLATE_RE) || s.match(LOGISTICS_RE);
+  if (m && m.index >= 70) {
+    const cut = s.slice(0, m.index).replace(/[\s,;|•·—–-]+$/, "").trim();
+    if (cut.length >= 60 && !/^[a-z]/.test(cut) && MUSIC_RE.test(cut)) {
+      return /[.!?]["')\]]?$/.test(cut) ? cut : cut + "…";
+    }
+  }
+  return null;
 }
 
 /**
@@ -127,30 +224,88 @@ function capDescription(text) {
  */
 export function cleanDescription(raw, act) {
   if (!raw) return null;
-  let text = stripTags(String(raw));
+  let text = stripTags(String(raw)).replace(/\*\*/g, "");
   text = text.replace(/^["“]|["”]$/g, "").trim();
-  if (text.length < 70) return null;
-  if (text.split(/\s+/).length < 12) return null;
+  text = text.replace(/^listen\s+/i, "");
+  text = text.replace(/\s*(?:\.\.\.|…)?\s*read more\s*$/i, "…");
+  const rawNorm = normalizeActName(text);
+  text = stripLeadingLogistics(text, act);
+  // MusicBrainz structured one-liners ("X is a music group from
+  // Athens, active since 1999.") are short but sourced and specific.
+  const structuredOneLiner = /^.+ is an? (?:music group|music act|musician)\b/.test(text);
+  if (text.length < (structuredOneLiner ? 50 : 70)) return null;
+  if (text.split(/\s+/).length < (structuredOneLiner ? 8 : 12)) return null;
   const normText = normalizeActName(text);
   const normAct = normalizeActName(actCandidates(act)[0] || act);
   if (normText === normAct) return null;
   // Act-name repeat with only logistics after it.
   if (normAct && normText.startsWith(normAct) && text.length < normAct.length + 90 && LOGISTICS_RE.test(text)) return null;
   if (/^concert:\s/i.test(text) || /\bat\s+.+\bon\s+(?:mon|tue|wed|thu|fri|sat|sun)/i.test(text.slice(0, 160))) {
-    const good = sentenceSplit(text).filter((x) => !/^concert:/i.test(x) && x.length >= 70);
-    if (!good.length) return null;
-    text = good.join(" ");
+    // Drop only leading concert/logistics sentences, keep the rest
+    // contiguous so the bio still starts at its beginning.
+    const sentences = sentenceSplit(text);
+    let i = 0;
+    while (i < sentences.length && (/^concert:/i.test(sentences[i]) || sentences[i].length < 70)) i++;
+    if (i >= sentences.length) return null;
+    text = sentences.slice(i).join(" ");
   }
-  if (BOILERPLATE_RE.test(text)) {
-    // Keep only clean sentences; if none survive, reject outright.
-    const good = sentenceSplit(text).filter((s) => !BOILERPLATE_RE.test(s) && !LOGISTICS_RE.test(s) && s.length >= 40);
-    if (!good.length) return null;
-    text = good.join(" ");
+  // Ticket/date-listing/navigation text ("Get Tickets Dec 12 |
+  // Saturday 7:30 PM Get Tickets Dec 13 | … Directions & Parking")
+  // is not a bio, however it is punctuated. Reject when the text is
+  // mostly date/time/pipe logistics with no clean or salvageable
+  // bio sentence in it.
+  const dateTimeHits = (text.match(/\b(?:mon|tue|wed|thu|fri|sat|sun)(?:day)?\b|\b(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+\d{1,2}\b|\b\d{1,2}:\d{2}\s*(?:am|pm)\b/gi) || []).length;
+  const pipeCount = (text.match(/\|/g) || []).length;
+  if (text.length < 140 && pipeCount >= 2 && dateTimeHits >= 2) return null;
+  if (dateTimeHits >= 3 || pipeCount >= 2) {
+    const hasBioSentence = sentenceSplit(text).some((s) => {
+      const salvaged = salvageSentence(s, act);
+      return salvaged && salvaged.length >= 50 && MUSIC_RE.test(salvaged);
+    });
+    if (!hasBioSentence) return null;
+  }
+  let truncated = false;
+  if (BOILERPLATE_RE.test(text) || LOGISTICS_RE.test(text)) {
+    // Keep a contiguous run of bio sentences starting at the first
+    // clean (or salvageable) one. Joining non-adjacent clean sentences
+    // is how mid-bio fragments happen, so stop at the first sentence
+    // that cannot be salvaged and mark the result truncated.
+    const sentences = sentenceSplit(text);
+    const kept = [];
+    for (let i = 0; i < sentences.length; i++) {
+      const s = sentences[i];
+      const clean = !BOILERPLATE_RE.test(s) && !LOGISTICS_RE.test(s);
+      if (!kept.length) {
+        if (clean && s.length >= 40) kept.push(s);
+        else {
+          const salvaged = salvageSentence(s, act);
+          if (salvaged) {
+            kept.push(salvaged);
+            if (salvaged.endsWith("…")) { truncated = true; break; }
+          }
+          // else: leading logistics/promo sentence — skip it; the bio
+          // has not started yet.
+        }
+      } else if (clean) {
+        kept.push(s);
+      } else {
+        const salvaged = salvageSentence(s, act);
+        if (salvaged && !FRAGMENT_START_RE.test(salvaged)) kept.push(salvaged);
+        truncated = true;
+        break;
+      }
+    }
+    if (!kept.length) return null;
+    text = kept.join(" ");
     if (text.length < 50) return null;
   }
   // Relevance: must mention a significant act token or be clearly about music.
   const tokens = significantTokens(actCandidates(act)[0] || act);
-  const mentionsAct = tokens.some((t) => normText.split(" ").includes(t));
+  const keptNorm = normalizeActName(text);
+  // Act mention may live in a stripped logistics prefix ("Presented
+  // By: Charlotte Symphony Orchestra Event Description The spirit…").
+  const mentionsAct = tokens.some((t) =>
+    keptNorm.split(" ").includes(t) || rawNorm.split(" ").includes(t));
   if (!mentionsAct && !MUSIC_RE.test(text)) return null;
   if (!MUSIC_RE.test(text) && !/\b(is|are|was|were)\b/i.test(text)) return null;
   // Name-list junk (venue calendars / seat-map pages): many capitalized
@@ -158,7 +313,7 @@ export function cleanDescription(raw, act) {
   const words = text.split(/\s+/);
   const capRatio = words.filter((w) => /^[A-Z]/.test(w)).length / Math.max(words.length, 1);
   if (words.length >= 25 && capRatio > 0.75 && !/\b(is|are|was|were|the|and|from|with)\b.*\b(is|are|was|were)\b/i.test(text)) return null;
-  return capDescription(text);
+  return capDescription(text, { truncated });
 }
 
 export function isUsableDescription(text, act) {
@@ -213,33 +368,60 @@ function paragraphScore(text, act) {
   return score;
 }
 
+function descriptionStartScore(text, act) {
+  // A bio that starts at its beginning ("John Keck is originally…")
+  // beats a mid-bio fragment ("While living in California…").
+  let score = 0;
+  const head = normalizeActName(text.slice(0, 80));
+  const tokens = significantTokens(actCandidates(act)[0] || act);
+  if (tokens.some((t) => head.split(" ").includes(t))) score += 3;
+  if (/^(the band|they|he|she)\s+(is|are|was|were|has|have)\b/i.test(text)) score += 1;
+  if (FRAGMENT_START_RE.test(text)) score -= 4;
+  if (/^[a-z]/.test(text)) score -= 4;
+  if (/…$/.test(text)) score -= 1; // complete text beats cut text
+  score += Math.min(text.length, DESCRIPTION_MAX_CHARS) / 200;
+  return score;
+}
+
 /**
- * Best description for an act from a venue event page's HTML:
- * JSON-LD description, then og:/meta description, then the best-scoring
- * bio paragraph. Every candidate passes the quality gate.
+ * Best description for an act from a venue event page's HTML.
+ * Candidates (JSON-LD, og:/meta, bio paragraphs incl. adjacent-paragraph
+ * joins) are scored together rather than first-match-wins: meta text
+ * often glues logistics onto the bio's first sentence, and the page's
+ * own paragraph is then the fuller, correctly-starting source. Every
+ * candidate passes the quality gate and must mention the act.
  */
 export function extractDescriptionFromHtml(html, act) {
   if (!html) return null;
   const tokens = significantTokens(actCandidates(act)[0] || act).filter((t) => t.length >= 4);
   const mentionsAct = (text) => !tokens.length || tokens.some((t) => normalizeActName(text).split(" ").includes(t));
-  for (const raw of jsonLdDescriptions(html, act)) {
-    const cleaned = cleanDescription(raw, act);
-    if (cleaned && mentionsAct(cleaned)) return cleaned;
-  }
-  for (const raw of [metaContent(html, "og:description", "property"), metaContent(html, "description", "name")]) {
+  const candidates = [];
+  const consider = (raw, priority) => {
     const cleaned = raw && cleanDescription(raw, act);
-    if (cleaned && mentionsAct(cleaned)) return cleaned;
+    if (cleaned && mentionsAct(cleaned)) {
+      candidates.push({ text: cleaned, score: priority + descriptionStartScore(cleaned, act) });
+    }
+  };
+  for (const raw of jsonLdDescriptions(html, act)) consider(raw, 3);
+  consider(metaContent(html, "og:description", "property"), 2);
+  consider(metaContent(html, "description", "name"), 2);
+  const paras = (html.match(/<p[^>]*>([\s\S]{60,3000}?)<\/p>/gi) || []).map((p) => stripTags(p));
+  for (let i = 0; i < paras.length; i++) {
+    if (paragraphScore(paras[i], act) <= 3) continue; // require a real bio signal
+    consider(paras[i], 1);
+    // Bio split across paragraphs: join the next one/two when they
+    // continue it (mention the act/pronoun/music, no boilerplate).
+    let joined = paras[i];
+    for (let j = i + 1; j < Math.min(i + 3, paras.length); j++) {
+      const next = paras[j];
+      if (next.length < 40 || BOILERPLATE_RE.test(next) || LOGISTICS_RE.test(next)) break;
+      if (!mentionsAct(next) && !/^(they|he|she|the band|their|his|her)\b/i.test(next) && !MUSIC_RE.test(next)) break;
+      joined = `${joined} ${next}`;
+      consider(joined, 1);
+    }
   }
-  const paras = html.match(/<p[^>]*>([\s\S]{60,3000}?)<\/p>/gi) || [];
-  let best = null, bestScore = 3; // require a real bio signal
-  for (const p of paras) {
-    const text = stripTags(p);
-    const cleaned = cleanDescription(text, act);
-    if (!cleaned || !mentionsAct(cleaned)) continue;
-    const score = paragraphScore(text, act);
-    if (score > bestScore) { best = cleaned; bestScore = score; }
-  }
-  return best;
+  candidates.sort((a, b) => b.score - a.score);
+  return candidates[0]?.text || null;
 }
 
 /* ------------------------------------------------------------------ */
@@ -283,7 +465,9 @@ export async function lookupWikipedia(candidate) {
     if (paren && !/band|musician|singer|rapper|group|duo|trio|quartet|orchestra|ensemble|choir|songwriter|guitarist/i.test(paren)) continue;
     // A bare common-word title ("Caskets", "Airshow") is too ambiguous
     // unless Wikipedia itself disambiguates it as a music act.
-    if (singleToken && !paren) continue;
+    // Bare single-word titles are ambiguous ("Caskets"), unless the
+    // candidate's diacritics make the exact title distinctive ("Bôa").
+    if (singleToken && !paren && !(title === candidate && /[^\x00-\x7F]/.test(candidate))) continue;
     const extract = stripTags(page.extract);
     if (WIKI_NOT_MUSIC_RE.test(extract.slice(0, 300))) continue;
     const cats = (page.categories || []).map((c) => c.title || "").join(" ");
@@ -320,8 +504,13 @@ export async function lookupMusicBrainz(candidate, showGenre = null) {
   const normCandidate = normalizeActName(candidate);
   const exact = (data?.artists || []).filter((a) => {
     if ((a.score ?? 0) < 95) return false;
-    if (normalizeActName(a.name) === normCandidate) return true;
-    return (a.aliases || []).some((al) => normalizeActName(al.name) === normCandidate);
+    // Diacritics are identity for single-word acts: Bôa (British band)
+    // is not BoA (Korean singer), though both normalize to "boa".
+    const rawExact = (name) => name.toLowerCase() === candidate.toLowerCase() ||
+      normalizeActName(name) === normCandidate &&
+      !/[^\x00-\x7F]/.test(candidate) && !/[^\x00-\x7F]/.test(name);
+    if (rawExact(a.name)) return true;
+    return (a.aliases || []).some((al) => rawExact(al.name));
   });
   if (!exact.length) return { result: null, ambiguous: false };
   let chosen = null;
@@ -361,7 +550,12 @@ export async function lookupMusicBrainz(candidate, showGenre = null) {
   const specificArea = area && !/^(united states|usa|united kingdom)$/i.test(area);
   if (!tags.length && !(specificArea && begin)) return { result: null, ambiguous: false };
   const singleToken = normCandidate.split(" ").length === 1;
-  if (singleToken && chosen.country && chosen.country !== "US" && !showGenre) {
+  const country = detail.country || chosen.country || null;
+  if (showGenre && tags.length &&
+      !tags.some((t) => showGenre.toLowerCase().includes(t) || t.includes(showGenre.toLowerCase()))) {
+    return { result: null, ambiguous: true, matches: [`${chosen.name} (tags ${tags.join(", ")} vs venue genre ${showGenre})`] };
+  }
+  if (singleToken && country && country !== "US" && !showGenre) {
     return { result: null, ambiguous: true, matches: [`${chosen.name}${area ? `, ${area}` : ""} (single-word name, non-US, uncorroborated)`] };
   }
   const kind = detail.type === "Group" ? "music group" : detail.type === "Person" ? "musician" : "music act";
@@ -404,23 +598,73 @@ export function applyDescriptionCache(shows, cache) {
   return filled;
 }
 
+/**
+ * Should a freshly extracted description replace the stored one?
+ * Yes when it starts earlier (stored text is contained in it), when
+ * the stored text is a fragment and the new one is not, or when it is
+ * substantially fuller. Never replace with a shorter/different text
+ * just because extraction ran again.
+ */
+export function shouldReplaceDescription(newDesc, oldDesc, act) {
+  if (!newDesc) return false;
+  if (!oldDesc) return true;
+  if (newDesc === oldDesc) return false;
+  // Stored junk (ticket/logistics text that fails the gate) always
+  // yields to a clean extraction.
+  if (!cleanDescription(oldDesc, act)) return true;
+  const normNew = normalizeActName(newDesc.replace(/\s*…$/, ""));
+  const normOld = normalizeActName(oldDesc.replace(/\s*…$/, ""));
+  if (normOld && normNew.includes(normOld)) return true;
+  // New text is the stored text with a leading logistics/badge prefix
+  // removed (bio now starts at its beginning).
+  if (normNew && normOld.includes(normNew) && newDesc.length >= oldDesc.length * 0.75 &&
+      (LOGISTICS_PREFIX_RE.test(oldDesc.slice(0, 120)) || BOILERPLATE_RE.test(oldDesc.slice(0, 120)) ||
+       /all ages|standing room only|seated show|get tickets/i.test(oldDesc.slice(0, 120))) &&
+      !BOILERPLATE_RE.test(newDesc.slice(0, 60))) return true;
+  // Old text starts with a badge/logistics prefix, new text starts
+  // at the bio, and they substantially overlap.
+  const oldBadge = /^(?:all ages|standing|seated|get tickets|\w+day\s+\d|\d{1,2}:\d{2})/i.test(oldDesc) ||
+    BOILERPLATE_RE.test(oldDesc.slice(0, 60));
+  if (oldBadge && !BOILERPLATE_RE.test(newDesc.slice(0, 60)) &&
+      (normOld.includes(normNew.slice(0, 60)) || normNew.includes(normOld.slice(40, 100)))) return true;
+  const oldFragment = FRAGMENT_START_RE.test(oldDesc) || /^[a-z]/.test(oldDesc);
+  const newFragment = FRAGMENT_START_RE.test(newDesc) || /^[a-z]/.test(newDesc);
+  if (oldFragment && !newFragment && newDesc.length >= oldDesc.length * 0.8) return true;
+  if (newDesc.length > oldDesc.length * 1.25 &&
+      descriptionStartScore(newDesc, act) >= descriptionStartScore(oldDesc, act)) return true;
+  return false;
+}
+
 /** Record a venue-sourced description in the cache + propagate to same-act shows. */
 export function recordVenueDescription(shows, cache, act, description, sourceUrl) {
   const key = normalizeActName(act);
   const existing = cache.entries[key];
-  // Venue source beats backfill; never downgrade a venue description.
-  if (!existing || existing.source !== "venue") {
+  const oldDescription = existing?.status === "found" ? existing.description : null;
+  // Venue source beats backfill. An existing venue description is only
+  // replaced by a demonstrably better extraction (earlier start /
+  // fuller text); either way the entry is stamped with the current
+  // extractor version so stale fragments are re-checked once.
+  const replace = !existing || existing.source !== "venue" ||
+    shouldReplaceDescription(description, oldDescription, act);
+  if (replace) {
     cache.entries[key] = {
       act, status: "found", description, sourceUrl, source: "venue",
+      extractorVersion: DESCRIPTION_EXTRACTOR_VERSION,
       checkedAt: new Date().toISOString(),
     };
+  } else if (existing) {
+    existing.extractorVersion = DESCRIPTION_EXTRACTOR_VERSION;
+    existing.checkedAt = new Date().toISOString();
   }
+  const effective = replace ? description : oldDescription;
+  const effectiveUrl = replace ? sourceUrl : (existing?.sourceUrl || sourceUrl);
   let filled = 0;
   for (const show of shows) {
-    if (!show.description && normalizeActName(show.act) === key) {
-      show.description = description;
-      show.descriptionSourceUrl = sourceUrl;
-      filled++;
+    if (normalizeActName(show.act) !== key) continue;
+    if (!show.description || (replace && show.description === oldDescription)) {
+      if (show.description !== effective) filled++;
+      show.description = effective;
+      show.descriptionSourceUrl = effectiveUrl;
     }
   }
   return filled;
@@ -466,7 +710,9 @@ export async function backfillDescriptions(shows, cache, { limit = 40, log = nul
     if (found) {
       cache.entries[key] = {
         act: show.act, status: "found", description: found.description,
-        sourceUrl: found.sourceUrl, source: found.source, checkedAt: new Date().toISOString(),
+        sourceUrl: found.sourceUrl, source: found.source,
+        extractorVersion: DESCRIPTION_EXTRACTOR_VERSION,
+        checkedAt: new Date().toISOString(),
       };
       stats[found.source]++;
       if (log) log(`  ${found.source}: ${show.act}`);
