@@ -288,6 +288,7 @@ main {
 .modal .detail-when { margin: 0 0 10px; color: var(--muted); }
 .modal .detail-desc { margin: 12px 0; }
 .modal .detail-desc.missing { color: var(--muted); font-style: italic; }
+.modal .detail-desc.missing a { color: var(--accent); }
 .modal .detail-source { font-size: 0.85rem; color: var(--muted); }
 .modal .detail-source a { color: var(--accent); }
 .modal .detail-links { margin-top: 14px; }

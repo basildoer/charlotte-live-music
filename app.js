@@ -323,8 +323,9 @@
     });
     var html = list.map(function (v) {
       var badge = v.kind === "brewery" ? "Brewery" : "Venue";
-      var link = v.events_url
-        ? '<p class="venue-links"><a href="' + esc(v.events_url) + '" target="_blank" rel="noopener">Venue events page</a></p>'
+      var venuePageUrl = v.events_url || v.venue_url;
+      var link = venuePageUrl
+        ? '<p class="venue-links"><a href="' + esc(venuePageUrl) + '" target="_blank" rel="noopener">Venue events page</a></p>'
         : '<p class="venue-links">No events page on file.</p>';
       return '<article class="venue-card">' +
         "<h3>" + favBtnHTML(venueCity(v), v.name) + esc(v.name) + '<span class="kind-badge">' + badge + "</span></h3>" +
@@ -443,6 +444,10 @@
 
   function openDetail(show) {
     var v = venueFor(showCity(show), show.venue) || {};
+    // Every card links out to the venue: its events page when we have one,
+    // otherwise the venue's own page (homepage/Facebook noticeboard), and
+    // finally the show's own listing URL.
+    var venuePageUrl = v.events_url || v.venue_url || show.url || null;
     var body = "<h2 id=\"modalTitle\">" + esc(show.act) + "</h2>";
     body += '<p class="detail-when">' + esc(fmtDateLong(show.date)) +
       (show.time ? " · " + esc(show.time) : " · Time not listed") + "</p>";
@@ -456,17 +461,21 @@
         body += '<p class="detail-source">Description source: <a href="' + esc(show.descriptionSourceUrl) +
           '" target="_blank" rel="noopener">' + esc(show.descriptionSourceUrl) + "</a></p>";
       }
+    } else if (venuePageUrl) {
+      body += '<p class="detail-desc missing">No description found for this act yet — the listing didn\u2019t include one, and no reliable bio turned up. <a href="' +
+        esc(venuePageUrl) + '" target="_blank" rel="noopener">Check the venue\u2019s page for details</a>.</p>';
     } else {
-      body += '<p class="detail-desc missing">No description found for this act yet — the listing didn\u2019t include one, and no reliable bio turned up. Check the venue\u2019s page for details.</p>';
+      body += '<p class="detail-desc missing">No description found for this act yet — the listing didn\u2019t include one, and no reliable bio turned up.</p>';
     }
-    // The ticket link is the main call to action. When the listing has no
-    // ticket URL, the venue's own events page is the button instead.
+    // The ticket link is the main call to action, with the venue's page
+    // always alongside it. When the listing has no ticket URL (free shows,
+    // unnamed series nights), the venue's page is the button instead.
     var links = "";
-    if (show.url) {
+    if (show.url && show.url !== venuePageUrl) {
       links += '<a class="detail-cta" href="' + esc(show.url) + '" target="_blank" rel="noopener">Get tickets</a>';
-      if (v.events_url) links += '<a href="' + esc(v.events_url) + '" target="_blank" rel="noopener">Venue events page</a>';
-    } else if (v.events_url) {
-      links += '<a class="detail-cta" href="' + esc(v.events_url) + '" target="_blank" rel="noopener">Venue events page</a>';
+      if (venuePageUrl) links += '<a href="' + esc(venuePageUrl) + '" target="_blank" rel="noopener">Venue events page</a>';
+    } else if (venuePageUrl) {
+      links += '<a class="detail-cta" href="' + esc(venuePageUrl) + '" target="_blank" rel="noopener">Venue events page</a>';
     }
     links += '<button class="share-btn" type="button" data-share-show-idx="' +
       state.shows.indexOf(show) + '"><svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13"/><path d="m7 8 5-5 5 5"/><path d="M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg> Share this show</button>';

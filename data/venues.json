@@ -113,6 +113,7 @@
     "address": "1218 Rosemont Dr, Indian Land, SC 29707",
     "kind": "brewery",
     "events_url": null,
+    "venue_url": "https://www.lorebrewing.com/",
     "note": "No own events page found; listings via Bandsintown and artist posts. Standing Live Music Saturdays at 6 PM (acts announced week by week; Dec 12/19/26, Jan 2/9/16/23/30, Feb 6 included as unnamed series entries). Joe Middleton date conflicts: artist's own December schedule says Dec 18, Bandsintown says Dec 17; Dec 18 used.",
     "showCount": 10
   },
@@ -130,7 +131,7 @@
     "city": "charlotte",
     "address": "511 E 36th St, Charlotte, NC",
     "kind": "venue",
-    "events_url": null,
+    "events_url": "https://neighborhoodtheatre.com/",
     "note": "Own homepage read Dec 8-9; exact events URL not retained in this session. Dec 13 Denny Love is from Ticketmaster/aggregators (not on venue homepage). Emo Night Karaoke Jan 23 excluded (karaoke, not live music).",
     "showCount": 12
   },
@@ -139,7 +140,7 @@
     "city": "charlotte",
     "address": "2921 N Tryon St, Charlotte, NC 28206",
     "kind": "brewery",
-    "events_url": null,
+    "events_url": "https://www.nodabrewing.com/all-events",
     "note": "Own site (nodabrewing.com) lists weekly live music at Wine & Prime Wednesdays and the Charlotte Symphony On Tap series, but no named acts in the window (next On Tap is Mar 16-17, 2027). Dec 12 Holiday Silent Disco is a DJ event, excluded.",
     "showCount": 0
   },
@@ -149,6 +150,7 @@
     "address": "15025 Bowl St, Charlotte, NC 28277",
     "kind": "brewery",
     "events_url": null,
+    "venue_url": "https://www.ombbeer.com/location/the-olde-mecklenburg-brewery-ballantyne/",
     "note": "Same as LoSo: Christmas Market weekends advertise live music in the Biergarten with no named acts or set times published, so no dated shows are included.",
     "showCount": 0
   },
@@ -158,6 +160,7 @@
     "address": "4150 Yancey Rd, Charlotte, NC 28217",
     "kind": "brewery",
     "events_url": null,
+    "venue_url": "https://www.ombbeer.com/location/the-olde-mecklenburg-brewery/",
     "note": "Christmas Market weekends (Nov 27-29, Dec 4-6, 11-13, 18-20) advertise live music in the Biergarten, but no named acts or set times are published, so no dated shows are included.",
     "showCount": 0
   },
@@ -247,7 +250,7 @@
     "city": "charlotte",
     "address": "820 Hamilton St, Charlotte, NC",
     "kind": "venue",
-    "events_url": null,
+    "events_url": "https://www.fillmorenc.com/shows/rooms/the-fillmore-charlotte",
     "note": "Own fillmorenc.com pages read Dec 8-9 (Dec calendar page returned no events, so shows are from the venue's own event pages found via search); exact events URL not retained. DJ/electronic sets (Liquid Stranger) and the Dec 9 podcast excluded.",
     "showCount": 11
   },
@@ -265,7 +268,7 @@
     "city": "charlotte",
     "address": "820 Hamilton St, Charlotte, NC",
     "kind": "venue",
-    "events_url": null,
+    "events_url": "https://www.fillmorenc.com/shows/rooms/the-underground",
     "note": "Room within The Fillmore Charlotte complex; own fillmorenc.com room page read Dec 8-9. DJ/rave parties (U+Me+RNB, House Party Rave, Kawaii Rave, Club 90s, 2000s Rave, DJ Meredith Marks, GOLDEN K-Pop Party) excluded.",
     "showCount": 4
   },
@@ -275,6 +278,7 @@
     "address": "3124 Eastway Dr Ste 710, Charlotte, NC 28205",
     "kind": "venue",
     "events_url": null,
+    "venue_url": "https://www.facebook.com/tommyspub/",
     "note": "No own events page found (venue lists Facebook as its site); only one dated show in the window, from Bandsintown.",
     "showCount": 1
   },
@@ -283,7 +287,7 @@
     "city": "charlotte",
     "address": "800 Grandin Rd, Charlotte, NC",
     "kind": "brewery",
-    "events_url": null,
+    "events_url": "https://townbrewing.com/taproom-events/",
     "note": "Own homepage read Dec 8-9; no live music listed through Dec 27, 2026 (only run club, trivia, Trail Talk, Kids Eat Free, Sip & Stitch, Christmas). Exact events URL not retained.",
     "showCount": 0
   },
