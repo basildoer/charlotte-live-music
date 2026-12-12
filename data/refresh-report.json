@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-12T05:16:44.413Z",
+  "startedAt": "2026-12-12T05:17:55.409Z",
   "chunk": 6,
   "chunks": 6,
   "venuesChecked": 9,
@@ -134,7 +134,7 @@
       "venue": "Oklawaha Brewing",
       "status": "ok",
       "found": 8,
-      "added": 7,
+      "added": 1,
       "updated": 0,
       "error": null,
       "chunk": 6
@@ -197,7 +197,7 @@
       "venue": "Spectrum Center",
       "status": "ok",
       "found": 30,
-      "added": 26,
+      "added": 0,
       "updated": 0,
       "error": null,
       "chunk": 6
@@ -338,10 +338,10 @@
       "chunk": 1
     }
   ],
-  "added": 55,
+  "added": 23,
   "updated": 0,
-  "enriched": 15,
-  "droppedPast": 26,
+  "enriched": 7,
+  "droppedPast": 1,
   "errors": [],
   "descriptionBackfill": {
     "checked": 8,
@@ -349,25 +349,25 @@
     "musicbrainz": 0,
     "none": 8,
     "ambiguous": 0,
-    "skippedCached": 175,
+    "skippedCached": 194,
     "filledShows": 0,
     "rejected": []
   },
   "clearedJunkDescriptions": 0,
-  "finishedAt": "2026-12-12T05:17:42.207Z",
+  "finishedAt": "2026-12-12T05:19:08.931Z",
   "totalShows": 652,
   "enrichedByChunk": {
     "1": 2,
     "2": 0,
     "3": 1,
     "4": 0,
-    "6": 12
+    "6": 4
   },
   "chunkRuns": {
     "1": "2026-12-11T20:14:49.167Z",
     "2": "2026-12-12T01:59:05.504Z",
     "3": "2026-12-12T02:06:32.726Z",
     "4": "2026-12-10T19:39:35.151Z",
-    "6": "2026-12-12T05:16:44.413Z"
+    "6": "2026-12-12T05:17:55.409Z"
   }
 }
