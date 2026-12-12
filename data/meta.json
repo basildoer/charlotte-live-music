@@ -1,19 +1,19 @@
 {
-  "lastRefreshedAt": "2026-12-12T05:19:19.198Z",
+  "lastRefreshedAt": "2026-12-12T08:39:25.516Z",
   "today": "2026-12-12",
-  "generatedAt": "2026-12-12T05:19:19.198Z",
+  "generatedAt": "2026-12-12T08:39:25.516Z",
   "source": "hosting refresh script (venues' own pages)",
-  "showCount": 652,
+  "showCount": 665,
   "venueCount": 59,
-  "lastChunk": 6,
+  "lastChunk": 3,
   "cities": {
     "charlotte": {
       "venues": 37,
-      "shows": 292
+      "shows": 298
     },
     "asheville": {
       "venues": 22,
-      "shows": 360
+      "shows": 367
     }
   }
 }
