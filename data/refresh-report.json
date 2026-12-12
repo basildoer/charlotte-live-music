@@ -1,6 +1,6 @@
 {
-  "startedAt": "2026-12-11T22:42:47.380Z",
-  "chunk": 3,
+  "startedAt": "2026-12-12T01:58:24.450Z",
+  "chunk": 2,
   "chunks": 4,
   "venuesChecked": 9,
   "perVenue": [
@@ -47,7 +47,7 @@
       "added": 0,
       "updated": 0,
       "error": "HTTP 403",
-      "chunk": 4
+      "chunk": 2
     },
     {
       "venue": "Booth Playhouse",
@@ -74,7 +74,7 @@
       "added": 1,
       "updated": 0,
       "error": null,
-      "chunk": 1
+      "chunk": 2
     },
     {
       "venue": "Free Range Brewing",
@@ -101,7 +101,7 @@
       "added": 0,
       "updated": 0,
       "error": null,
-      "chunk": 1
+      "chunk": 2
     },
     {
       "venue": "Neighborhood Theatre",
@@ -128,7 +128,7 @@
       "added": 0,
       "updated": 0,
       "error": null,
-      "chunk": 1
+      "chunk": 2
     },
     {
       "venue": "Ovens Auditorium",
@@ -155,7 +155,7 @@
       "added": 0,
       "updated": 0,
       "error": null,
-      "chunk": 1
+      "chunk": 2
     },
     {
       "venue": "Snug Harbor",
@@ -183,6 +183,15 @@
       "updated": 0,
       "error": "HTTP 403",
       "chunk": 1
+    },
+    {
+      "venue": "TD Amp Ballantyne",
+      "status": "ok",
+      "found": 2,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 2
     },
     {
       "venue": "The Evening Muse",
@@ -286,20 +295,20 @@
   ],
   "added": 22,
   "updated": 0,
-  "enriched": 3,
-  "droppedPast": 8,
+  "enriched": 6,
+  "droppedPast": 1,
   "errors": [],
-  "finishedAt": "2026-12-11T22:43:24.098Z",
+  "finishedAt": "2026-12-12T01:58:52.809Z",
   "totalShows": 279,
   "enrichedByChunk": {
     "1": 2,
-    "2": 0,
+    "2": 3,
     "3": 1,
     "4": 0
   },
   "chunkRuns": {
     "1": "2026-12-11T20:14:49.167Z",
-    "2": "2026-12-11T13:22:45.161Z",
+    "2": "2026-12-12T01:58:24.450Z",
     "3": "2026-12-11T22:42:47.380Z",
     "4": "2026-12-10T19:39:35.151Z"
   }
