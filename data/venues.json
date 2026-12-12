@@ -6,7 +6,7 @@
     "kind": "brewery",
     "events_url": "https://amorartisbrewing.com/fort-mill-amor-artis-brewing-events/list/?tribe-bar-date=2026-11-14",
     "note": "Own events page read Dec 9. Last live music was Sol Session Nov 14; Dec 2026-Feb 2027 listings are only Yoga Untapped and Mug Club, so no dated shows in the window.",
-    "showCount": 3
+    "showCount": 2
   },
   {
     "name": "Amos' Southend",
@@ -15,7 +15,7 @@
     "kind": "venue",
     "events_url": "http://amossouthend.com/",
     "note": "Own site read Dec 9 with full Dec-Jan listings. Landslide, Witchpit, The Warped Band, KINGS X, Feeling 22 and Excitable are listed on the site without dates, so they are not included; Feb 5 Dead Letter Office date is from Bandsintown. Dec 30 Whiskey Glasses Nashville (Bandsintown only) omitted because the venue's own December list does not include it.",
-    "showCount": 15
+    "showCount": 14
   },
   {
     "name": "Anne Springs Close Greenway (Summer Concert Series)",
@@ -23,7 +23,7 @@
     "address": "Comporium Amphitheater, Dairy Barn Entrance, 291 Dairy Barn Lane, Fort Mill, SC 29715",
     "kind": "venue",
     "events_url": "https://www.ascgreenway.org/events/signature-events/summer-concert-series/",
-    "note": "Rooted Rhythm Concert Series at Comporium Amphitheater runs Thursday evenings May 20\u2013July 8, 2027, 6\u20139 PM. Official page checked Dec 11, 2026 says the 2027 lineup is coming soon, so no dated shows are listed yet. Admission $17 adult, $8 youth, free for Greenway members; refresh checks the official series page for named acts. Anne Springs also has Friday/Saturday live music at the Greenway Canteen, listed separately because it is a different entrance and address.",
+    "note": "Rooted Rhythm Concert Series at Comporium Amphitheater runs Thursday evenings May 20–July 8, 2027, 6–9 PM. Official page checked Dec 11, 2026 says the 2027 lineup is coming soon, so no dated shows are listed yet. Admission $17 adult, $8 youth, free for Greenway members; refresh checks the official series page for named acts. Anne Springs also has Friday/Saturday live music at the Greenway Canteen, listed separately because it is a different entrance and address.",
     "showCount": 0
   },
   {
@@ -32,7 +32,7 @@
     "address": "Greenway Canteen at Lake Haigler Entrance, 2570 Lake Haigler Drive, Fort Mill, SC 29715",
     "kind": "venue",
     "events_url": "https://www.ascgreenway.org/event/live-music-at-the-greenway-canteen-2026/all/",
-    "note": "Live Music at the Greenway Canteen brings local singers/songwriters Friday and Saturday evenings 6\u20139 PM from March through early November. Official page checked Dec 11, 2026 lists the finished 2026 season (Mar 13\u2013Nov 7) and no verified 2027 lineup yet, so no dated shows are listed; refresh checks the official Canteen page and the following season page when published. Entrance is free for members; non-members pay daily admission. Fresh Air Hour at the same Canteen also has live music on the first Thursday monthly except June/July, 5:30\u20138 PM, with its lineup coming soon.",
+    "note": "Live Music at the Greenway Canteen brings local singers/songwriters Friday and Saturday evenings 6–9 PM from March through early November. Official page checked Dec 11, 2026 lists the finished 2026 season (Mar 13–Nov 7) and no verified 2027 lineup yet, so no dated shows are listed; refresh checks the official Canteen page and the following season page when published. Entrance is free for members; non-members pay daily admission. Fresh Air Hour at the same Canteen also has live music on the first Thursday monthly except June/July, 5:30–8 PM, with its lineup coming soon.",
     "showCount": 0
   },
   {
@@ -105,7 +105,7 @@
     "kind": "venue",
     "events_url": "https://www.blumenthalarts.org/offers/",
     "note": "Blumenthal Arts venue; events taken from blumenthalarts.org listings. Multi-performance runs (Cirque de Noel Dec 11-13, Holiday Pops Dec 18-20, Heart of The Blues Jan 22-23) have no per-show times published, so time is null except the Dec 19 11 AM family show and Jan 23 11 AM Blues on Parade. The Hip Hop Nutcracker (dance), Nutcracker ballet and comedy shows excluded.",
-    "showCount": 12
+    "showCount": 11
   },
   {
     "name": "Lore Brewing",
@@ -114,7 +114,7 @@
     "kind": "brewery",
     "events_url": null,
     "note": "No own events page found; listings via Bandsintown and artist posts. Standing Live Music Saturdays at 6 PM (acts announced week by week; Dec 12/19/26, Jan 2/9/16/23/30, Feb 6 included as unnamed series entries). Joe Middleton date conflicts: artist's own December schedule says Dec 18, Bandsintown says Dec 17; Dec 18 used.",
-    "showCount": 11
+    "showCount": 10
   },
   {
     "name": "Middle C Jazz",
@@ -123,7 +123,7 @@
     "kind": "venue",
     "events_url": "https://middlecjazz.com/events/",
     "note": "Venue events page is a ticket FAQ with no dated calendar (calendar link did not resolve), so dates/times are from AXS/Bandsintown/Gametime listings corroborated across sources; venue homepage confirms the Bria Skonberg, Kim & Kayla Waters and Mindi Abair bookings. No venue-listed prices found, so prices are null. Dec 31 NYE act is Voltage Brothers per Uptown Charlotte guide.",
-    "showCount": 26
+    "showCount": 24
   },
   {
     "name": "Neighborhood Theatre",
@@ -132,7 +132,7 @@
     "kind": "venue",
     "events_url": null,
     "note": "Own homepage read Dec 8-9; exact events URL not retained in this session. Dec 13 Denny Love is from Ticketmaster/aggregators (not on venue homepage). Emo Night Karaoke Jan 23 excluded (karaoke, not live music).",
-    "showCount": 13
+    "showCount": 12
   },
   {
     "name": "NoDa Brewing Company",
@@ -177,7 +177,7 @@
     "kind": "venue",
     "events_url": "https://petrasbar.com/",
     "note": "Own events page read Dec 8-9 (December calendar plus Jan 1-2); exact events URL not retained. Karaoke nights, Tiny Dances, burlesque/dance parties and the Hazy Sunday DJ day party excluded. Page only lists through Jan 2, 2027. Events URL verified Dec 9, 2026: the homepage serves The Events Calendar listings with JSON-LD.",
-    "showCount": 13
+    "showCount": 12
   },
   {
     "name": "Replay Brewing",
@@ -204,7 +204,7 @@
     "kind": "venue",
     "events_url": "http://snugrock.com",
     "note": "Own site read Dec 9 with full schedule through May 2027. Standard times: Mon/Tue shows 8 PM, Wed/Fri/Sat shows 9 PM. No prices listed on the venue site, so prices are null. Thursday/Sunday karaoke excluded.",
-    "showCount": 29
+    "showCount": 28
   },
   {
     "name": "Spectrum Center",
@@ -213,7 +213,7 @@
     "kind": "venue",
     "events_url": "https://charlotte.events/venue/spectrum-center/",
     "note": "Schedule from the venue's Ticketmaster page. Hornets games, tennis and Hot Wheels Monster Trucks excluded; only Trans-Siberian Orchestra and Andrea Bocelli are live music in the window.",
-    "showCount": 3
+    "showCount": 29
   },
   {
     "name": "Symphony Park",
@@ -240,7 +240,7 @@
     "kind": "venue",
     "events_url": "https://www.eventbrite.com/cc/december-2026-4856679?aff=odclrlmcfto",
     "note": "Venue homepage links to Eventbrite month collections (Dec 2026, Jan 2027, Feb 2027); collections mix free and ticketed shows. Dec 8 James Bruner show was CANCELED and excluded; Dec 20 aMUSEd comedy and Dec 25 HAPPY HOLIDAYS (no act) excluded.",
-    "showCount": 40
+    "showCount": 38
   },
   {
     "name": "The Fillmore Charlotte",
@@ -258,7 +258,7 @@
     "kind": "venue",
     "events_url": "https://themilestone.club/",
     "note": "Own site shows only the current featured show (Dec 12 Catholic Morphine Fest II); remaining dates are from livemusicclt.com (which cites themilestone.club as its source) and Bandsintown. Dec 19 Digital Noir DJ night excluded.",
-    "showCount": 15
+    "showCount": 14
   },
   {
     "name": "The Underground",
@@ -302,7 +302,7 @@
     "address": "5000 Whitewater Center Parkway, Charlotte, NC 28214",
     "kind": "venue",
     "events_url": "https://whitewater.org/events-races/river-jam/",
-    "note": "Home of River Jam, the Center's free outdoor concert series: over 80 shows on Thursday, Friday and Saturday nights, May through September, plus music at its festivals. Concerts are free; parking is $13 per vehicle. The season is out of the current winter window, so no dated shows are listed yet \u2014 the daily refresh will pick up the River Jam lineup from the Center's own River Jam page once the next season is posted.",
+    "note": "Home of River Jam, the Center's free outdoor concert series: over 80 shows on Thursday, Friday and Saturday nights, May through September, plus music at its festivals. Concerts are free; parking is $13 per vehicle. The season is out of the current winter window, so no dated shows are listed yet — the daily refresh will pick up the River Jam lineup from the Center's own River Jam page once the next season is posted.",
     "showCount": 0
   },
   {
@@ -312,7 +312,7 @@
     "kind": "venue",
     "events_url": "https://visulite.com/",
     "note": "Own events page is the homepage (visulite.com), which lists shows with date, headliner, supports, doors/show times and prices; URL and layout verified Dec 9, 2026.",
-    "showCount": 36
+    "showCount": 35
   },
   {
     "name": "Wooden Robot Brewery (Brewery, South End)",
@@ -339,7 +339,7 @@
     "kind": "venue",
     "events_url": "https://ashevillemusichall.com/all-shows/",
     "note": "Source checked Dec 11, 2026 on venue's own all-shows page; One Stop room shows split to The One Stop where identifiable. Dance-night/DJ-style recurring nights with no named act excluded. Prices not stated on listing page, so null. Includes later shows beyond Feb 11, 2027.",
-    "showCount": 24
+    "showCount": 23
   },
   {
     "name": "Asheville Yards Amphitheater",
@@ -347,7 +347,7 @@
     "address": "75 Coxe Ave, Asheville, NC 28801",
     "kind": "venue",
     "events_url": "https://ashevilleyards.com/calendar",
-    "note": "Seasonal outdoor venue \u2014 no winter concerts listed (ice rink season). Concerts return in spring; check their calendar at the link.",
+    "note": "Seasonal outdoor venue — no winter concerts listed (ice rink season). Concerts return in spring; check their calendar at the link.",
     "showCount": 0
   },
   {
@@ -357,7 +357,7 @@
     "kind": "venue",
     "events_url": "https://www.barleystaproom.com/new-events-2",
     "note": "Source checked Dec 11, 2026: venue Squarespace events page (?format=json). Posted listings run through Jan 8, 2027 only. DJ sets and Dec 12 J. Dose LP listening party excluded. Dec 11 4:00 PM Aaron Woody Wood Trio included per window (already played by evening check). Thursday Night Funk listed 7:00 PM; body says music starts 8 PM.",
-    "showCount": 12
+    "showCount": 10
   },
   {
     "name": "Bold Rock Mills River",
@@ -366,7 +366,7 @@
     "kind": "brewery",
     "events_url": "https://millsriver.boldrock.com/taproomevents",
     "note": "Source checked Dec 11, 2026 (venue taproom events page + Squarespace ?format=json upcoming). Only 'Live Music: artist' entries through Dec 26, 2026; nothing posted for Jan-Feb 2027. Caveat: Dec 18 Christmas Steal the Pint entry also mentions Finklestein 3 live at 6 PM, conflicting with the same-night Live Music: Brooks & McCoy 6-9 PM entry - only Brooks & McCoy included, verify with venue.",
-    "showCount": 5
+    "showCount": 4
   },
   {
     "name": "Eulogy",
@@ -384,7 +384,7 @@
     "kind": "brewery",
     "events_url": "https://www.frenchbroadbrewery.com/special-events/",
     "note": "Source checked Dec 11, 2026: venue special-events, weekly-events and events pages plus venue iCal export for Feb dates (events page lists 50 at a time through Jan 31). Named/hosted recurring series included (Jazz Brunch with Four Peanuts, Jerry's Dead, Saylor Brothers Jamgrass, Alex Bazemore, Chalwa); trivia/comedy excluded. Dec 14 lists both Alex Bazemore & Friends and That Time of the Month showcase at 6 PM as posted. Feb 6 BMFS pre-party price left null: listing says No Cover but detail page links Eventbrite ticket purchase.",
-    "showCount": 51
+    "showCount": 50
   },
   {
     "name": "Ginger's Revenge",
@@ -393,7 +393,7 @@
     "kind": "brewery",
     "events_url": "https://gingersrevenge.com/events/",
     "note": "Source checked Dec 11, 2026: venue events pages 1-2 plus detail pages for times. Music only; comedy/trivia/networking/closures excluded. Posted listings end Dec 27, 2026. No prices stated, so price null. Sit A Spell and Jazz Jam are named/hosted recurring jams.",
-    "showCount": 6
+    "showCount": 5
   },
   {
     "name": "Harrah's Cherokee Center",
@@ -419,7 +419,7 @@
     "address": "12 Old Charlotte Hwy, Asheville, NC",
     "kind": "brewery",
     "events_url": "https://highlandbrewing.com/calendar/category/live-music/list/?hide_subsequent_recurrences=1",
-    "note": "Listed in the directory, but we can't pull their shows yet \u2014 their website blocks our automated checks. Check their calendar at the link for live music dates.",
+    "note": "Listed in the directory, but we can't pull their shows yet — their website blocks our automated checks. Check their calendar at the link for live music dates.",
     "showCount": 0
   },
   {
@@ -429,7 +429,7 @@
     "kind": "brewery",
     "events_url": "https://oklawahabrewing.com/events/",
     "note": "Source checked Dec 11, 2026 (venue events page + Tribe REST API for Dec 11, 2026-Feb 11, 2027). Only 8 events in window, all in December; nothing posted for Jan-Feb 2027.",
-    "showCount": 8
+    "showCount": 13
   },
   {
     "name": "One World Brewing",
@@ -437,7 +437,7 @@
     "address": "10 Patton Ave / 520 Haywood Rd, Asheville, NC",
     "kind": "brewery",
     "events_url": "https://oneworldbrewing.com",
-    "note": "Listed in the directory, but we can't pull their shows yet \u2014 their website blocks our automated checks. Check their site at the link for live music dates.",
+    "note": "Listed in the directory, but we can't pull their shows yet — their website blocks our automated checks. Check their site at the link for live music dates.",
     "showCount": 0
   },
   {
@@ -464,7 +464,7 @@
     "address": "100 Sierra Nevada Way, Mills River, NC",
     "kind": "brewery",
     "events_url": "https://sierranevada.com/",
-    "note": "Listed in the directory, but we can't pull their shows yet \u2014 their website blocks our automated checks. Check their site at the link for live music dates.",
+    "note": "Listed in the directory, but we can't pull their shows yet — their website blocks our automated checks. Check their site at the link for live music dates.",
     "showCount": 0
   },
   {
@@ -474,7 +474,7 @@
     "kind": "brewery",
     "events_url": "https://www.sabrewery.com/events/upcoming/",
     "note": "Source checked Dec 11, 2026 (venue upcoming events pages 1-5). Listings end Dec 31, 2026; page 6 empty, nothing posted for Jan-Feb 2027. Excluded food trucks, yoga, markets, hours/closed notices, and Dec 24 Vinyl MixMas karaoke/vinyl night.",
-    "showCount": 13
+    "showCount": 12
   },
   {
     "name": "Static Age Records",
@@ -483,7 +483,7 @@
     "kind": "venue",
     "events_url": "https://www.staticagenc.com/events",
     "note": "Source checked Dec 11, 2026 (venue's own staticagenc.com/events + event detail pages, cross-checked with Dice venue page). Address confirmed 110 N Lexington Ave on venue contact page and Dice (not 713 Haywood Rd). Own site lists more shows than Dice and some bills differ from Dice (e.g. Dec 15 Suroor/Xambuca; Dec 12 Blood Rave only on own site) - own site used. Excluded Dec 16 Whitmer Thomas/Clay Tatum/Tanner York as comedy-led per venue description. Times are show times (doors usually 8 PM); prices are venue-listed advance/door where shown.",
-    "showCount": 21
+    "showCount": 20
   },
   {
     "name": "The Grey Eagle",
@@ -492,7 +492,7 @@
     "kind": "venue",
     "events_url": "https://www.thegreyeagle.com/calendar/",
     "note": "Source checked Dec 11, 2026 on venue's own calendar page (canonical /calendar/). Non-music (movie, trivia, burlesque, Moth StorySLAM, market, DJ dance party) excluded. Includes later announced shows on same page beyond Feb 11, 2027.",
-    "showCount": 50
+    "showCount": 49
   },
   {
     "name": "The Mule at Devil's Foot",
@@ -510,7 +510,7 @@
     "kind": "venue",
     "events_url": "https://ashevillemusichall.com/all-shows/",
     "note": "Source checked Dec 11, 2026 via Asheville Music Hall all-shows page where venue is listed as The One Stop (55 College St). Prices not stated, so null.",
-    "showCount": 14
+    "showCount": 13
   },
   {
     "name": "The Orange Peel",
@@ -528,6 +528,6 @@
     "kind": "venue",
     "events_url": "https://whitehorseblackmountain.org/events/",
     "note": "Source checked Dec 11, 2026 (venue events page via its Tickera tc_filter_events listing, pages 1-4). Excluded holiday markets, private/members events, bingo, open mics, and generic Irish Sessions. Most shows Donate/Pay What You Can per listing. Christmas Eve listing title says Rhoda Weaver though its URL slug still says Lillie Syracuse - listing title used.",
-    "showCount": 39
+    "showCount": 38
   }
 ]
