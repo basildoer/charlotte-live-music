@@ -294,7 +294,7 @@
     "kind": "brewery",
     "events_url": "https://triplecbrewing.com/live-music-events",
     "note": "Own live-music-events page read in full Dec 9 (782 lines, Nov-Dec 2026). No live-music acts in the Dec 8-Feb 6 window; only Grievous Angels Band on Nov 21 (before window). Rest is trivia, yoga, run club, line dancing, comedy and markets.",
-    "showCount": 0
+    "showCount": 6
   },
   {
     "name": "U.S. National Whitewater Center",
@@ -339,7 +339,7 @@
     "kind": "venue",
     "events_url": "https://ashevillemusichall.com/all-shows/",
     "note": "Source checked Dec 11, 2026 on venue's own all-shows page; One Stop room shows split to The One Stop where identifiable. Dance-night/DJ-style recurring nights with no named act excluded. Prices not stated on listing page, so null. Includes later shows beyond Feb 11, 2027.",
-    "showCount": 23
+    "showCount": 24
   },
   {
     "name": "Asheville Yards Amphitheater",
@@ -456,7 +456,7 @@
     "kind": "venue",
     "events_url": "https://revivalavl.com/calendar",
     "note": "Source checked Dec 11, 2026 on venue's own calendar page (structured Event data / site events API); start times converted from UTC to America/New_York. DJ nights and comedy excluded. Ticket link on venue page is Tixr; url given is venue calendar.",
-    "showCount": 16
+    "showCount": 18
   },
   {
     "name": "Sierra Nevada Mills River",
@@ -510,7 +510,7 @@
     "kind": "venue",
     "events_url": "https://ashevillemusichall.com/all-shows/",
     "note": "Source checked Dec 11, 2026 via Asheville Music Hall all-shows page where venue is listed as The One Stop (55 College St). Prices not stated, so null.",
-    "showCount": 13
+    "showCount": 17
   },
   {
     "name": "The Orange Peel",
