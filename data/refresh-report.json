@@ -1,8 +1,8 @@
 {
-  "startedAt": "2026-12-12T08:39:38.718Z",
-  "chunk": 3,
+  "startedAt": "2026-12-12T11:52:30.926Z",
+  "chunk": 6,
   "chunks": 6,
-  "venuesChecked": 10,
+  "venuesChecked": 9,
   "perVenue": [
     {
       "venue": "Amor Artis Brewing",
@@ -151,8 +151,8 @@
     {
       "venue": "Oklawaha Brewing",
       "status": "ok",
-      "found": 8,
-      "added": 1,
+      "found": 7,
+      "added": 0,
       "updated": 0,
       "error": null,
       "chunk": 6
@@ -374,36 +374,38 @@
       "chunk": 1
     }
   ],
-  "added": 23,
+  "added": 22,
   "updated": 0,
-  "enriched": 6,
-  "droppedPast": 14,
+  "enriched": 5,
+  "droppedPast": 0,
   "errors": [],
   "descriptionBackfill": {
-    "checked": 8,
+    "checked": 6,
     "wikipedia": 0,
     "musicbrainz": 0,
-    "none": 8,
-    "ambiguous": 0,
-    "skippedCached": 141,
+    "none": 5,
+    "ambiguous": 1,
+    "skippedCached": 232,
     "filledShows": 0,
-    "rejected": []
+    "rejected": [
+      "Feid — ambiguous MusicBrainz matches: Feid, Colombia (single-word name, non-US, uncorroborated)"
+    ]
   },
   "clearedJunkDescriptions": 0,
-  "finishedAt": "2026-12-12T08:41:10.010Z",
+  "finishedAt": "2026-12-12T11:53:25.122Z",
   "totalShows": 665,
   "enrichedByChunk": {
     "1": 2,
     "2": 0,
     "3": 0,
     "4": 0,
-    "6": 4
+    "6": 3
   },
   "chunkRuns": {
     "1": "2026-12-11T20:14:49.167Z",
     "2": "2026-12-12T01:59:05.504Z",
     "3": "2026-12-12T08:39:38.718Z",
     "4": "2026-12-10T19:39:35.151Z",
-    "6": "2026-12-12T05:17:55.804Z"
+    "6": "2026-12-12T11:52:30.926Z"
   }
 }
