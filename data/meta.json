@@ -1,11 +1,11 @@
 {
-  "lastRefreshedAt": "2026-12-12T08:41:10.010Z",
+  "lastRefreshedAt": "2026-12-12T11:53:25.122Z",
   "today": "2026-12-12",
-  "generatedAt": "2026-12-12T08:41:10.010Z",
+  "generatedAt": "2026-12-12T11:53:25.122Z",
   "source": "hosting refresh script (venues' own pages)",
   "showCount": 665,
   "venueCount": 59,
-  "lastChunk": 3,
+  "lastChunk": 6,
   "cities": {
     "charlotte": {
       "venues": 37,
