@@ -1,7 +1,7 @@
 {
-  "startedAt": "2026-12-12T02:06:32.726Z",
-  "chunk": 3,
-  "chunks": 4,
+  "startedAt": "2026-12-12T05:16:44.413Z",
+  "chunk": 6,
+  "chunks": 6,
   "venuesChecked": 9,
   "perVenue": [
     {
@@ -47,7 +47,7 @@
       "added": 0,
       "updated": 0,
       "error": "HTTP 403",
-      "chunk": 2
+      "chunk": 6
     },
     {
       "venue": "Booth Playhouse",
@@ -77,6 +77,15 @@
       "chunk": 2
     },
     {
+      "venue": "Eulogy",
+      "status": "unparsed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 6
+    },
+    {
       "venue": "Free Range Brewing",
       "status": "failed",
       "found": 0,
@@ -84,6 +93,15 @@
       "updated": 0,
       "error": "HTTP 404",
       "chunk": 3
+    },
+    {
+      "venue": "Knight Theater",
+      "status": "unparsed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 6
     },
     {
       "venue": "Lore Brewing",
@@ -113,6 +131,15 @@
       "chunk": 3
     },
     {
+      "venue": "Oklawaha Brewing",
+      "status": "ok",
+      "found": 8,
+      "added": 7,
+      "updated": 0,
+      "error": null,
+      "chunk": 6
+    },
+    {
       "venue": "Olde Mecklenburg Brewery (Ballantyne)",
       "status": "no-url",
       "found": 0,
@@ -128,7 +155,7 @@
       "added": 0,
       "updated": 0,
       "error": null,
-      "chunk": 2
+      "chunk": 6
     },
     {
       "venue": "Ovens Auditorium",
@@ -165,6 +192,24 @@
       "updated": 0,
       "error": null,
       "chunk": 3
+    },
+    {
+      "venue": "Spectrum Center",
+      "status": "ok",
+      "found": 30,
+      "added": 26,
+      "updated": 0,
+      "error": null,
+      "chunk": 6
+    },
+    {
+      "venue": "Static Age Records",
+      "status": "unparsed",
+      "found": 0,
+      "added": 0,
+      "updated": 0,
+      "error": null,
+      "chunk": 6
     },
     {
       "venue": "Sycamore Brewing",
@@ -227,7 +272,7 @@
       "added": 0,
       "updated": 0,
       "error": null,
-      "chunk": 2
+      "chunk": 6
     },
     {
       "venue": "Tommy's Pub",
@@ -281,7 +326,7 @@
       "added": 0,
       "updated": 0,
       "error": null,
-      "chunk": 4
+      "chunk": 6
     },
     {
       "venue": "Wooden Robot Brewery (The Chamber, NoDa)",
@@ -293,23 +338,36 @@
       "chunk": 1
     }
   ],
-  "added": 22,
+  "added": 55,
   "updated": 0,
-  "enriched": 3,
-  "droppedPast": 8,
+  "enriched": 15,
+  "droppedPast": 26,
   "errors": [],
-  "finishedAt": "2026-12-12T02:07:06.984Z",
-  "totalShows": 279,
+  "descriptionBackfill": {
+    "checked": 8,
+    "wikipedia": 0,
+    "musicbrainz": 0,
+    "none": 8,
+    "ambiguous": 0,
+    "skippedCached": 175,
+    "filledShows": 0,
+    "rejected": []
+  },
+  "clearedJunkDescriptions": 0,
+  "finishedAt": "2026-12-12T05:17:42.207Z",
+  "totalShows": 652,
   "enrichedByChunk": {
     "1": 2,
     "2": 0,
     "3": 1,
-    "4": 0
+    "4": 0,
+    "6": 12
   },
   "chunkRuns": {
     "1": "2026-12-11T20:14:49.167Z",
     "2": "2026-12-12T01:59:05.504Z",
     "3": "2026-12-12T02:06:32.726Z",
-    "4": "2026-12-10T19:39:35.151Z"
+    "4": "2026-12-10T19:39:35.151Z",
+    "6": "2026-12-12T05:16:44.413Z"
   }
 }
