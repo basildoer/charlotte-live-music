@@ -83,6 +83,10 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import {
+  cleanDescription, extractDescriptionFromHtml, backfillDescriptions,
+  applyDescriptionCache, recordVenueDescription, emptyDescriptionCache,
+} from "./descriptions.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const UA = "CharlotteLiveMusicRefresh/1.0 (scheduled listing refresh)";
@@ -101,7 +105,7 @@ const DJ_ONLY_RE = /\bDJ\b/;
 function parseArgs(argv) {
   const out = {
     dataDir: path.join(__dirname, "..", "data"),
-    venues: null, limit: 25, dryRun: false,
+    venues: null, limit: 25, backfillLimit: null, dryRun: false,
     chunk: process.env.REFRESH_CHUNK ? parseInt(process.env.REFRESH_CHUNK, 10) : null,
     chunks: process.env.REFRESH_CHUNKS ? parseInt(process.env.REFRESH_CHUNKS, 10) : 4,
   };
@@ -110,6 +114,8 @@ function parseArgs(argv) {
     if (a === "--data") out.dataDir = argv[++i];
     else if (a === "--venues") out.venues = argv[++i].split(",").map((s) => s.trim()).filter(Boolean);
     else if (a === "--limit") out.limit = parseInt(argv[++i], 10) || 0;
+    else if (a === "--backfill-limit") out.backfillLimit = parseInt(argv[++i], 10) || 0;
+    else if (a === "--no-backfill") out.backfillLimit = 0;
     else if (a === "--dry-run") out.dryRun = true;
     else if (a === "--chunk") out.chunk = parseInt(argv[++i], 10) || null;
     else if (a === "--chunks") out.chunks = parseInt(argv[++i], 10) || 4;
@@ -214,15 +220,10 @@ function easternDateTime(start) {
   return { date: s.slice(0, 10), time: formatTime12(s) };
 }
 
-function truncateDescription(text) {
-  let t = text.replace(/\s+/g, " ").trim();
-  // Keep at most two sentences / DESCRIPTION_MAX_CHARS.
-  const sentences = t.match(/[^.!?]+[.!?]+["')\]]?\s*/g);
-  if (sentences && sentences.length > 0) {
-    t = sentences.slice(0, 2).join("").trim();
-  }
-  if (t.length > DESCRIPTION_MAX_CHARS) t = t.slice(0, DESCRIPTION_MAX_CHARS - 1).trimEnd() + "…";
-  return t;
+function truncateDescription(text, act = "") {
+  // Quality gate lives in descriptions.mjs: boilerplate/logistics/junk
+  // becomes null, real bios are capped at ~300 chars on a sentence break.
+  return cleanDescription(text, act);
 }
 
 /* ------------------------------------------------------------------ */
@@ -274,7 +275,7 @@ function extractJsonLdEvents(html, pageUrl) {
         time: when.time,
         url: (item.url && String(item.url)) || pageUrl,
         price: priceFromOffers(item.offers),
-        description: item.description ? truncateDescription(stripTags(String(item.description))) : null,
+        description: item.description ? truncateDescription(String(item.description), name) : null,
         genre: item.genre ? String(item.genre) : null,
       });
     }
@@ -714,7 +715,7 @@ function extractSymphonyParkEvents(html, pageUrl) {
     for (let j = i + 1; j < Math.min(lines.length, i + 5); j++) {
       if (/symphony park|southpark mall/i.test(lines[j])) continue;
       if (lines[j].length > 80) {
-        description = truncateDescription(lines[j]);
+        description = truncateDescription(lines[j], act);
         break;
       }
     }
@@ -755,28 +756,11 @@ function dedupeEvents(events) {
   });
 }
 
-// Best description for an act from an event page's HTML.
+// Best description for an act from an event page's HTML: venue-page
+// extraction (JSON-LD / og: / meta / bio paragraph) with the quality
+// gate, implemented in descriptions.mjs.
 function extractDescription(html, act) {
-  // 1) JSON-LD description of a matching event.
-  for (const ev of extractJsonLdEvents(html, "")) {
-    if (ev.description && normalizeAct(ev.act).includes(normalizeAct(act).split(" ")[0])) {
-      return ev.description;
-    }
-  }
-  // 2) Meta description, only if it actually talks about the act.
-  const meta = html.match(/<meta[^>]+name=["']description["'][^>]+content=["']([^"']+)["']/i);
-  const firstWord = normalizeAct(act).split(" ").find((w) => w.length >= 3);
-  if (meta && firstWord) {
-    const text = decodeEntities(meta[1]).trim();
-    if (text.length > 60 && text.toLowerCase().includes(firstWord)) return truncateDescription(text);
-  }
-  // 3) First substantial paragraph mentioning the act.
-  const paras = html.match(/<p[^>]*>([\s\S]{80,2000}?)<\/p>/gi) || [];
-  for (const p of paras) {
-    const text = stripTags(p);
-    if (text.length > 80 && firstWord && text.toLowerCase().includes(firstWord)) return truncateDescription(text);
-  }
-  return null;
+  return extractDescriptionFromHtml(html, act);
 }
 
 /* ------------------------------------------------------------------ */
@@ -810,7 +794,7 @@ function mergeShows(existing, found, venueName, city = "charlotte") {
       existing.push({
         act: f.act, date: f.date, time: f.time || null, venue: f.venue, city,
         genre: f.genre || null, price: f.price || null, url: f.url || null,
-        description: f.description || null, descriptionSourceUrl: f.description && f.url ? f.url : null,
+        description: cleanDescription(f.description, f.act), descriptionSourceUrl: cleanDescription(f.description, f.act) && f.url ? f.url : null,
       });
       byKey.set(key, existing[existing.length - 1]);
       added++;
@@ -819,8 +803,9 @@ function mergeShows(existing, found, venueName, city = "charlotte") {
       for (const field of ["time", "price", "url", "genre"]) {
         if (f[field] && !cur[field]) { cur[field] = f[field]; changed = true; }
       }
-      if (f.description && !cur.description) {
-        cur.description = f.description;
+      const foundDesc = cleanDescription(f.description, f.act);
+      if (foundDesc && !cur.description) {
+        cur.description = foundDesc;
         cur.descriptionSourceUrl = f.url || null;
         changed = true;
       }
@@ -1042,7 +1027,7 @@ async function fetchTribeEvents(venue) {
       act, date: when.date, time: ev.all_day ? null : when.time,
       url: ev.url || venue.events_url,
       price,
-      description: ev.description ? truncateDescription(stripTags(String(ev.description))) : null,
+      description: ev.description ? truncateDescription(String(ev.description), act) : null,
       genre: null,
     });
   }
@@ -1145,21 +1130,30 @@ async function checkVenue(venue) {
 /* description enrichment                                              */
 /* ------------------------------------------------------------------ */
 
-async function enrichDescriptions(shows, limit, venueNames = null) {
+async function enrichDescriptions(shows, limit, venueNames = null, cache = null) {
   // In a chunked run only the chunk's own venues are enriched, so the
   // fetch count stays bounded per run; a full run enriches all venues.
-  const targets = shows.filter((s) => !s.description && s.url && (!venueNames || venueNames.has(s.venue)));
+  // One fetch per act: a found description propagates to every show by
+  // that act and is cached in data/descriptions.json.
+  const targets = [];
+  const seen = new Set();
+  for (const s of shows) {
+    if (s.description || !s.url || (venueNames && !venueNames.has(s.venue))) continue;
+    const key = s.act.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    targets.push(s);
+  }
   let enriched = 0;
   for (const show of targets.slice(0, limit)) {
     try {
       const html = await fetchText(show.url);
       const desc = extractDescription(html, show.act);
       if (desc) {
-        show.description = desc;
-        show.descriptionSourceUrl = show.url;
-        enriched++;
+        if (cache) enriched += recordVenueDescription(shows, cache, show.act, desc, show.url);
+        else { show.description = desc; show.descriptionSourceUrl = show.url; enriched++; }
       }
-    } catch { /* leave null; try again next run */ }
+    } catch { /* leave null; backfill sources get their turn */ }
     await sleep(300);
   }
   return enriched;
@@ -1181,6 +1175,19 @@ export async function runRefresh(opts = {}) {
   const shows = loadJson(path.join(dataDir, "shows.json"), []);
   const venues = loadJson(path.join(dataDir, "venues.json"), []);
   const meta = loadJson(path.join(dataDir, "meta.json"), {});
+  const descCache = loadJson(path.join(dataDir, "descriptions.json"), emptyDescriptionCache());
+  if (!descCache.entries) descCache.entries = {};
+  // Quality gate on descriptions already on file: junk (ticket
+  // boilerplate, act-name repeats) becomes honestly empty, then the
+  // cache / venue extraction / backfill refill from real sources.
+  let clearedJunk = 0;
+  for (const show of shows) {
+    if (!show.description) continue;
+    const cleaned = cleanDescription(show.description, show.act);
+    if (!cleaned) { show.description = null; show.descriptionSourceUrl = null; clearedJunk++; }
+    else show.description = cleaned;
+  }
+  applyDescriptionCache(shows, descCache);
 
   // Chunk first, then the --venues filter, so the two intersect.
   const chunkVenues = selectChunk(venues, chunk, chunks);
@@ -1243,8 +1250,17 @@ export async function runRefresh(opts = {}) {
   // In a chunked run only this chunk's venues are enriched (still capped
   // at --limit fetches), so the run stays inside the function time limit.
   report.enriched = await enrichDescriptions(
-    shows, enrichLimit, new Set(selected.map((v) => v.name)),
+    shows, enrichLimit, new Set(selected.map((v) => v.name)), descCache,
   );
+  // Wikipedia -> MusicBrainz backfill for acts still missing one
+  // (strict matching, cached in data/descriptions.json). Bounded per
+  // run so serverless chunks stay inside their time limit; the daily
+  // full run works through the backlog.
+  const backfillLimit = opts.backfillLimit ?? (chunk ? 8 : 40);
+  report.descriptionBackfill = backfillLimit > 0
+    ? await backfillDescriptions(shows, descCache, { limit: backfillLimit })
+    : null;
+  report.clearedJunkDescriptions = clearedJunk;
 
   // Refresh per-venue show counts.
   const counts = {};
@@ -1260,6 +1276,7 @@ export async function runRefresh(opts = {}) {
 
   if (!dryRun) {
     writeJsonAtomic(path.join(dataDir, "shows.json"), shows);
+    writeJsonAtomic(path.join(dataDir, "descriptions.json"), descCache);
     writeJsonAtomic(path.join(dataDir, "venues.json"), venues);
     writeJsonAtomic(path.join(dataDir, "meta.json"), {
       ...meta,

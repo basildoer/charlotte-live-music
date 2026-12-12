@@ -65,6 +65,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { mergeShows } from "./refresh.mjs";
 import { commitFiles, githubConfigFromEnv } from "./github.mjs";
+import { cleanDescription } from "./descriptions.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -108,8 +109,10 @@ function normalizeShow(s) {
   return {
     act: s.act, date: s.date, time: s.time || null, venue: s.venue,
     genre: s.genre || null, price: s.price || null, url: s.url || null,
-    description: s.description || null,
-    descriptionSourceUrl: s.descriptionSourceUrl || (s.description && s.url ? s.url : null),
+    // Same quality gate as the refresh: junk descriptions never land.
+    description: cleanDescription(s.description, s.act),
+    descriptionSourceUrl: cleanDescription(s.description, s.act)
+      ? (s.descriptionSourceUrl || s.url || null) : null,
   };
 }
 

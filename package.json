@@ -1,1 +1,15 @@
-{"description":"Live music at Charlotte venues and breweries — static site plus scheduled listing refresh.","engines":{"node":">=18"},"name":"charlotte-live-music","private":true,"scripts":{"refresh":"node refresh/refresh.mjs --data ./data","refresh:dry-run":"node refresh/refresh.mjs --data ./data --dry-run"},"type":"module","version":"1.0.0"}
+{
+  "description": "Live music at Charlotte venues and breweries \u2014 static site plus scheduled listing refresh.",
+  "engines": {
+    "node": ">=18"
+  },
+  "name": "charlotte-live-music",
+  "private": true,
+  "scripts": {
+    "refresh": "node refresh/refresh.mjs --data ./data",
+    "refresh:dry-run": "node refresh/refresh.mjs --data ./data --dry-run",
+    "backfill-descriptions": "node refresh/backfill-descriptions.mjs --data ./data"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

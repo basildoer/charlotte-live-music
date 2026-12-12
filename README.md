@@ -51,10 +51,17 @@ A static site plus a scheduled listing refresh:
   refresh is the backstop, and the Refresh button triggers an on-demand
   check. On plain static hosting with no functions, the button re-reads the
   data files and reports freshness instead.
-- Descriptions on file in the Dec 11, 2026 data: **34 of 279 shows**.
-  Each was taken from a venue or act source and stored with its source
-  URL. The rest are filled in over time by the refresh script's
-  enrichment step — never invented.
+- Descriptions are automated (Dec 11, 2026 decision): venue event pages
+  first (JSON-LD / og: / meta description or a bio paragraph, extracted
+  at refresh time), then Wikipedia, then MusicBrainz as backfill with
+  strict matching — ambiguous matches are rejected, because a wrong
+  band's bio is worse than none. Every description is stored with its
+  source URL and capped at ~300 characters. A quality gate clears junk
+  (ticket boilerplate, act-name repeats, beer releases) instead of
+  showing it. Results cache in `data/descriptions.json` (including
+  negatives, rechecked after 30 days) so refresh does not re-query.
+  Genre is never auto-filled from these sources. Standalone run:
+  `node refresh/backfill-descriptions.mjs --data ./data`.
 
 ## Preview locally
 
@@ -318,10 +325,13 @@ Other honest limits:
   app's browser-based refresh gets through more often.
 - **Genre is almost never in structured data**, so the script leaves genre
   null unless a source explicitly states one — same rule as the app.
-- **Descriptions** are filled only from a fetched event page (JSON-LD
-  description, meta description, or a paragraph that mentions the act),
-  stored with the source URL. Enrichment is capped at 25 fetches per run
-  by default.
+- **Descriptions** are filled from a fetched venue event page first
+  (JSON-LD / og: / meta description or a scored bio paragraph), then
+  Wikipedia, then MusicBrainz (`refresh/descriptions.mjs`), always with
+  the source URL and a quality gate that rejects boilerplate. Venue
+  enrichment is capped at 25 fetches per run by default; backfill checks
+  40 acts per full run (8 per serverless chunk), cached in
+  `data/descriptions.json`.
 - **A failed Actions run never deletes listings.** Only shows whose date
   is past are dropped. That also means a show that disappears from a
   venue's page stays listed until it ages out — e.g. Snug Harbor's Dec 16
