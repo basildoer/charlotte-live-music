@@ -3805,7 +3805,7 @@
       "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
       "source": "venue",
       "extractorVersion": 2,
-      "checkedAt": "2026-12-12T05:18:03.726Z"
+      "checkedAt": "2026-12-12T05:18:04.136Z"
     },
     "charlotte hornets vs los angeles lakers": {
       "act": "Charlotte Hornets vs. Los Angeles Lakers",
@@ -3814,7 +3814,7 @@
       "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
       "source": "venue",
       "extractorVersion": 2,
-      "checkedAt": "2026-12-12T05:18:05.045Z"
+      "checkedAt": "2026-12-12T05:18:05.503Z"
     },
     "charlotte hornets vs boston celtics": {
       "act": "Charlotte Hornets vs. Boston Celtics",
@@ -3823,7 +3823,7 @@
       "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
       "source": "venue",
       "extractorVersion": 2,
-      "checkedAt": "2026-12-12T05:18:05.712Z"
+      "checkedAt": "2026-12-12T05:18:06.181Z"
     },
     "charlotte hornets vs golden state warriors": {
       "act": "Charlotte Hornets vs. Golden State Warriors",
@@ -3832,47 +3832,47 @@
       "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
       "source": "venue",
       "extractorVersion": 2,
-      "checkedAt": "2026-12-12T05:18:06.043Z"
+      "checkedAt": "2026-12-12T05:18:06.511Z"
     },
     "time sawyer live oklawaha": {
       "act": "Time Sawyer LIVE @ Oklawaha!",
       "status": "none",
-      "checkedAt": "2026-12-12T05:18:06.961Z"
+      "checkedAt": "2026-12-12T05:18:22.999Z"
     },
     "dan clare duo live oklawaha": {
       "act": "Dan Clare Duo LIVE @ Oklawaha!",
       "status": "none",
-      "checkedAt": "2026-12-12T05:18:13.071Z"
+      "checkedAt": "2026-12-12T05:18:23.318Z"
     },
     "club rewind live oklawaha": {
       "act": "Club Rewind LIVE @ Oklawaha!",
       "status": "none",
-      "checkedAt": "2026-12-12T05:18:29.001Z"
+      "checkedAt": "2026-12-12T05:18:24.424Z"
     },
     "highway 52 and 8211 live oklawaha": {
       "act": "Highway 52 &#8211; LIVE @ Oklawaha!",
       "status": "none",
-      "checkedAt": "2026-12-12T05:18:29.329Z"
+      "checkedAt": "2026-12-12T05:18:41.237Z"
     },
     "hot wheels monster trucks live color bash": {
       "act": "Hot Wheels Monster Trucks Live Color Bash",
       "status": "none",
-      "checkedAt": "2026-12-12T05:18:30.428Z"
+      "checkedAt": "2026-12-12T05:18:57.212Z"
     },
     "charlotte hornets vs milwaukee bucks": {
       "act": "Charlotte Hornets vs. Milwaukee Bucks",
       "status": "none",
-      "checkedAt": "2026-12-12T05:18:47.166Z"
+      "checkedAt": "2026-12-12T05:19:13.221Z"
     },
     "charlotte hornets vs dallas mavericks": {
       "act": "Charlotte Hornets vs. Dallas Mavericks",
       "status": "none",
-      "checkedAt": "2026-12-12T05:19:03.100Z"
+      "checkedAt": "2026-12-12T05:19:18.869Z"
     },
     "charlotte hornets vs minnesota timberwolves": {
       "act": "Charlotte Hornets vs. Minnesota Timberwolves",
       "status": "none",
-      "checkedAt": "2026-12-12T05:19:08.930Z"
+      "checkedAt": "2026-12-12T05:19:19.196Z"
     }
   }
 }
