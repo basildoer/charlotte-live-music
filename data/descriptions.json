@@ -3798,135 +3798,81 @@
       "note": "Kingfishr, Ireland (single-word name, non-US, uncorroborated)",
       "checkedAt": "2026-12-12T04:27:03.605Z"
     },
-    "charlotte hornets vs toronto raptors": {
-      "act": "Charlotte Hornets vs. Toronto Raptors",
+    "charlotte hornets vs houston rockets": {
+      "act": "Charlotte Hornets vs. Houston Rockets",
       "status": "found",
       "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
       "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
       "source": "venue",
       "extractorVersion": 2,
-      "checkedAt": "2026-12-12T05:16:51.210Z"
+      "checkedAt": "2026-12-12T05:18:03.726Z"
     },
-    "charlotte hornets vs los angeles clippers": {
-      "act": "Charlotte Hornets vs. Los Angeles Clippers",
+    "charlotte hornets vs los angeles lakers": {
+      "act": "Charlotte Hornets vs. Los Angeles Lakers",
       "status": "found",
       "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
       "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
       "source": "venue",
       "extractorVersion": 2,
-      "checkedAt": "2026-12-12T05:16:51.849Z"
+      "checkedAt": "2026-12-12T05:18:05.045Z"
     },
-    "charlotte hornets vs oklahoma city thunder": {
-      "act": "Charlotte Hornets vs. Oklahoma City Thunder",
+    "charlotte hornets vs boston celtics": {
+      "act": "Charlotte Hornets vs. Boston Celtics",
       "status": "found",
       "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
       "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
       "source": "venue",
       "extractorVersion": 2,
-      "checkedAt": "2026-12-12T05:16:52.178Z"
+      "checkedAt": "2026-12-12T05:18:05.712Z"
     },
-    "charlotte hornets vs portland trail blazers": {
-      "act": "Charlotte Hornets vs. Portland Trail Blazers",
+    "charlotte hornets vs golden state warriors": {
+      "act": "Charlotte Hornets vs. Golden State Warriors",
       "status": "found",
       "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
       "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
       "source": "venue",
       "extractorVersion": 2,
-      "checkedAt": "2026-12-12T05:16:53.753Z"
-    },
-    "charlotte hornets vs philadelphia 76ers": {
-      "act": "Charlotte Hornets vs. Philadelphia 76ers",
-      "status": "found",
-      "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
-      "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
-      "source": "venue",
-      "extractorVersion": 2,
-      "checkedAt": "2026-12-12T05:16:55.050Z"
-    },
-    "charlotte hornets vs orlando magic": {
-      "act": "Charlotte Hornets vs. Orlando Magic",
-      "status": "found",
-      "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
-      "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
-      "source": "venue",
-      "extractorVersion": 2,
-      "checkedAt": "2026-12-12T05:16:56.031Z"
-    },
-    "charlotte hornets vs san antonio spurs": {
-      "act": "Charlotte Hornets vs. San Antonio Spurs",
-      "status": "found",
-      "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
-      "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
-      "source": "venue",
-      "extractorVersion": 2,
-      "checkedAt": "2026-12-12T05:16:56.358Z"
-    },
-    "charlotte hornets vs cleveland cavaliers": {
-      "act": "Charlotte Hornets vs. Cleveland Cavaliers",
-      "status": "found",
-      "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
-      "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
-      "source": "venue",
-      "extractorVersion": 2,
-      "checkedAt": "2026-12-12T05:16:56.685Z"
-    },
-    "charlotte hornets vs atlanta hawks": {
-      "act": "Charlotte Hornets vs. Atlanta Hawks",
-      "status": "found",
-      "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
-      "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
-      "source": "venue",
-      "extractorVersion": 2,
-      "checkedAt": "2026-12-12T05:16:57.013Z"
-    },
-    "charlotte hornets vs denver nuggets": {
-      "act": "Charlotte Hornets vs. Denver Nuggets",
-      "status": "found",
-      "description": "Name Email + = Subscribe Charlotte Events is an independent events guide for Charlotte, NC. Published by Live Entertainment Guide LLC through Live Entertainment Network .",
-      "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
-      "source": "venue",
-      "extractorVersion": 2,
-      "checkedAt": "2026-12-12T05:16:57.339Z"
+      "checkedAt": "2026-12-12T05:18:06.043Z"
     },
     "time sawyer live oklawaha": {
       "act": "Time Sawyer LIVE @ Oklawaha!",
       "status": "none",
-      "checkedAt": "2026-12-12T05:17:04.120Z"
+      "checkedAt": "2026-12-12T05:18:06.961Z"
     },
     "dan clare duo live oklawaha": {
       "act": "Dan Clare Duo LIVE @ Oklawaha!",
       "status": "none",
-      "checkedAt": "2026-12-12T05:17:04.434Z"
+      "checkedAt": "2026-12-12T05:18:13.071Z"
     },
     "club rewind live oklawaha": {
       "act": "Club Rewind LIVE @ Oklawaha!",
       "status": "none",
-      "checkedAt": "2026-12-12T05:17:21.710Z"
+      "checkedAt": "2026-12-12T05:18:29.001Z"
     },
     "highway 52 and 8211 live oklawaha": {
       "act": "Highway 52 &#8211; LIVE @ Oklawaha!",
       "status": "none",
-      "checkedAt": "2026-12-12T05:17:22.148Z"
+      "checkedAt": "2026-12-12T05:18:29.329Z"
     },
     "hot wheels monster trucks live color bash": {
       "act": "Hot Wheels Monster Trucks Live Color Bash",
       "status": "none",
-      "checkedAt": "2026-12-12T05:17:23.133Z"
+      "checkedAt": "2026-12-12T05:18:30.428Z"
     },
-    "charlotte hornets vs houston rockets": {
-      "act": "Charlotte Hornets vs. Houston Rockets",
+    "charlotte hornets vs milwaukee bucks": {
+      "act": "Charlotte Hornets vs. Milwaukee Bucks",
       "status": "none",
-      "checkedAt": "2026-12-12T05:17:24.229Z"
+      "checkedAt": "2026-12-12T05:18:47.166Z"
     },
-    "charlotte hornets vs los angeles lakers": {
-      "act": "Charlotte Hornets vs. Los Angeles Lakers",
+    "charlotte hornets vs dallas mavericks": {
+      "act": "Charlotte Hornets vs. Dallas Mavericks",
       "status": "none",
-      "checkedAt": "2026-12-12T05:17:41.862Z"
+      "checkedAt": "2026-12-12T05:19:03.100Z"
     },
-    "charlotte hornets vs boston celtics": {
-      "act": "Charlotte Hornets vs. Boston Celtics",
+    "charlotte hornets vs minnesota timberwolves": {
+      "act": "Charlotte Hornets vs. Minnesota Timberwolves",
       "status": "none",
-      "checkedAt": "2026-12-12T05:17:42.206Z"
+      "checkedAt": "2026-12-12T05:19:08.930Z"
     }
   }
 }
