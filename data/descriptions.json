@@ -3921,33 +3921,33 @@
       "sourceUrl": "https://charlotte.events/venue/spectrum-center/",
       "source": "venue",
       "extractorVersion": 2,
-      "checkedAt": "2026-12-12T11:53:49.213Z"
+      "checkedAt": "2026-12-12T11:53:49.414Z"
     },
     "cosmic relief w shane mauss with music from matt mcdonald of perpetual groove": {
       "act": "Cosmic Relief w/ Shane Mauss, with music from Matt McDonald of Perpetual Groove",
       "status": "none",
-      "checkedAt": "2026-12-12T11:53:51.732Z"
+      "checkedAt": "2026-12-12T11:53:52.818Z"
     },
     "throwback thursday": {
       "act": "Throwback Thursday",
       "status": "none",
-      "checkedAt": "2026-12-12T11:53:52.695Z"
+      "checkedAt": "2026-12-12T11:53:54.478Z"
     },
     "wwe smackdown": {
       "act": "WWE: Smackdown",
       "status": "none",
-      "checkedAt": "2026-12-12T11:53:54.371Z"
+      "checkedAt": "2026-12-12T11:53:55.111Z"
     },
     "feid": {
       "act": "Feid",
       "status": "ambiguous",
       "note": "Feid, Colombia (single-word name, non-US, uncorroborated)",
-      "checkedAt": "2026-12-12T11:53:56.030Z"
+      "checkedAt": "2026-12-12T11:53:57.416Z"
     },
     "gracie abrams and grace ives": {
       "act": "Gracie Abrams & Grace Ives",
       "status": "none",
-      "checkedAt": "2026-12-12T11:53:56.975Z"
+      "checkedAt": "2026-12-12T11:54:05.367Z"
     }
   }
 }
