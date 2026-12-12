@@ -1,6 +1,7 @@
 [
   {
     "name": "Amor Artis Brewing",
+    "city": "charlotte",
     "address": "204 Main St, Fort Mill, SC 29715",
     "kind": "brewery",
     "events_url": "https://amorartisbrewing.com/fort-mill-amor-artis-brewing-events/list/?tribe-bar-date=2026-11-14",
@@ -9,6 +10,7 @@
   },
   {
     "name": "Amos' Southend",
+    "city": "charlotte",
     "address": "1423 S Tryon St, Charlotte, NC 28203",
     "kind": "venue",
     "events_url": "http://amossouthend.com/",
@@ -17,6 +19,7 @@
   },
   {
     "name": "Anne Springs Close Greenway (Summer Concert Series)",
+    "city": "charlotte",
     "address": "Comporium Amphitheater, Dairy Barn Entrance, 291 Dairy Barn Lane, Fort Mill, SC 29715",
     "kind": "venue",
     "events_url": "https://www.ascgreenway.org/events/signature-events/summer-concert-series/",
@@ -25,6 +28,7 @@
   },
   {
     "name": "Anne Springs Close Greenway (Greenway Canteen)",
+    "city": "charlotte",
     "address": "Greenway Canteen at Lake Haigler Entrance, 2570 Lake Haigler Drive, Fort Mill, SC 29715",
     "kind": "venue",
     "events_url": "https://www.ascgreenway.org/event/live-music-at-the-greenway-canteen-2026/all/",
@@ -33,6 +37,7 @@
   },
   {
     "name": "Birdsong Brewing",
+    "city": "charlotte",
     "address": "1016 N Davidson St, Charlotte, NC 28206",
     "kind": "brewery",
     "events_url": "https://birdsongbrewing.com/events",
@@ -41,6 +46,7 @@
   },
   {
     "name": "Bojangles Coliseum",
+    "city": "charlotte",
     "address": "2700 E Independence Blvd, Charlotte, NC 28205",
     "kind": "venue",
     "events_url": "https://www.ticketmaster.com/bojangles-coliseum-tickets-charlotte/venue/368653?camefrom=cfc_bojangles_website_boxoffice",
@@ -49,6 +55,7 @@
   },
   {
     "name": "Booth Playhouse",
+    "city": "charlotte",
     "address": "130 N Tryon St, Charlotte, NC",
     "kind": "venue",
     "events_url": "https://www.blumenthalarts.org/offers/",
@@ -57,6 +64,7 @@
   },
   {
     "name": "Club West Brewing",
+    "city": "charlotte",
     "address": "2151 Hawkins Street, Charlotte, NC 28203",
     "kind": "brewery",
     "events_url": "https://www.clubwestbrew.com/",
@@ -65,6 +73,7 @@
   },
   {
     "name": "Divine Barrel Brewing",
+    "city": "charlotte",
     "address": "3701 N Davidson St, Charlotte, NC 28205",
     "kind": "brewery",
     "events_url": "https://divinebarrel.com/upcoming-events/category/concert/page/4/?tribe-bar-date=2026-02-27",
@@ -73,6 +82,7 @@
   },
   {
     "name": "Eighty Eights",
+    "city": "charlotte",
     "address": "4237 Raleigh St Ste 3, Charlotte, NC 28213",
     "kind": "venue",
     "events_url": "https://www.eventbrite.com/e/bop-theory-jazz-jam-tickets-1962544752184?aff=ebdssbcategorybrowse",
@@ -81,6 +91,7 @@
   },
   {
     "name": "Free Range Brewing",
+    "city": "charlotte",
     "address": "2320 N Davidson St, Charlotte, NC",
     "kind": "brewery",
     "events_url": "https://freerangebrewing.com/events",
@@ -89,6 +100,7 @@
   },
   {
     "name": "Knight Theater",
+    "city": "charlotte",
     "address": "430 S Tryon St, Charlotte, NC 28202",
     "kind": "venue",
     "events_url": "https://www.blumenthalarts.org/offers/",
@@ -97,6 +109,7 @@
   },
   {
     "name": "Lore Brewing",
+    "city": "charlotte",
     "address": "1218 Rosemont Dr, Indian Land, SC 29707",
     "kind": "brewery",
     "events_url": null,
@@ -105,6 +118,7 @@
   },
   {
     "name": "Middle C Jazz",
+    "city": "charlotte",
     "address": "300 S Brevard St, Charlotte, NC 28202",
     "kind": "venue",
     "events_url": "https://middlecjazz.com/events/",
@@ -113,6 +127,7 @@
   },
   {
     "name": "Neighborhood Theatre",
+    "city": "charlotte",
     "address": "511 E 36th St, Charlotte, NC",
     "kind": "venue",
     "events_url": null,
@@ -121,6 +136,7 @@
   },
   {
     "name": "NoDa Brewing Company",
+    "city": "charlotte",
     "address": "2921 N Tryon St, Charlotte, NC 28206",
     "kind": "brewery",
     "events_url": null,
@@ -129,6 +145,7 @@
   },
   {
     "name": "Olde Mecklenburg Brewery (Ballantyne)",
+    "city": "charlotte",
     "address": "15025 Bowl St, Charlotte, NC 28277",
     "kind": "brewery",
     "events_url": null,
@@ -137,6 +154,7 @@
   },
   {
     "name": "Olde Mecklenburg Brewery (LoSo)",
+    "city": "charlotte",
     "address": "4150 Yancey Rd, Charlotte, NC 28217",
     "kind": "brewery",
     "events_url": null,
@@ -145,6 +163,7 @@
   },
   {
     "name": "Ovens Auditorium",
+    "city": "charlotte",
     "address": "2900 E Independence Blvd, Charlotte, NC 28205",
     "kind": "venue",
     "events_url": "https://www.ticketmaster.com/ovens-auditorium-tickets-charlotte/venue/368656",
@@ -153,6 +172,7 @@
   },
   {
     "name": "Petra's",
+    "city": "charlotte",
     "address": "1919 Commonwealth Ave, Charlotte, NC",
     "kind": "venue",
     "events_url": "https://petrasbar.com/",
@@ -161,6 +181,7 @@
   },
   {
     "name": "Replay Brewing",
+    "city": "charlotte",
     "address": "1317 Broadcloth St, Fort Mill, SC 29715",
     "kind": "brewery",
     "events_url": "https://www.replaybrewing.com/",
@@ -169,6 +190,7 @@
   },
   {
     "name": "Resident Culture Brewing",
+    "city": "charlotte",
     "address": "2101 Central Ave, Charlotte, NC 28205",
     "kind": "brewery",
     "events_url": "https://residentculturebrewing.com/event/apres-ski-party-2026-11-13/",
@@ -177,6 +199,7 @@
   },
   {
     "name": "Snug Harbor",
+    "city": "charlotte",
     "address": "1228 Gordon St, Charlotte, NC 28205",
     "kind": "venue",
     "events_url": "http://snugrock.com",
@@ -185,6 +208,7 @@
   },
   {
     "name": "Spectrum Center",
+    "city": "charlotte",
     "address": "333 E Trade St, Charlotte, NC 28202",
     "kind": "venue",
     "events_url": "https://charlotte.events/venue/spectrum-center/",
@@ -193,6 +217,7 @@
   },
   {
     "name": "Symphony Park",
+    "city": "charlotte",
     "address": "4400 Sharon Rd, Charlotte, NC 28211 (SouthPark Mall)",
     "kind": "venue",
     "events_url": "https://www.charlottesymphony.org/summer-pops/",
@@ -201,6 +226,7 @@
   },
   {
     "name": "TD Amp Ballantyne",
+    "city": "charlotte",
     "address": "11115 Upper Avenue, Charlotte, NC 28277",
     "kind": "venue",
     "events_url": "https://tdampballantyne.com/calendar",
@@ -209,6 +235,7 @@
   },
   {
     "name": "The Evening Muse",
+    "city": "charlotte",
     "address": "3227 N Davidson St, Charlotte, NC 28205",
     "kind": "venue",
     "events_url": "https://www.eventbrite.com/cc/december-2026-4856679?aff=odclrlmcfto",
@@ -217,6 +244,7 @@
   },
   {
     "name": "The Fillmore Charlotte",
+    "city": "charlotte",
     "address": "820 Hamilton St, Charlotte, NC",
     "kind": "venue",
     "events_url": null,
@@ -225,6 +253,7 @@
   },
   {
     "name": "The Milestone",
+    "city": "charlotte",
     "address": "3400 Tuckaseegee Rd, Charlotte, NC 28208",
     "kind": "venue",
     "events_url": "https://themilestone.club/",
@@ -233,6 +262,7 @@
   },
   {
     "name": "The Underground",
+    "city": "charlotte",
     "address": "820 Hamilton St, Charlotte, NC",
     "kind": "venue",
     "events_url": null,
@@ -241,6 +271,7 @@
   },
   {
     "name": "Tommy's Pub",
+    "city": "charlotte",
     "address": "3124 Eastway Dr Ste 710, Charlotte, NC 28205",
     "kind": "venue",
     "events_url": null,
@@ -249,6 +280,7 @@
   },
   {
     "name": "Town Brewing Co.",
+    "city": "charlotte",
     "address": "800 Grandin Rd, Charlotte, NC",
     "kind": "brewery",
     "events_url": null,
@@ -257,6 +289,7 @@
   },
   {
     "name": "Triple C Brewing",
+    "city": "charlotte",
     "address": "2900 Griffith St, Charlotte, NC 28203",
     "kind": "brewery",
     "events_url": "https://triplecbrewing.com/live-music-events",
@@ -265,6 +298,7 @@
   },
   {
     "name": "U.S. National Whitewater Center",
+    "city": "charlotte",
     "address": "5000 Whitewater Center Parkway, Charlotte, NC 28214",
     "kind": "venue",
     "events_url": "https://whitewater.org/events-races/river-jam/",
@@ -273,6 +307,7 @@
   },
   {
     "name": "Visulite Theatre",
+    "city": "charlotte",
     "address": "1615 Elizabeth Ave, Charlotte, NC",
     "kind": "venue",
     "events_url": "https://visulite.com/",
@@ -281,6 +316,7 @@
   },
   {
     "name": "Wooden Robot Brewery (Brewery, South End)",
+    "city": "charlotte",
     "address": "1440 S Tryon St, Charlotte, NC 28203",
     "kind": "brewery",
     "events_url": "https://woodenrobotbrewery.com/event/krampus-krawl-2026-2026-12-05/",
@@ -289,10 +325,209 @@
   },
   {
     "name": "Wooden Robot Brewery (The Chamber, NoDa)",
+    "city": "charlotte",
     "address": "416 E 36th St #100, Charlotte, NC 28205",
     "kind": "brewery",
     "events_url": "https://woodenrobotbrewery.com/event/krampus-krawl-2026-2026-12-05/",
     "note": "Krampus Krawl live music was at The Chamber on Dec 5 (before the window). The monthly 36th Street Market with live music ended its season Oct 31; no Dec 8-Feb 6 live-music acts listed.",
     "showCount": 0
+  },
+  {
+    "name": "Asheville Music Hall",
+    "city": "asheville",
+    "address": "31 Patton Ave, Asheville, NC",
+    "kind": "venue",
+    "events_url": "https://ashevillemusichall.com/all-shows/",
+    "note": "Source checked Dec 11, 2026 on venue's own all-shows page; One Stop room shows split to The One Stop where identifiable. Dance-night/DJ-style recurring nights with no named act excluded. Prices not stated on listing page, so null. Includes later shows beyond Feb 11, 2027.",
+    "showCount": 24
+  },
+  {
+    "name": "Asheville Yards Amphitheater",
+    "city": "asheville",
+    "address": "75 Coxe Ave, Asheville, NC 28801",
+    "kind": "venue",
+    "events_url": "https://ashevilleyards.com/calendar",
+    "note": "Source checked Dec 11, 2026 (venue calendar + its /api/collections?slug=events feed). Directory-only for this window: all 33 dated listings Dec 11, 2026-Jan 18, 2027 are AVL Skating Rink ice-rink sessions (excluded as non-music); next concert in feed is May 2, 2027, outside window. No winter concerts listed.",
+    "showCount": 0
+  },
+  {
+    "name": "Barley's Taproom",
+    "city": "asheville",
+    "address": "42 Biltmore Ave, Asheville, NC",
+    "kind": "venue",
+    "events_url": "https://www.barleystaproom.com/new-events-2",
+    "note": "Source checked Dec 11, 2026: venue Squarespace events page (?format=json). Posted listings run through Jan 8, 2027 only. DJ sets and Dec 12 J. Dose LP listening party excluded. Dec 11 4:00 PM Aaron Woody Wood Trio included per window (already played by evening check). Thursday Night Funk listed 7:00 PM; body says music starts 8 PM.",
+    "showCount": 12
+  },
+  {
+    "name": "Bold Rock Mills River",
+    "city": "asheville",
+    "address": "72 School House Rd, Mills River, NC",
+    "kind": "brewery",
+    "events_url": "https://millsriver.boldrock.com/taproomevents",
+    "note": "Source checked Dec 11, 2026 (venue taproom events page + Squarespace ?format=json upcoming). Only 'Live Music: artist' entries through Dec 26, 2026; nothing posted for Jan-Feb 2027. Caveat: Dec 18 Christmas Steal the Pint entry also mentions Finklestein 3 live at 6 PM, conflicting with the same-night Live Music: Brooks & McCoy 6-9 PM entry - only Brooks & McCoy included, verify with venue.",
+    "showCount": 5
+  },
+  {
+    "name": "Eulogy",
+    "city": "asheville",
+    "address": "10 Buxton Ave, Asheville, NC",
+    "kind": "venue",
+    "events_url": "https://burialbeer.com/pages/eulogy",
+    "note": "Source checked Dec 11, 2026 on venue's own Burial Beer Eulogy page, which links exclusively to its Dice venue page (https://dice.fm/venue/eulogy-7bd7) for listings/tickets; dated shows taken from that Dice page per instructions. DJ/dance/drag/presentation parties excluded.",
+    "showCount": 17
+  },
+  {
+    "name": "French Broad River Brewery",
+    "city": "asheville",
+    "address": "101 Fairview Rd, Asheville, NC",
+    "kind": "brewery",
+    "events_url": "https://www.frenchbroadbrewery.com/special-events/",
+    "note": "Source checked Dec 11, 2026: venue special-events, weekly-events and events pages plus venue iCal export for Feb dates (events page lists 50 at a time through Jan 31). Named/hosted recurring series included (Jazz Brunch with Four Peanuts, Jerry's Dead, Saylor Brothers Jamgrass, Alex Bazemore, Chalwa); trivia/comedy excluded. Dec 14 lists both Alex Bazemore & Friends and That Time of the Month showcase at 6 PM as posted. Feb 6 BMFS pre-party price left null: listing says No Cover but detail page links Eventbrite ticket purchase.",
+    "showCount": 51
+  },
+  {
+    "name": "Ginger's Revenge",
+    "city": "asheville",
+    "address": "829 Riverside Dr, Asheville, NC",
+    "kind": "brewery",
+    "events_url": "https://gingersrevenge.com/events/",
+    "note": "Source checked Dec 11, 2026: venue events pages 1-2 plus detail pages for times. Music only; comedy/trivia/networking/closures excluded. Posted listings end Dec 27, 2026. No prices stated, so price null. Sit A Spell and Jazz Jam are named/hosted recurring jams.",
+    "showCount": 6
+  },
+  {
+    "name": "Harrah's Cherokee Center",
+    "city": "asheville",
+    "address": "87 Haywood St, Asheville, NC",
+    "kind": "venue",
+    "events_url": "https://www.harrahscherokeecenterasheville.com/events-tickets/",
+    "note": "Source checked Dec 11, 2026 on venue's own events page and individual venue event pages for date/time. Music only; sports, dance competitions, comedy, ice show and spoken-word excluded. Prices not stated on venue pages checked, so null. Includes later announced shows beyond Feb 11, 2027.",
+    "showCount": 16
+  },
+  {
+    "name": "Hellbender",
+    "city": "asheville",
+    "address": "155 Thompson St, Asheville, NC",
+    "kind": "venue",
+    "events_url": "https://theorangepeel.net/events/",
+    "note": "Source checked Dec 11, 2026 via The Orange Peel events page where venue is listed as Hellbender (155 Thompson St). Includes later announced big shows beyond Feb 11, 2027.",
+    "showCount": 10
+  },
+  {
+    "name": "Highland Brewing",
+    "city": "asheville",
+    "address": "12 Old Charlotte Hwy, Asheville, NC",
+    "kind": "brewery",
+    "events_url": "https://highlandbrewing.com/calendar/category/live-music/list/?hide_subsequent_recurrences=1",
+    "note": "Directory-only: source checked Dec 11, 2026 but venue site returned 403 Forbidden to curl on homepage, calendar, feed, iCal and Tribe wp-json routes; no verifiable dated shows gathered. Needs live-browser check.",
+    "showCount": 0
+  },
+  {
+    "name": "Oklawaha Brewing",
+    "city": "asheville",
+    "address": "147 1st Ave E, Hendersonville, NC 28792",
+    "kind": "brewery",
+    "events_url": "https://oklawahabrewing.com/events/",
+    "note": "Source checked Dec 11, 2026 (venue events page + Tribe REST API for Dec 11, 2026-Feb 11, 2027). Only 8 events in window, all in December; nothing posted for Jan-Feb 2027.",
+    "showCount": 8
+  },
+  {
+    "name": "One World Brewing",
+    "city": "asheville",
+    "address": "10 Patton Ave / 520 Haywood Rd, Asheville, NC",
+    "kind": "brewery",
+    "events_url": "https://oneworldbrewing.com",
+    "note": "Directory-only: source checked Dec 11, 2026 but venue site returned Cloudflare 403 'Just a moment' challenge to curl on homepage, /events/, sitemap and Tribe wp-json routes; Downtown vs West split not identifiable and no verifiable dated shows gathered. Needs live-browser check.",
+    "showCount": 0
+  },
+  {
+    "name": "Pisgah Brewing",
+    "city": "asheville",
+    "address": "2948 US Highway 70, Black Mountain, NC 28711",
+    "kind": "brewery",
+    "events_url": "https://pisgahbrewing.com/events/",
+    "note": "Source checked Dec 11, 2026 (venue events page). Listings run Dec 12, 2026-Jan 23, 2027 only; nothing posted beyond Jan 23. Excluded 3x Bluegrass Open Jam (generic open jam, no named host). Times are show times.",
+    "showCount": 10
+  },
+  {
+    "name": "Revival Asheville",
+    "city": "asheville",
+    "address": "66 Asheland Ave, Asheville, NC",
+    "kind": "venue",
+    "events_url": "https://revivalavl.com/calendar",
+    "note": "Source checked Dec 11, 2026 on venue's own calendar page (structured Event data / site events API); start times converted from UTC to America/New_York. DJ nights and comedy excluded. Ticket link on venue page is Tixr; url given is venue calendar.",
+    "showCount": 16
+  },
+  {
+    "name": "Sierra Nevada Mills River",
+    "city": "asheville",
+    "address": "100 Sierra Nevada Way, Mills River, NC",
+    "kind": "brewery",
+    "events_url": "https://sierranevada.com/",
+    "note": "Source attempted Dec 11, 2026: sierranevada.com returned Cloudflare 403 'Just a moment' challenge to curl for homepage and Mills River paths, so no dated listings could be verified from the venue's own page. Directory-only pending a browser check; do not treat as no-music. Mills River location only (not Chico).",
+    "showCount": 0
+  },
+  {
+    "name": "Southern Appalachian Brewery",
+    "city": "asheville",
+    "address": "822 Locust St, Ste 100, Hendersonville, NC 28792",
+    "kind": "brewery",
+    "events_url": "https://www.sabrewery.com/events/upcoming/",
+    "note": "Source checked Dec 11, 2026 (venue upcoming events pages 1-5). Listings end Dec 31, 2026; page 6 empty, nothing posted for Jan-Feb 2027. Excluded food trucks, yoga, markets, hours/closed notices, and Dec 24 Vinyl MixMas karaoke/vinyl night.",
+    "showCount": 13
+  },
+  {
+    "name": "Static Age Records",
+    "city": "asheville",
+    "address": "110 N Lexington Ave, Asheville, NC 28801",
+    "kind": "venue",
+    "events_url": "https://www.staticagenc.com/events",
+    "note": "Source checked Dec 11, 2026 (venue's own staticagenc.com/events + event detail pages, cross-checked with Dice venue page). Address confirmed 110 N Lexington Ave on venue contact page and Dice (not 713 Haywood Rd). Own site lists more shows than Dice and some bills differ from Dice (e.g. Dec 15 Suroor/Xambuca; Dec 12 Blood Rave only on own site) - own site used. Excluded Dec 16 Whitmer Thomas/Clay Tatum/Tanner York as comedy-led per venue description. Times are show times (doors usually 8 PM); prices are venue-listed advance/door where shown.",
+    "showCount": 21
+  },
+  {
+    "name": "The Grey Eagle",
+    "city": "asheville",
+    "address": "185 Clingman Ave, Asheville, NC",
+    "kind": "venue",
+    "events_url": "https://www.thegreyeagle.com/calendar/",
+    "note": "Source checked Dec 11, 2026 on venue's own calendar page (canonical /calendar/). Non-music (movie, trivia, burlesque, Moth StorySLAM, market, DJ dance party) excluded. Includes later announced shows on same page beyond Feb 11, 2027.",
+    "showCount": 50
+  },
+  {
+    "name": "The Mule at Devil's Foot",
+    "city": "asheville",
+    "address": "131 Sweeten Creek Rd, Asheville, NC",
+    "kind": "brewery",
+    "events_url": "https://devilsfootbrew.com/pages/events",
+    "note": "Source checked Dec 11, 2026: venue Shopify events calendar. Music only; markets (incl. Dec 13 Appalachian Christmas market and Dec 18 market), burlesque/variety, music bingo, fetish night, closures and Dec 31 KR3TURE/Govinda DJ-bass NYE excluded. Posted listings end Jan 2, 2027 (non-music).",
+    "showCount": 3
+  },
+  {
+    "name": "The One Stop",
+    "city": "asheville",
+    "address": "55 College St, Asheville, NC",
+    "kind": "venue",
+    "events_url": "https://ashevillemusichall.com/all-shows/",
+    "note": "Source checked Dec 11, 2026 via Asheville Music Hall all-shows page where venue is listed as The One Stop (55 College St). Prices not stated, so null.",
+    "showCount": 14
+  },
+  {
+    "name": "The Orange Peel",
+    "city": "asheville",
+    "address": "101 Biltmore Ave, Asheville, NC",
+    "kind": "venue",
+    "events_url": "https://theorangepeel.net/events/",
+    "note": "Source checked Dec 11, 2026 on venue's own events page; Hellbender-tagged shows split to Hellbender. Comedy/DJ dance parties/market excluded. Prices not stated on listing page, so null. Includes later announced shows on same page beyond Feb 11, 2027.",
+    "showCount": 51
+  },
+  {
+    "name": "White Horse Black Mountain",
+    "city": "asheville",
+    "address": "105C Montreat Rd, Black Mountain, NC",
+    "kind": "venue",
+    "events_url": "https://whitehorseblackmountain.org/events/",
+    "note": "Source checked Dec 11, 2026 (venue events page via its Tickera tc_filter_events listing, pages 1-4). Excluded holiday markets, private/members events, bingo, open mics, and generic Irish Sessions. Most shows Donate/Pay What You Can per listing. Christmas Eve listing title says Rhoda Weaver though its URL slug still says Lillie Syracuse - listing title used.",
+    "showCount": 39
   }
 ]

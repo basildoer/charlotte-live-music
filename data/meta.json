@@ -2,8 +2,18 @@
   "lastRefreshedAt": "2026-12-12T02:07:06.984Z",
   "today": "2026-12-11",
   "generatedAt": "2026-12-12T02:07:06.984Z",
-  "source": "hosting refresh script (venues' own pages)",
-  "showCount": 279,
-  "venueCount": 37,
-  "lastChunk": 3
+  "source": "hosting refresh script (venues own pages); Asheville added Dec 11, 2026 (22 venues, ~30-min radius)",
+  "showCount": 645,
+  "venueCount": 59,
+  "lastChunk": 3,
+  "cities": {
+    "charlotte": {
+      "venues": 37,
+      "shows": 279
+    },
+    "asheville": {
+      "venues": 22,
+      "shows": 366
+    }
+  }
 }

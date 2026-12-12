@@ -32,7 +32,7 @@ import { runRefresh, rotatingChunk } from "../../refresh/refresh.mjs";
 import { commitFiles, githubConfigFromEnv } from "../../refresh/github.mjs";
 
 const DATA_DIR = process.env.DATA_DIR || path.join(process.cwd(), "data");
-const CHUNKS = 4;
+const CHUNKS = 6; // ~57 venues across Charlotte+Asheville
 const DATA_FILES = ["shows.json", "venues.json", "meta.json", "refresh-report.json"];
 
 // Stage the current data files in a fresh temp dir (the only writable

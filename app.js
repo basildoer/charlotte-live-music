@@ -19,6 +19,11 @@
   var STALE_MS = (CONFIG.staleHours || 3) * 60 * 60 * 1000;
   var CACHE_KEY = "clm-cache-v1";
   var FAV_KEY = "clm-favorite-venues-v1";
+  var CITY_KEY = "clm-city-v1";
+  var CITIES = {
+    charlotte: { label: "Charlotte" },
+    asheville: { label: "Asheville" }
+  };
   var POLL_MS = 15000;
   var POLL_MAX = 20;
   var SHARE_URL = "https://songporch.app";
@@ -36,7 +41,16 @@
     try { localStorage.setItem(FAV_KEY, JSON.stringify(list)); } catch (e) { /* best-effort */ }
   }
 
+  function loadCity() {
+    try {
+      var c = localStorage.getItem(CITY_KEY);
+      if (c && CITIES[c]) return c;
+    } catch (e) { /* storage may be unavailable */ }
+    return "charlotte";
+  }
+
   var state = {
+    city: loadCity(),
     shows: [],
     venues: [],
     venueByName: {},
@@ -118,26 +132,43 @@
     return !!show.price && /free/i.test(show.price);
   }
 
-  function venueKind(name) {
-    var v = state.venueByName[name];
+  function showCity(s) { return s.city || "charlotte"; }
+  function venueCity(v) { return v.city || "charlotte"; }
+  function cityLabel() { return CITIES[state.city].label; }
+
+  function venueFor(city, name) {
+    return state.venueByName[city + "|" + name] || null;
+  }
+
+  function venueKind(city, name) {
+    var v = venueFor(city, name);
     return v ? v.kind : null;
   }
 
-  function isFavorite(name) {
-    return state.favorites.indexOf(name) !== -1;
+  // Favorite keys: Charlotte venues keep their legacy plain-name keys so
+  // existing on-device favorites keep working; other cities are prefixed
+  // ("asheville::The Grey Eagle") so same-named venues never collide.
+  function favKey(city, name) {
+    return city === "charlotte" ? name : city + "::" + name;
   }
 
-  function toggleFavorite(name) {
-    var i = state.favorites.indexOf(name);
-    if (i === -1) state.favorites.push(name);
+  function isFavorite(city, name) {
+    return state.favorites.indexOf(favKey(city, name)) !== -1;
+  }
+
+  function toggleFavorite(city, name) {
+    var key = favKey(city, name);
+    var i = state.favorites.indexOf(key);
+    if (i === -1) state.favorites.push(key);
     else state.favorites.splice(i, 1);
     saveFavorites(state.favorites);
   }
 
   // Star button for a venue: filled when favorited, outline otherwise.
-  function favBtnHTML(name) {
-    var fav = isFavorite(name);
+  function favBtnHTML(city, name) {
+    var fav = isFavorite(city, name);
     return '<button class="fav-btn' + (fav ? " is-fav" : "") + '" type="button" data-fav-venue="' + esc(name) +
+      '" data-fav-city="' + esc(city) +
       '" aria-label="' + (fav ? "Remove " : "Favorite ") + esc(name) +
       '" title="' + (fav ? "Remove from favorites" : "Favorite this venue") + '">' +
       (fav ? "★" : "☆") + "</button>";
@@ -148,7 +179,7 @@
     state.venues = data.venues || [];
     state.meta = data.meta || null;
     state.venueByName = {};
-    state.venues.forEach(function (v) { state.venueByName[v.name] = v; });
+    state.venues.forEach(function (v) { state.venueByName[venueCity(v) + "|" + v.name] = v; });
     state.shows.sort(function (a, b) {
       if (a.date !== b.date) return a.date < b.date ? -1 : 1;
       return timeMinutes(a.time) - timeMinutes(b.time);
@@ -214,12 +245,13 @@
 
     var q = state.query.trim().toLowerCase();
     return state.shows.filter(function (s) {
+      if (showCity(s) !== state.city) return false;
       if (s.date < tIso) return false;
       if (dates && dates.indexOf(s.date) === -1) return false;
-      if (state.filter === "brewery" && venueKind(s.venue) !== "brewery") return false;
-      if (state.filter === "venue" && venueKind(s.venue) !== "venue") return false;
+      if (state.filter === "brewery" && venueKind(showCity(s), s.venue) !== "brewery") return false;
+      if (state.filter === "venue" && venueKind(showCity(s), s.venue) !== "venue") return false;
       if (state.filter === "free" && !isFree(s)) return false;
-      if (state.filter === "favorites" && !isFavorite(s.venue)) return false;
+      if (state.filter === "favorites" && !isFavorite(showCity(s), s.venue)) return false;
       if (q && s.act.toLowerCase().indexOf(q) === -1 &&
           s.venue.toLowerCase().indexOf(q) === -1) return false;
       return true;
@@ -239,7 +271,7 @@
       '<span class="sep">·</span>' + (s.price ? esc(s.price) : "Price not listed");
     return '<div class="show-row">' +
       '<button class="act-btn" type="button" data-show-idx="' + idx + '">' + esc(s.act) + "</button>" +
-      favBtnHTML(s.venue) +
+      favBtnHTML(showCity(s), s.venue) +
       genre +
       '<p class="show-meta">' + meta + "</p>" +
       "</div>";
@@ -250,8 +282,8 @@
     // Favorites first within each date, then by time.
     list.sort(function (a, b) {
       if (a.date !== b.date) return a.date < b.date ? -1 : 1;
-      var fa = isFavorite(a.venue) ? 0 : 1;
-      var fb = isFavorite(b.venue) ? 0 : 1;
+      var fa = isFavorite(showCity(a), a.venue) ? 0 : 1;
+      var fb = isFavorite(showCity(b), b.venue) ? 0 : 1;
       if (fa !== fb) return fa - fb;
       return timeMinutes(a.time) - timeMinutes(b.time);
     });
@@ -272,9 +304,10 @@
   function visibleVenues() {
     var q = state.query.trim().toLowerCase();
     return state.venues.filter(function (v) {
+      if (venueCity(v) !== state.city) return false;
       if (state.filter === "brewery" && v.kind !== "brewery") return false;
       if (state.filter === "venue" && v.kind !== "venue") return false;
-      if (state.filter === "favorites" && !isFavorite(v.name)) return false;
+      if (state.filter === "favorites" && !isFavorite(venueCity(v), v.name)) return false;
       if (q && v.name.toLowerCase().indexOf(q) === -1 &&
           (v.address || "").toLowerCase().indexOf(q) === -1 &&
           (v.note || "").toLowerCase().indexOf(q) === -1) return false;
@@ -286,7 +319,7 @@
     var list = visibleVenues();
     // Favorite venues first, otherwise keep the directory order.
     list.sort(function (a, b) {
-      return (isFavorite(a.name) ? 0 : 1) - (isFavorite(b.name) ? 0 : 1);
+      return (isFavorite(venueCity(a), a.name) ? 0 : 1) - (isFavorite(venueCity(b), b.name) ? 0 : 1);
     });
     var html = list.map(function (v) {
       var badge = v.kind === "brewery" ? "Brewery" : "Venue";
@@ -294,7 +327,7 @@
         ? '<p class="venue-links"><a href="' + esc(v.events_url) + '" target="_blank" rel="noopener">Venue events page</a></p>'
         : '<p class="venue-links">No events page on file.</p>';
       return '<article class="venue-card">' +
-        "<h3>" + favBtnHTML(v.name) + esc(v.name) + '<span class="kind-badge">' + badge + "</span></h3>" +
+        "<h3>" + favBtnHTML(venueCity(v), v.name) + esc(v.name) + '<span class="kind-badge">' + badge + "</span></h3>" +
         '<p class="venue-addr">' + esc(v.address || "") + "</p>" +
         '<p class="venue-note">' + esc(v.note || "") + "</p>" +
         "<p class=\"venue-note\"><strong>" + (v.showCount || 0) + "</strong> show" +
@@ -393,8 +426,8 @@
       : state.view === "tomorrow" ? "tomorrow"
       : state.view === "tonight" ? "tonight" : "coming up";
     return {
-      title: "Songporch — Live Music Tonight in Charlotte",
-      text: "Songporch: live music in Charlotte " + when + " — every venue and brewery in one list:"
+      title: "Songporch — Live Music Tonight in " + cityLabel(),
+      text: "Songporch: live music in " + cityLabel() + " " + when + " — every venue and brewery in one list:"
     };
   }
 
@@ -409,11 +442,11 @@
   /* ---------- detail card ---------- */
 
   function openDetail(show) {
-    var v = state.venueByName[show.venue] || {};
+    var v = venueFor(showCity(show), show.venue) || {};
     var body = "<h2 id=\"modalTitle\">" + esc(show.act) + "</h2>";
     body += '<p class="detail-when">' + esc(fmtDateLong(show.date)) +
       (show.time ? " · " + esc(show.time) : " · Time not listed") + "</p>";
-    body += "<p>" + favBtnHTML(show.venue) + "<strong>" + esc(show.venue) + "</strong>" +
+    body += "<p>" + favBtnHTML(showCity(show), show.venue) + "<strong>" + esc(show.venue) + "</strong>" +
       (v.address ? "<br>" + esc(v.address) : "") + "</p>";
     if (show.genre) body += "<p>Genre: <strong>" + esc(show.genre) + "</strong></p>";
     body += "<p>Price: <strong>" + (show.price ? esc(show.price) : "Not listed") + "</strong></p>";
@@ -555,7 +588,7 @@
   showsEl.addEventListener("click", function (e) {
     var fav = e.target.closest ? e.target.closest(".fav-btn") : null;
     if (fav) {
-      toggleFavorite(fav.getAttribute("data-fav-venue"));
+      toggleFavorite(fav.getAttribute("data-fav-city") || state.city, fav.getAttribute("data-fav-venue"));
       render();
       return;
     }
@@ -582,8 +615,9 @@
     var fav = e.target.closest ? e.target.closest(".fav-btn") : null;
     if (!fav) return;
     var name = fav.getAttribute("data-fav-venue");
-    toggleFavorite(name);
-    var isFav = isFavorite(name);
+    var favCity = fav.getAttribute("data-fav-city") || state.city;
+    toggleFavorite(favCity, name);
+    var isFav = isFavorite(favCity, name);
     fav.classList.toggle("is-fav", isFav);
     fav.textContent = isFav ? "★" : "☆";
     fav.setAttribute("aria-label", (isFav ? "Remove " : "Favorite ") + name);
@@ -603,6 +637,36 @@
     shareContent(appShareContent(), e.currentTarget);
   });
 
+  /* ---------- city picker ---------- */
+
+  function applyCityChrome() {
+    document.title = "Songporch — Live Music Tonight in " + cityLabel();
+    var tag = document.querySelector(".tagline");
+    if (tag) {
+      tag.textContent = "Live music tonight in " + cityLabel() +
+        " — every venue & brewery, pulled from the venues' own pages.";
+    }
+    var meta = document.querySelector('meta[name="description"]');
+    if (meta) {
+      meta.setAttribute("content", "Songporch — live music tonight in " + cityLabel() +
+        ". Every venue and brewery in one list, pulled from the venues' own pages and updated daily. Charlotte and Asheville.");
+    }
+    var sel = $("citySelect");
+    if (sel) sel.value = state.city;
+  }
+
+  var citySelectEl = $("citySelect");
+  if (citySelectEl) {
+    citySelectEl.addEventListener("change", function (e) {
+      if (!CITIES[e.target.value]) return;
+      state.city = e.target.value;
+      try { localStorage.setItem(CITY_KEY, state.city); } catch (err) { /* best-effort */ }
+      applyCityChrome();
+      render();
+    });
+  }
+  applyCityChrome();
+
   // Boot: paint instantly, then check staleness in the background.
   loadData().then(maybeBackgroundRefresh).catch(function () { /* loadData already reported */ });
 
@@ -618,6 +682,13 @@
     shareContent: shareContent,
     appShareContent: appShareContent,
     showShareContent: showShareContent,
-    SHARE_URL: SHARE_URL
+    SHARE_URL: SHARE_URL,
+    setCity: function (c) {
+      if (!CITIES[c]) return;
+      state.city = c;
+      try { localStorage.setItem(CITY_KEY, c); } catch (e) { /* best-effort */ }
+      applyCityChrome();
+      render();
+    }
   };
 })();

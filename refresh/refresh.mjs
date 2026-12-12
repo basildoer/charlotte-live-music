@@ -91,7 +91,7 @@ const VENUE_CONCURRENCY = 4;
 const COLLECTION_LINK_LIMIT = 40;
 const DESCRIPTION_MAX_CHARS = 400;
 
-const EXCLUDED_RE = /\b(karaoke|comedy|ballet|nutcracker|trivia|yoga|sip\s*&\s*stitch|run\s+club|market|movie night|film screening|movie screening|ice skating)\b/i;
+const EXCLUDED_RE = /\b(karaoke|comedy|ballet|nutcracker|trivia|yoga|sip\s*&\s*stitch|run\s+club|market|movie night|film screening|movie screening|ice skating|skating rink|open mic|bingo|drag show|silent disco|basketball|hockey|wrestling|monster truck|globetrotters|disney on ice|storyslam|burlesque|vaudeville|book expo|dance party|zumba|day party)\b/i;
 const DJ_ONLY_RE = /\bDJ\b/;
 
 /* ------------------------------------------------------------------ */
@@ -174,8 +174,8 @@ function normalizeAct(act) {
   return act.toLowerCase().replace(/[–—]/g, "-").replace(/[^a-z0-9]+/g, " ").trim();
 }
 
-function showKey(act, date, venue) {
-  return `${normalizeAct(act)}|${date}|${venue}`;
+function showKey(act, date, venue, city = "charlotte") {
+  return `${city}|${normalizeAct(act)}|${date}|${venue}`;
 }
 
 function formatTime12(iso) {
@@ -787,28 +787,28 @@ function headlinerOf(act) {
   return act.split(/\s+with\s+/i)[0].split(/\s+w\/\s+/i)[0].trim();
 }
 
-function mergeShows(existing, found, venueName) {
-  const byKey = new Map(existing.map((s) => [showKey(s.act, s.date, s.venue), s]));
+function mergeShows(existing, found, venueName, city = "charlotte") {
+  const byKey = new Map(existing.map((s) => [showKey(s.act, s.date, s.venue, s.city || "charlotte"), s]));
   // Secondary index: same date + venue + headliner. Venue pages often list
   // supports ("HEADLINER with SUPPORT") while the stored listing has the
   // headliner only; without this the same show would be added twice.
   const byHeadliner = new Map();
   for (const s of existing) {
-    const k = `${s.date}|${s.venue}|${normalizeAct(headlinerOf(s.act))}`;
+    const k = `${s.city || "charlotte"}|${s.date}|${s.venue}|${normalizeAct(headlinerOf(s.act))}`;
     if (!byHeadliner.has(k)) byHeadliner.set(k, s);
   }
   let added = 0, updated = 0;
   for (const f of found) {
     if (f.venue !== venueName) f.venue = venueName;
-    if (EXCLUDED_RE.test(f.act)) continue;
-    const key = showKey(f.act, f.date, f.venue);
+    if (EXCLUDED_RE.test(f.act) || DJ_ONLY_RE.test(f.act)) continue;
+    const key = showKey(f.act, f.date, f.venue, city);
     let cur = byKey.get(key);
     if (!cur) {
-      cur = byHeadliner.get(`${f.date}|${f.venue}|${normalizeAct(headlinerOf(f.act))}`);
+      cur = byHeadliner.get(`${city}|${f.date}|${f.venue}|${normalizeAct(headlinerOf(f.act))}`);
     }
     if (!cur) {
       existing.push({
-        act: f.act, date: f.date, time: f.time || null, venue: f.venue,
+        act: f.act, date: f.date, time: f.time || null, venue: f.venue, city,
         genre: f.genre || null, price: f.price || null, url: f.url || null,
         description: f.description || null, descriptionSourceUrl: f.description && f.url ? f.url : null,
       });
@@ -915,6 +915,140 @@ async function checkGreenwayCanteen(venue) {
   return { result, events };
 }
 
+// RHP Events (Rockhouse) list markup, used by several Asheville venues
+// (The Orange Peel, The Grey Eagle, Asheville Music Hall, Pisgah Brewing):
+// one .eventMainWrapper block per show with "Fri, Dec 11" date, title link
+// to /event/<slug>/<venue-slug>/, "Show: 8 pm", venue name and CTA state.
+// The venue slug in the event URL identifies sub-venues (Hellbender,
+// The One Stop, Taproom Stage) so shows land on the right directory entry.
+const RHP_VENUE_SLUGS = {
+  "hellbender-by-the-orange-peel": "Hellbender",
+  "the-one-stop": "The One Stop",
+  "asheville-music-hall-live-music": "Asheville Music Hall",
+};
+function extractRhpEvents(html, pageUrl) {
+  const months = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 8, Sep: 9, Oct: 10, Nov: 11, Dec: 12 };
+  const blocks = (html.includes("eventMainWrapper")
+    ? html.split("eventMainWrapper")
+    : html.split("rhpSingleEvent")).slice(1);
+  const events = [];
+  const today = todayIso();
+  let year = parseInt(today.slice(0, 4), 10);
+  let prevMonth = null;
+  for (const block of blocks) {
+    const titleM = block.match(/<a[^>]+href=["']([^"']*\/event\/[^"']+)["'][^>]*title=["']([^"']+)["']/i) ||
+      block.match(/<a[^>]+title=["']([^"']+)["'][^>]*href=["']([^"']*\/event\/[^"']+)["']/i);
+    if (!titleM) continue;
+    const url = titleM[1].includes("/event/") ? titleM[1] : titleM[2];
+    const act = stripTags(titleM[1].includes("/event/") ? titleM[2] : titleM[1]);
+    const dateM = block.match(/\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun),\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+(\d{1,2})\b/);
+    if (!act || !dateM) continue;
+    const month = months[dateM[1]];
+    if (prevMonth !== null && month < prevMonth) year++;
+    prevMonth = month;
+    const date = `${year}-${String(month).padStart(2, "0")}-${String(parseInt(dateM[2], 10)).padStart(2, "0")}`;
+    if (date < today) continue;
+    if (EXCLUDED_RE.test(act) || DJ_ONLY_RE.test(act)) continue;
+    if (/^closed\b|private event/i.test(act)) continue;
+    const showM = block.match(/Show:\s*(\d{1,2})(?::(\d{2}))?\s*([ap]m)/i);
+    const time = showM ? `${parseInt(showM[1], 10)}:${showM[2] || "00"} ${showM[3].toUpperCase()}` : null;
+    const subM = block.match(/eventSubHeader[^>]*>([\s\S]*?)<\/h4>/i);
+    const support = subM ? stripTags(subM[1]) : "";
+    let fullAct = act;
+    if (support && DJ_ONLY_RE.test(support)) continue;
+    if (support && !/^(ages|all ages|at\s|featuring\b|feat\.?\b)/i.test(support) && support.length < 80) {
+      fullAct += " with " + support.replace(/^with\s+/i, "");
+    }
+    if (/sold\s*out/i.test(block) && !/sold out/i.test(fullAct)) fullAct += " - SOLD OUT";
+    const priceM = block.match(/\$(\d+(?:\.\d{2})?)/);
+    const freeShow = /free show|no cover/i.test(block);
+    const venueSlug = (url.match(/\/event\/[^/]+\/([^/]+)\/?/) || [])[1] || "";
+    events.push({
+      act: fullAct, date, time,
+      url,
+      price: priceM ? `$${priceM[1]}` : (freeShow ? "Free" : null),
+      description: null, genre: null,
+      venue: RHP_VENUE_SLUGS[venueSlug] || null,
+    });
+  }
+  return events;
+}
+
+// Squarespace events collections (Barley's Taproom, Bold Rock Mills River):
+// ?format=json exposes upcoming events with epoch startDate.
+async function fetchSquarespaceEvents(venue) {
+  const sep = venue.events_url.includes("?") ? "&" : "?";
+  let data;
+  try {
+    data = JSON.parse(await fetchText(`${venue.events_url}${sep}format=json`, 0));
+  } catch { return []; }
+  if (!data || !Array.isArray(data.upcoming)) return [];
+  const events = [];
+  for (const item of data.upcoming) {
+    let act = item.title ? stripTags(String(item.title)) : "";
+    if (!act || !item.startDate) continue;
+    // Bold Rock lists non-music taproom events too; only its explicit
+    // "Live Music: artist" entries count there.
+    if (/bold rock/i.test(venue.name)) {
+      const m = act.match(/^live music:\s*(.+)$/i);
+      if (!m) continue;
+      act = m[1].trim();
+    }
+    if (EXCLUDED_RE.test(act) || DJ_ONLY_RE.test(act)) continue;
+    const instant = new Date(item.startDate);
+    if (Number.isNaN(instant.getTime())) continue;
+    const date = instant.toLocaleDateString("en-CA", { timeZone: "America/New_York" });
+    if (date < todayIso()) continue;
+    const time = instant.toLocaleTimeString("en-US", {
+      timeZone: "America/New_York", hour: "numeric", minute: "2-digit", hour12: true,
+    }).toUpperCase();
+    let url = venue.events_url;
+    try { url = new URL(item.fullUrl || "", venue.events_url).toString(); } catch { /* keep calendar */ }
+    events.push({ act, date, time, url, price: null, description: null, genre: null });
+  }
+  return events;
+}
+
+function seasonalSeriesVenueCheck(venue) {
+  return /^Anne Springs Close Greenway\b/.test(venue.name) || venue.name === "Symphony Park";
+}
+
+async function fetchTribeEvents(venue) {
+  let origin;
+  try { origin = new URL(venue.events_url).origin; } catch { return []; }
+  const url = `${origin}/wp-json/tribe/events/v1/events?per_page=50&start_date=${todayIso()}`;
+  let data;
+  try {
+    data = JSON.parse(await fetchText(url, 0));
+  } catch { return []; }
+  if (!data || !Array.isArray(data.events)) return [];
+  const events = [];
+  for (const ev of data.events) {
+    const act = ev.title ? stripTags(String(ev.title)).replace(/\s+LIVE\s+@.*$/i, "").trim() : "";
+    const start = ev.start_date ? String(ev.start_date).replace(" ", "T") : "";
+    if (!act || !start || EXCLUDED_RE.test(act) || DJ_ONLY_RE.test(act)) continue;
+    const when = easternDateTime(start);
+    if (!when) continue;
+    // Category guard: when categories exist, keep music-ish ones only.
+    const cats = (ev.categories || []).map((c) => String(c.name || "").toLowerCase());
+    if (cats.length && !cats.some((c) => /music|concert|live|band|jazz|bluegrass/.test(c)) &&
+        cats.some((c) => /trivia|yoga|market|comedy|karaoke|bingo|class|workshop/.test(c))) continue;
+    let price = null;
+    if (ev.cost) {
+      const cost = stripTags(String(ev.cost));
+      price = /free/i.test(cost) ? "Free" : cost || null;
+    }
+    events.push({
+      act, date: when.date, time: ev.all_day ? null : when.time,
+      url: ev.url || venue.events_url,
+      price,
+      description: ev.description ? truncateDescription(stripTags(String(ev.description))) : null,
+      genre: null,
+    });
+  }
+  return events;
+}
+
 async function checkVenue(venue) {
   const result = { venue: venue.name, status: "unparsed", found: 0, added: 0, updated: 0, error: null };
   if (!venue.events_url) {
@@ -934,6 +1068,9 @@ async function checkVenue(venue) {
   }
 
   let events = extractJsonLdEvents(html, venue.events_url);
+  if (events.length === 0 && (html.includes("eventMainWrapper") || html.includes("rhpSingleEvent"))) {
+    events = extractRhpEvents(html, venue.events_url);
+  }
 
   if (venue.name === "TD Amp Ballantyne") {
     events = events.map((event) => ({
@@ -966,6 +1103,18 @@ async function checkVenue(venue) {
       ...extractSymphonyParkEvents(html, venue.events_url),
       ...namedFutureSeriesEvents(events),
     ]);
+  }
+
+  // The Events Calendar REST fallback (Asheville brewery calendars often
+  // have no JSON-LD on the list page). Only when nothing else parsed, and
+  // non-music titles are filtered by EXCLUDED_RE / DJ rule in merge.
+  if (events.length === 0 && !seasonalSeriesVenueCheck(venue)) {
+    const tribeEvents = await fetchTribeEvents(venue);
+    if (tribeEvents.length) events = tribeEvents;
+  }
+  if (events.length === 0 && !seasonalSeriesVenueCheck(venue)) {
+    const sqspEvents = await fetchSquarespaceEvents(venue);
+    if (sqspEvents.length) events = sqspEvents;
   }
 
   // Collection page: follow links to individual event pages. The
@@ -1056,7 +1205,21 @@ export async function runRefresh(opts = {}) {
     while (queue.length) {
       const venue = queue.shift();
       const { result, events } = await checkVenue(venue);
-      const merged = mergeShows(shows, events, venue.name);
+      const city = venue.city || "charlotte";
+      const knownVenues = new Set(venues.filter((v) => (v.city || "charlotte") === city).map((v) => v.name));
+      const byVenue = new Map();
+      for (const ev of events) {
+        const target = ev.venue && knownVenues.has(ev.venue) ? ev.venue : venue.name;
+        if (!byVenue.has(target)) byVenue.set(target, []);
+        byVenue.get(target).push(ev);
+      }
+      let added = 0, updated = 0;
+      for (const [target, evs] of byVenue) {
+        const merged = mergeShows(shows, evs, target, city);
+        added += merged.added;
+        updated += merged.updated;
+      }
+      const merged = { added, updated };
       result.added = merged.added;
       result.updated = merged.updated;
       report.added += merged.added;
@@ -1085,8 +1248,11 @@ export async function runRefresh(opts = {}) {
 
   // Refresh per-venue show counts.
   const counts = {};
-  for (const s of shows) counts[s.venue] = (counts[s.venue] || 0) + 1;
-  for (const v of venues) v.showCount = counts[v.name] || 0;
+  for (const s of shows) {
+    const k = `${s.city || "charlotte"}|${s.venue}`;
+    counts[k] = (counts[k] || 0) + 1;
+  }
+  for (const v of venues) v.showCount = counts[`${v.city || "charlotte"}|${v.name}`] || 0;
 
   const finishedAt = new Date().toISOString();
   report.finishedAt = finishedAt;
@@ -1103,6 +1269,12 @@ export async function runRefresh(opts = {}) {
       source: "hosting refresh script (venues' own pages)",
       showCount: shows.length,
       venueCount: venues.length,
+      cities: Object.fromEntries(
+        [...new Set(venues.map((v) => v.city || "charlotte"))].map((c) => [c, {
+          venues: venues.filter((v) => (v.city || "charlotte") === c).length,
+          shows: shows.filter((s) => (s.city || "charlotte") === c).length,
+        }]),
+      ),
       lastChunk: chunk || null,
     });
     // A chunked run merges its per-venue results into the shared report
@@ -1154,7 +1326,7 @@ function mergeChunkReport(previous, report) {
 export {
   extractJsonLdEvents, extractVisuliteEvents, extractSnugEvents,
   extractAnneSpringsEvents, extractGreenwayCanteenEvents,
-  extractFreshAirHourEvents, extractSymphonyParkEvents, easternDateTime,
+  extractFreshAirHourEvents, extractSymphonyParkEvents, extractRhpEvents, easternDateTime,
   tdAmpTicketUrl,
   extractDescription, mergeShows, selectChunk, rotatingChunk,
 };
