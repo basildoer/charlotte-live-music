@@ -95,7 +95,7 @@ export function isBackfillableAct(act) {
 /* description quality gate                                            */
 /* ------------------------------------------------------------------ */
 
-const BOILERPLATE_RE = /\b(buy official tickets|find event and ticket information|share this event|donate what you can|nonprofit venue|standing room only|all ages|at the door|online fees|plus fees|doors:?\s*\d|show:?\s*\d|tickets?:\s*\$|click here|buy tickets|tickets? (?:are|on sale|available)|on sale(?: now| friday| soon)?|find tickets|doors (?:open|at)|show (?:starts|at)|box office|authorized (?:ticket )?sources?|only authorized|age (?:limit|restriction)|must be \d+|21\+|18\+|all ages|facebook|instagram|bandcamp|youtube|spotify|follow (?:us|them)|join us|don'?t miss|get ready|mark your calendar|save the date|limited (?:seats|tickets)|selling fast|free (?:entry|admission)|no cover|cover charge|food truck|drink special|happy hour|new release|beer release|collab(?:oration)? with|% abv|ipa\b|stout\b|lager\b|pilsner\b)\b/i;
+const BOILERPLATE_RE = /\b(buy official tickets|find event and ticket information|share this event|donate what you can|nonprofit venue|standing room only|all ages|at the door|online fees|plus fees|doors:?\s*\d|show:?\s*\d|tickets?:\s*\$|click here|buy tickets|tickets? (?:are|on sale|available)|on sale(?: now| friday| soon)?|find tickets|seat map|doors (?:open|at)|show (?:starts|at)|box office|authorized (?:ticket )?sources?|only authorized|age (?:limit|restriction)|must be \d+|21\+|18\+|all ages|facebook|instagram|bandcamp|youtube|spotify|follow (?:us|them)|join us|don'?t miss|get ready|mark your calendar|save the date|limited (?:seats|tickets)|selling fast|free (?:entry|admission)|no cover|cover charge|food truck|drink special|happy hour|new release|beer release|collab(?:oration)? with|% abv|ipa\b|stout\b|lager\b|pilsner\b)\b/i;
 const LOGISTICS_RE = /\b(?:doors|showtime|show time|starts at|begins at|tickets? \$|admission|\$\d|seating|standing room|reserved seats)\b/i;
 const MUSIC_RE = /\b(band|singer|songwriter|musician|vocalist|guitarist|bassist|drummer|fiddler|banjo|mandolin|pianist|saxophonist|trumpet|jazz|bluegrass|americana|folk|rock|country|blues|soul|funk|indie|punk|metal|hip.?hop|rapper|orchestra|symphony|ensemble|quartet|trio|duo|choir|album|songs?|music|melod\w+|harmon\w+|acoustic|electric|touring|recorded|released|formed|based in|hailing from|known for)\b/i;
 
@@ -153,6 +153,11 @@ export function cleanDescription(raw, act) {
   const mentionsAct = tokens.some((t) => normText.split(" ").includes(t));
   if (!mentionsAct && !MUSIC_RE.test(text)) return null;
   if (!MUSIC_RE.test(text) && !/\b(is|are|was|were)\b/i.test(text)) return null;
+  // Name-list junk (venue calendars / seat-map pages): many capitalized
+  // words, almost no lowercase function words.
+  const words = text.split(/\s+/);
+  const capRatio = words.filter((w) => /^[A-Z]/.test(w)).length / Math.max(words.length, 1);
+  if (words.length >= 25 && capRatio > 0.75 && !/\b(is|are|was|were|the|and|from|with)\b.*\b(is|are|was|were)\b/i.test(text)) return null;
   return capDescription(text);
 }
 
