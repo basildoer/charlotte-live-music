@@ -436,7 +436,7 @@
       links += '<a class="detail-cta" href="' + esc(v.events_url) + '" target="_blank" rel="noopener">Venue events page</a>';
     }
     links += '<button class="share-btn" type="button" data-share-show-idx="' +
-      state.shows.indexOf(show) + '">Share this show</button>';
+      state.shows.indexOf(show) + '"><svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13"/><path d="m7 8 5-5 5 5"/><path d="M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg> Share this show</button>';
     body += '<p class="detail-links">' + links + "</p>";
     $("modalBody").innerHTML = body;
     $("modalOverlay").hidden = false;

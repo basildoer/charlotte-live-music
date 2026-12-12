@@ -341,3 +341,5 @@ main {
 .city-picker select{padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:transparent;color:inherit;font:inherit}
 .city-picker option{color:#211d19}
 .city-note{opacity:.75}
+
+.share-btn{display:inline-flex;align-items:center;gap:6px}
